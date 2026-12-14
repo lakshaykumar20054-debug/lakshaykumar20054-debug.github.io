@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Interactive browser demo of Lakshay Kumar's Python Banking Management System project.">
+<title>Banking Management System | Live Demo</title>
+<style>
+:root{--navy:#102b46;--blue:#1676a8;--teal:#0d9488;--mint:#dff7f2;--ink:#183247;--muted:#668094;--line:#dce9ef;--paper:#fff;--bg:#f1f8fb;--danger:#c2414b;--shadow:0 18px 55px rgba(22,70,96,.11)}
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(circle at 8% 0%,#d8f5f0 0,transparent 28%),radial-gradient(circle at 95% 8%,#dceeff 0,transparent 26%),var(--bg);font-family:Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif;color:var(--ink);min-height:100vh}
+.top{padding:22px max(22px,calc((100% - 1120px)/2));display:flex;align-items:center;justify-content:space-between;gap:18px}.brand{display:flex;align-items:center;gap:12px;font-weight:800;color:var(--navy);letter-spacing:-.02em}.brandmark{width:42px;height:42px;border-radius:14px;background:linear-gradient(135deg,#0e7490,#14b8a6);display:grid;place-items:center;color:white;font-size:21px;box-shadow:0 8px 20px #0e749033}.back{color:#147c87;text-decoration:none;font-size:13px;font-weight:700}.back:hover{text-decoration:underline}
+main{max-width:1120px;margin:24px auto 60px;padding:0 22px}.intro{margin-bottom:24px}.eyebrow{font-size:11px;font-weight:800;letter-spacing:.18em;text-transform:uppercase;color:#0e938b}.intro h1{font-size:clamp(28px,4vw,42px);line-height:1.1;letter-spacing:-.04em;margin:9px 0;color:var(--navy)}.intro p{color:var(--muted);max-width:650px;line-height:1.65;margin:0;font-size:14px}
+.notice{display:flex;gap:11px;align-items:flex-start;padding:14px 16px;background:#fff8e6;border:1px solid #f2dfa6;border-radius:14px;color:#795d1d;font-size:12px;line-height:1.55;margin:20px 0 24px}.notice strong{display:block;color:#654b12;margin-bottom:2px}
+.layout{display:grid;grid-template-columns: minmax(0,1fr) 300px;gap:20px;align-items:start}.panel{background:rgba(255,255,255,.94);border:1px solid #dfebf0;border-radius:22px;box-shadow:var(--shadow);overflow:hidden}.panelhead{padding:20px 22px;border-bottom:1px solid var(--line);display:flex;justify-content:space-between;align-items:center;gap:12px}.panelhead h2{font-size:17px;margin:0;color:var(--navy)}.pill{font-size:10px;font-weight:800;letter-spacing:.1em;text-transform:uppercase;border-radius:99px;padding:7px 10px;background:#e4f8f4;color:#087f73}
+.body{padding:22px}.loginbox{max-width:430px;margin:12px auto 18px}.loginbox h3{font-size:22px;margin:0 0 6px;color:var(--navy)}.sub{font-size:13px;color:var(--muted);margin:0 0 20px;line-height:1.5}
+label{display:block;font-size:12px;font-weight:750;color:#36566c;margin:13px 0 7px}input{width:100%;border:1px solid #cddde5;background:#fbfdfe;border-radius:11px;padding:13px 14px;font:inherit;font-size:14px;color:var(--ink);outline:none}input:focus{border-color:#16a5a0;box-shadow:0 0 0 3px #14b8a622}.fieldrow{display:flex;gap:8px}.fieldrow input{flex:1}.smallbtn{border:1px solid var(--line);border-radius:10px;padding:0 12px;background:white;color:#356278;font-weight:700;cursor:pointer}.btn{border:0;border-radius:11px;padding:12px 16px;background:linear-gradient(110deg,#087e9c,#0d9488);color:white;font-weight:800;font-size:13px;cursor:pointer;box-shadow:0 8px 18px #0d948833;transition:.2s}.btn:hover{transform:translateY(-1px);filter:brightness(1.04)}.btn:disabled{opacity:.5;cursor:not-allowed;transform:none}.btn.full{width:100%;margin-top:18px}.btn.secondary{background:#e8f5f7;color:#176477;box-shadow:none}.btn.danger{background:#fff0f0;color:#ad3d46;box-shadow:none}.error{min-height:18px;color:var(--danger);font-size:12px;margin-top:10px}.demo-creds{margin-top:18px;padding:14px;border:1px dashed #a8d9d4;background:#f0fbf9;border-radius:13px;font-size:12px;color:#456b78;line-height:1.7}.demo-creds strong{color:#0a776f}
+.hidden{display:none!important}.dashhead{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;margin-bottom:18px}.welcome{font-size:14px;color:var(--muted)}.welcome strong{display:block;color:var(--navy);font-size:21px;margin-top:3px}.balance{padding:22px;border-radius:18px;background:linear-gradient(120deg,#0e617d,#087f83 65%,#16a394);color:white;box-shadow:0 12px 25px #0c71812c}.balance small{opacity:.82;font-size:11px;letter-spacing:.12em;text-transform:uppercase;font-weight:700}.balance strong{display:block;font-size:34px;letter-spacing:-.04em;margin-top:8px}.balance span{font-size:11px;opacity:.8}
+.actions{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin-top:16px}.action{border:1px solid var(--line);border-radius:15px;padding:16px;background:#fff;text-align:left;cursor:pointer;transition:.2s}.action:hover{border-color:#8dd4ce;transform:translateY(-2px);box-shadow:0 8px 18px #1c71800e}.action b{display:block;color:var(--navy);font-size:13px;margin:8px 0 3px}.action small{color:var(--muted);font-size:11px}.ico{width:34px;height:34px;border-radius:11px;background:#e5f7f5;color:#0b8b80;display:grid;place-items:center;font-size:17px;font-weight:900}
+.txhead{display:flex;align-items:center;justify-content:space-between;margin:24px 0 10px}.txhead h3{font-size:14px;margin:0;color:var(--navy)}.txlist{display:grid;gap:8px}.tx{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:12px;border:1px solid #e8eff2;border-radius:12px;background:#fcfefe}.tx b{display:block;font-size:12px;color:#24445a}.tx small{font-size:10px;color:#8499a7}.amount{font-weight:800;font-size:12px;white-space:nowrap}.credit{color:#0b8c70}.debit{color:#c15b5b}.empty{padding:20px;text-align:center;color:#91a2ad;font-size:12px;border:1px dashed var(--line);border-radius:12px}
+.side{padding:20px}.side h3{font-size:14px;margin:0 0 14px;color:var(--navy)}.sideitem{padding:12px 0;border-bottom:1px solid #edf2f5}.sideitem:last-child{border:0}.sideitem small{display:block;color:#8ba0ad;font-size:10px;text-transform:uppercase;letter-spacing:.1em;font-weight:800}.sideitem b{display:block;color:#36556a;font-size:12px;margin-top:4px}.side p{font-size:11px;line-height:1.6;color:var(--muted);margin:14px 0 0}.modalback{position:fixed;inset:0;background:#102b4677;display:grid;place-items:center;padding:20px;z-index:10}.modal{width:min(420px,100%);background:white;border-radius:20px;box-shadow:0 25px 80px #102b4655;padding:22px}.modal h3{margin:0;color:var(--navy);font-size:19px}.modal p{color:var(--muted);font-size:12px;line-height:1.5}.modalactions{display:flex;gap:9px;margin-top:16px}.modalactions .btn{flex:1}
+footer{text-align:center;color:#8aa0ad;font-size:11px;padding:0 20px 28px}
+@media(max-width:800px){.layout{grid-template-columns:1fr}.side{order:2}.top{padding:18px 22px}}@media(max-width:460px){.actions{grid-template-columns:1fr 1fr}.body{padding:16px}.panelhead{padding:16px}.top{align-items:flex-start}.back{padding-top:10px}}
+</style>
+</head>
+<body>
+<header class="top">
+  <div class="brand"><span class="brandmark">⌂</span><span>Python Banking <span style="color:#0d9488">Demo</span></span></div>
+  <a class="back" href="https://lakshaykumar20054-debug.github.io/#projects">← Back to Portfolio</a>
+</header>
+<main>
+  <section class="intro">
+    <div class="eyebrow">Interactive project preview</div>
+    <h1>Banking Management System</h1>
+    <p>Explore a browser-based demonstration of the Python console project. Try the sample account, make test transactions and view the mini statement.</p>
+  </section>
+  <div class="notice"><span style="font-size:19px">ⓘ</span><div><strong>Educational demo only — not a real banking service.</strong>All activity is simulated in this browser session. No real bank connection, payments or financial accounts are involved. Refreshing the page resets the demo data. Never enter real banking details.</div></div>
+
+  <div class="layout">
+    <section class="panel">
+      <div class="panelhead"><h2 id="panelTitle">Secure Demo Login</h2><span class="pill">Sample environment</span></div>
+      <div class="body">
+        <div id="loginView" class="loginbox">
+          <h3>Welcome back</h3><p class="sub">Sign in with the sample account below to explore the application.</p>
+          <form id="loginForm">
+            <label for="account">Account number</label><input id="account" inputmode="numeric" autocomplete="off" value="1002003001" maxlength="10">
+            <label for="pin">4-digit demo PIN</label><div class="fieldrow"><input id="pin" type="password" inputmode="numeric" maxlength="4" placeholder="Enter demo PIN"><button class="smallbtn" type="button" id="togglePin">Show</button></div>
+            <button class="btn full" type="submit">Login to Demo <span aria-hidden="true">→</span></button><div id="loginError" class="error" role="alert"></div>
+          </form>
+          <div class="demo-creds"><strong>Demo credentials</strong><br>Account number: <b>1002003001</b><br>Initial PIN: <b>1234</b><br>Sample opening balance: <b>₹10,000.00</b></div>
+        </div>
+
+        <div id="dashboardView" class="hidden">
+          <div class="dashhead"><div class="welcome">Signed in to sample account<strong>Welcome, Demo User</strong></div><button id="logout" class="btn secondary" type="button">Log out</button></div>
+          <div class="balance"><small>Available demo balance</small><strong id="balance">₹10,000.00</strong><span>Sample account · **** 3001</span></div>
+          <div class="actions">
+            <button class="action" data-action="deposit" type="button"><span class="ico">＋</span><b>Cash Deposit</b><small>Add sample funds</small></button>
+            <button class="action" data-action="withdraw" type="button"><span class="ico">−</span><b>Cash Withdrawal</b><small>Withdraw sample funds</small></button>
+            <button class="action" data-action="pin" type="button"><span class="ico">⌑</span><b>Change PIN</b><small>Update demo PIN</small></button>
+            <button class="action" data-action="details" type="button"><span class="ico">▤</span><b>Account Details</b><small>View sample account</small></button>
+          </div>
+          <div class="txhead"><h3>Mini Statement</h3><span class="pill">Recent activity</span></div>
+          <div id="transactions" class="txlist"></div>
+        </div>
+      </div>
+    </section>
+
+    <aside class="panel side">
+      <h3>Project Overview</h3>
+      <div class="sideitem"><small>Built with</small><b>Python · OOP · JSON</b></div>
+      <div class="sideitem"><small>Demo format</small><b>Interactive browser simulation</b></div>
+      <div class="sideitem"><small>Included features</small><b>Login, balance, deposit, withdrawal, PIN update, statement</b></div>
+      <div class="sideitem"><small>Source code</small><b><a style="color:#0b8790;text-decoration:none" href="https://github.com/lakshaykumar20054-debug/Banking-Management-System" target="_blank" rel="noopener">View Python project on GitHub ↗</a></b></div>
+      <p>This web preview demonstrates the project's main banking workflows. The original Python console application remains the source-code project.</p>
+    </aside>
+  </div>
+</main>
+<footer>Designed as a student portfolio demonstration · Sample data only</footer>
+
+<div id="modalBack" class="modalback hidden" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal"><h3 id="modalTitle">Demo action</h3><p id="modalDescription"></p><div id="modalFields"></div><div class="modalactions"><button id="modalCancel" class="btn secondary" type="button">Cancel</button><button id="modalConfirm" class="btn" type="button">Confirm</button></div><div id="modalError" class="error"></div></div>
+</div>
+
+<script>
+(function(){
+  var SAMPLE_ACCOUNT="1002003001";
+  var currentPin="1234";
+  var balance=10000;
+  var transactions=[{name:"Account opened",amount:10000,type:"credit",balance:10000,time:new Date()}];
+  var loginAttempts=0;
+  var pendingAction=null;
+  var $=function(id){return document.getElementById(id);};
+  var money=function(n){return "₹"+Number(n).toLocaleString("en-IN",{minimumFractionDigits:2,maximumFractionDigits:2});};
+  var stamp=function(d){return d.toLocaleString("en-IN",{day:"2-digit",month:"short",year:"numeric",hour:"2-digit",minute:"2-digit"});};
+  function render(){
+    $("balance").textContent=money(balance);
+    var box=$("transactions");box.innerHTML="";
+    if(!transactions.length){box.innerHTML='<div class="empty">No transactions yet.</div>';return;}
+    transactions.slice().reverse().forEach(function(t){
+      var row=document.createElement("div");row.className="tx";
+      var left=document.createElement("div");var name=document.createElement("b");name.textContent=t.name;var time=document.createElement("small");time.textContent=stamp(t.time);left.appendChild(name);left.appendChild(time);
+      var right=document.createElement("div");right.className="amount "+(t.type==="credit"?"credit":"debit");right.textContent=(t.type==="credit"?"+":"−")+money(t.amount);
+      row.appendChild(left);row.appendChild(right);box.appendChild(row);
+    });
+  }
+  function addTransaction(name,amount,type){transactions.push({name:name,amount:amount,type:type,balance:balance,time:new Date()});}
+  $("togglePin").addEventListener("click",function(){var p=$("pin");p.type=p.type==="password"?"text":"password";this.textContent=p.type==="password"?"Show":"Hide";});
+  $("loginForm").addEventListener("submit",function(e){
+    e.preventDefault();var account=$("account").value.trim();var pin=$("pin").value.trim();
+    if(account!==SAMPLE_ACCOUNT||pin!==currentPin){loginAttempts++;$("loginError").textContent=loginAttempts>=3?"Demo login locked for this page session. Refresh to restart.":"Account number or PIN is incorrect. Attempts remaining: "+(3-loginAttempts);if(loginAttempts>=3){$("loginForm").querySelector("button[type=submit]").disabled=true;}return;}
+    $("loginError").textContent="";$("loginView").classList.add("hidden");$("dashboardView").classList.remove("hidden");$("panelTitle").textContent="Demo Account Dashboard";render();
+  });
+  $("logout").addEventListener("click",function(){$("dashboardView").classList.add("hidden");$("loginView").classList.remove("hidden");$("panelTitle").textContent="Secure Demo Login";$("pin").value="";});
+  document.querySelectorAll("[data-action]").forEach(function(btn){btn.addEventListener("click",function(){openAction(this.getAttribute("data-action"));});});
+  function openAction(action){
+    pendingAction=action;$("modalError").textContent="";$("modalFields").innerHTML="";
+    var titles={deposit:"Cash Deposit",withdraw:"Cash Withdrawal",pin:"Change Demo PIN",details:"Sample Account Details"};
+    $("modalTitle").textContent=titles[action];
+    if(action==="details"){
+      $("modalDescription").textContent="Account number: "+SAMPLE_ACCOUNT+" · Account holder: Demo User · Account type: Savings (sample) · Current balance: "+money(balance)+".";
+      $("modalConfirm").textContent="Close";$("modalConfirm").onclick=closeModal;
+    }else{
+      $("modalDescription").textContent=action==="pin"?"Enter a new 4-digit PIN for this browser demo.": "Enter an amount for this simulated transaction.";
+      var label=document.createElement("label");label.textContent=action==="pin"?"New 4-digit PIN":"Amount (₹)";var input=document.createElement("input");input.id="modalValue";input.type=action==="pin"?"password":"number";input.inputMode=action==="pin"?"numeric":"decimal";input.placeholder=action==="pin"?"Enter 4 digits":"e.g. 500";if(action==="pin"){input.maxLength=4;}else{input.min="1";input.step="0.01";}label.htmlFor="modalValue";$("modalFields").appendChild(label);$("modalFields").appendChild(input);
+      $("modalConfirm").textContent=action==="pin"?"Update PIN":"Confirm";
+      $("modalConfirm").onclick=performAction;
+    }
+    $("modalBack").classList.remove("hidden");
+    if($("modalValue"))$("modalValue").focus();
+  }
+  function closeModal(){$("modalBack").classList.add("hidden");pendingAction=null;}
+  $("modalCancel").addEventListener("click",closeModal);
+  function performAction(){
+    var v=$("modalValue")?$("modalValue").value.trim():"";
+    if(pendingAction==="pin"){
+      if(!/^\d{4}$/.test(v)){$("modalError").textContent="Please enter exactly 4 digits.";return;}
+      if(v===currentPin){$("modalError").textContent="Choose a PIN different from the current one.";return;}
+      currentPin=v;addTransaction("PIN changed",0,"credit");closeModal();render();return;
+    }
+    var amount=Number(v);
+    if(!Number.isFinite(amount)||amount<=0){$("modalError").textContent="Enter a valid amount greater than zero.";return;}
+    if(pendingAction==="withdraw"&&amount>balance){$("modalError").textContent="Insufficient demo balance.";return;}
+    if(pendingAction==="deposit"){balance+=amount;addTransaction("Cash deposit",amount,"credit");}
+    if(pendingAction==="withdraw"){balance-=amount;addTransaction("Cash withdrawal",amount,"debit");}
+    closeModal();render();
+  }
+})();
+</script>
+</body>
+</html>
