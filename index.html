@@ -35,6 +35,62 @@
             color: #e2e8f0;
             overflow-x: hidden;
         }
+        /* Portfolio-wide refined border system */
+        :root {
+            --border-soft: rgba(148, 163, 184, .15);
+            --border-highlight: rgba(0, 245, 212, .30);
+            --border-glow: rgba(0, 245, 212, .10);
+        }
+        .glass-card {
+            border: 1px solid var(--border-soft);
+            border-radius: 20px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, .12), inset 0 1px 0 rgba(255, 255, 255, .025);
+            position: relative;
+        }
+        .glass-card:hover {
+            border-color: var(--border-highlight);
+            box-shadow: 0 18px 42px rgba(0, 0, 0, .22), 0 0 24px var(--border-glow), inset 0 1px 0 rgba(255, 255, 255, .04);
+        }
+        /* Soften common separators and small outlined elements without flattening accent edges */
+        nav {
+            border-bottom-color: rgba(148, 163, 184, .18) !important;
+            box-shadow: 0 8px 28px rgba(0, 0, 0, .12);
+        }
+        [class~="border-white/10"],
+        [class~="border-white/15"] {
+            border-color: rgba(148, 163, 184, .20) !important;
+        }
+        [class~="border-t"][class~="border-white/10"],
+        [class~="border-b"][class~="border-white/10"] {
+            border-color: rgba(148, 163, 184, .16) !important;
+        }
+        .toolkit-card {
+            border-color: rgba(148, 163, 184, .20);
+            box-shadow: 0 14px 34px rgba(0, 0, 0, .18), inset 0 1px 0 rgba(255, 255, 255, .035);
+        }
+        .toolkit-card:hover {
+            border-color: var(--tool-border);
+        }
+        .skill-pill {
+            border-color: rgba(148, 163, 184, .20);
+            box-shadow: inset 0 1px 0 rgba(255, 255, 255, .025);
+        }
+        .filter-btn {
+            border-color: rgba(148, 163, 184, .22);
+        }
+        .filter-btn:focus-visible,
+        a:focus-visible,
+        button:focus-visible {
+            outline: 2px solid rgba(0, 245, 212, .75);
+            outline-offset: 3px;
+        }
+        /* Project media frames and preview panels */
+        #projects [class*="border-slate-200"] {
+            border-color: rgba(148, 163, 184, .28) !important;
+        }
+        @media (prefers-reduced-motion: reduce) {
+            .glass-card { transition: none; }
+        }
         .gradient-text {
             background: linear-gradient(135deg, #00f5d4 0%, #00bbf9 40%, #9b5de5 75%, #f15bb5 100%);
             -webkit-background-clip: text;
