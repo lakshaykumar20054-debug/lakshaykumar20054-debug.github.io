@@ -353,26 +353,51 @@
         <h2 class="font-display text-3xl font-bold text-white mt-1 mb-8">Featured Python Projects</h2>
 
         <div class="grid md:grid-cols-3 gap-6">
-            <!-- Project 1 -->
-            <div class="glass-card rounded-2xl p-6 flex flex-col justify-between border-t-2 border-t-accentCyan">
+            <!-- Project 1: Banking Management System -->
+            <div class="glass-card rounded-2xl overflow-hidden flex flex-col justify-between border-t-2 border-t-accentCyan">
                 <div>
-                    <div class="flex justify-between items-center mb-4">
-                        <span class="px-2.5 py-1 rounded-md text-xs font-semibold bg-accentCyan/15 text-accentCyan">Python • OOP</span>
-                        <span class="text-slate-500 text-xs">Console App</span>
+                    <div class="relative h-44 bg-gradient-to-br from-slate-900 via-cyan-950 to-slate-800 flex items-center justify-center overflow-hidden">
+                        <div class="absolute inset-0 opacity-20" style="background-image: radial-gradient(#67e8f9 1px, transparent 1px); background-size: 18px 18px;"></div>
+                        <svg viewBox="0 0 520 220" role="img" aria-label="Illustration of a digital bank building and ATM card" class="relative w-full h-full p-5">
+                            <defs>
+                                <linearGradient id="bankGlow" x1="0" x2="1" y1="0" y2="1"><stop offset="0" stop-color="#22d3ee"/><stop offset="1" stop-color="#0f766e"/></linearGradient>
+                            </defs>
+                            <rect x="18" y="18" width="484" height="184" rx="18" fill="#0f172a" stroke="#155e75" stroke-width="2"/>
+                            <path d="M75 83 L170 35 L265 83 Z" fill="url(#bankGlow)" opacity=".95"/>
+                            <rect x="86" y="86" width="168" height="8" rx="4" fill="#67e8f9"/>
+                            <g fill="#164e63" stroke="#67e8f9" stroke-width="3">
+                                <rect x="94" y="100" width="22" height="65" rx="4"/><rect x="132" y="100" width="22" height="65" rx="4"/><rect x="170" y="100" width="22" height="65" rx="4"/><rect x="208" y="100" width="22" height="65" rx="4"/>
+                            </g>
+                            <rect x="77" y="168" width="186" height="9" rx="4" fill="#22d3ee"/>
+                            <rect x="306" y="60" width="142" height="96" rx="12" fill="#0e7490" stroke="#a5f3fc" stroke-width="3"/>
+                            <rect x="321" y="76" width="112" height="12" rx="4" fill="#cffafe" opacity=".9"/>
+                            <rect x="321" y="98" width="72" height="7" rx="3" fill="#67e8f9"/>
+                            <rect x="321" y="114" width="112" height="26" rx="6" fill="#082f49"/>
+                            <circle cx="415" cy="127" r="5" fill="#2dd4bf"/>
+                            <text x="377" y="181" text-anchor="middle" fill="#a5f3fc" font-size="13" font-family="Arial" letter-spacing="3">PYTHON BANK</text>
+                        </svg>
                     </div>
-                    <h3 class="font-display text-xl font-bold text-white mb-2">Banking Management System</h3>
-                    <p class="text-sm text-slate-400 mb-4">
-                        Console-based ATM simulation built using Object-Oriented Programming principles for secure banking workflows.
-                    </p>
-                    <ul class="space-y-2 text-xs text-slate-300 mb-6">
-                        <li>• Balance inquiry, cash deposit & withdrawal</li>
-                        <li>• PIN modification & mini-statement generation</li>
-                        <li>• Robust input validation using loops & lists</li>
-                    </ul>
-                </div>
-                <div class="pt-4 border-t border-white/10 flex items-center justify-between text-xs text-accentCyan font-medium">
-                    <span>Logic & Data Validation</span>
-                    <span>Python 3</span>
+                    <div class="p-6">
+                        <div class="flex justify-between items-center mb-4">
+                            <span class="px-2.5 py-1 rounded-md text-xs font-semibold bg-accentCyan/15 text-accentCyan">Python • OOP</span>
+                            <span class="text-slate-500 text-xs">Console App</span>
+                        </div>
+                        <h3 class="font-display text-xl font-bold text-white mb-2">Banking Management System</h3>
+                        <p class="text-sm text-slate-400 mb-4">
+                            A menu-driven ATM simulation built with Python OOP. Users can authenticate and perform common banking operations.
+                        </p>
+                        <ul class="space-y-2 text-xs text-slate-300 mb-5">
+                            <li>• PIN login with limited attempts</li>
+                            <li>• Balance inquiry, deposits & withdrawals</li>
+                            <li>• PIN change and mini statement</li>
+                            <li>• Input validation and transaction timestamps</li>
+                        </ul>
+                        <p class="text-xs text-slate-400 mb-4"><span class="text-accentCyan font-semibold">Tools:</span> Python 3, OOP, Encapsulation, Lists, Dictionaries, Exception Handling, DateTime</p>
+                        <a href="https://github.com/lakshaykumar20054-debug/Banking-Management-System" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-accentCyan/15 text-accentCyan hover:bg-accentCyan/25 text-xs font-semibold transition">
+                            View GitHub Repository <span aria-hidden="true">↗</span>
+                        </a>
+                        <p class="text-[11px] text-slate-500 mt-3">Run locally with Python • No browser live demo (console application)</p>
+                    </div>
                 </div>
             </div>
 
