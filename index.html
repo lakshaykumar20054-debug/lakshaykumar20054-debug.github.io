@@ -63,14 +63,129 @@
             0% { transform: translate(0, 0) scale(1); }
             100% { transform: translate(40px, -40px) scale(1.1); }
         }
+        /* Premium Technical Toolkit */
+        .toolkit-card {
+            position: relative;
+            overflow: hidden;
+            isolation: isolate;
+            background: linear-gradient(145deg, rgba(22, 27, 43, .96), rgba(13, 17, 30, .94));
+            border: 1px solid rgba(148, 163, 184, .16);
+            box-shadow: 0 16px 38px rgba(0, 0, 0, .16);
+            transition: transform .3s ease, border-color .3s ease, box-shadow .3s ease;
+        }
+        .toolkit-card::before {
+            content: "";
+            position: absolute;
+            inset: 0 0 auto;
+            height: 3px;
+            background: var(--tool-accent);
+            opacity: .95;
+        }
+        .toolkit-card::after {
+            content: "";
+            position: absolute;
+            width: 190px;
+            height: 190px;
+            right: -105px;
+            top: -110px;
+            border-radius: 50%;
+            background: var(--tool-glow);
+            filter: blur(45px);
+            opacity: .28;
+            z-index: -1;
+        }
+        .toolkit-card:hover {
+            transform: translateY(-6px);
+            border-color: var(--tool-border);
+            box-shadow: 0 22px 46px rgba(0, 0, 0, .26), 0 0 28px var(--tool-shadow);
+        }
+        .toolkit-icon {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            width: 48px;
+            height: 48px;
+            border-radius: 15px;
+            color: var(--tool-accent);
+            background: var(--tool-icon-bg);
+            border: 1px solid var(--tool-border);
+            font: 700 12px 'Space Grotesk', sans-serif;
+            letter-spacing: .04em;
+        }
+        .toolkit-count {
+            color: #94a3b8;
+            background: rgba(148, 163, 184, .08);
+            border: 1px solid rgba(148, 163, 184, .14);
+            border-radius: 999px;
+            padding: 5px 9px;
+            font-size: 10px;
+            font-weight: 700;
+            letter-spacing: .08em;
+        }
+        .toolkit-description {
+            color: #94a3b8;
+            font-size: 12px;
+            line-height: 1.6;
+        }
         .skill-pill {
-            transition: transform 0.22s ease, filter 0.22s ease, box-shadow 0.22s ease;
+            display: inline-flex;
+            align-items: center;
+            gap: 7px;
+            padding: 9px 11px;
+            border-radius: 10px;
+            border: 1px solid rgba(148, 163, 184, .16);
+            background: rgba(148, 163, 184, .07);
+            color: #dbe5f2;
+            font-size: 11px;
+            line-height: 1.25;
+            font-weight: 600;
+            transition: transform .2s ease, background .2s ease, border-color .2s ease, box-shadow .2s ease;
             cursor: default;
         }
+        .skill-pill::before {
+            content: "";
+            width: 6px;
+            height: 6px;
+            flex: 0 0 6px;
+            border-radius: 50%;
+            background: var(--pill-accent, #00f5d4);
+            box-shadow: 0 0 9px var(--pill-accent, #00f5d4);
+        }
         .skill-pill:hover {
-            transform: translateY(-2px) scale(1.04);
-            filter: brightness(1.04);
-            box-shadow: 0 7px 16px rgba(0, 0, 0, 0.18);
+            transform: translateY(-2px);
+            background: rgba(148, 163, 184, .13);
+            border-color: var(--pill-accent, #00f5d4);
+            box-shadow: 0 7px 18px rgba(0, 0, 0, .18);
+        }
+        .filter-btn {
+            border: 1px solid rgba(148, 163, 184, .18);
+            background: rgba(148, 163, 184, .06);
+            color: #aebbd0;
+            border-radius: 999px;
+            padding: 9px 14px;
+            font-size: 11px;
+            font-weight: 700;
+            transition: all .2s ease;
+        }
+        .filter-btn:hover { border-color: rgba(0, 245, 212, .5); color: #e2e8f0; }
+        .filter-btn.active {
+            background: rgba(0, 245, 212, .13);
+            color: #5fffe5;
+            border-color: rgba(0, 245, 212, .48);
+            box-shadow: 0 0 18px rgba(0, 245, 212, .09);
+        }
+        .toolkit-heading-line {
+            width: 42px;
+            height: 3px;
+            border-radius: 99px;
+            background: linear-gradient(90deg, #00f5d4, #9b5de5);
+        }
+        @media (max-width: 640px) {
+            .toolkit-card { padding: 21px; }
+            .skill-pill { padding: 9px 10px; }
+        }
+        @media (prefers-reduced-motion: reduce) {
+            .toolkit-card, .skill-pill, .filter-btn { transition: none; }
         }
     </style>
 </head>
@@ -171,75 +286,93 @@
     </header>
 
     <!-- Technical Skills Section -->
-    <section id="skills" class="max-w-6xl mx-auto px-6 py-16">
-        <div class="flex flex-col md:flex-row md:items-end justify-between mb-10 gap-4">
-            <div>
-                <span class="text-accentCyan text-xs font-bold uppercase tracking-widest">Capabilities</span>
-                <h2 class="font-display text-3xl font-bold text-white mt-1">Technical & Analytical Toolkit</h2>
+    <section id="skills" class="max-w-6xl mx-auto px-6 py-20">
+        <div class="flex flex-col lg:flex-row lg:items-end justify-between mb-9 gap-6">
+            <div class="max-w-xl">
+                <span class="text-accentCyan text-xs font-bold uppercase tracking-[.24em]">Capabilities & Expertise</span>
+                <h2 class="font-display text-3xl md:text-4xl font-bold text-white mt-3">Technical & Analytical Toolkit</h2>
+                <div class="toolkit-heading-line mt-4"></div>
+                <p class="text-slate-400 text-sm mt-4 leading-7">A practical toolkit for transforming raw data into clear insights, reports and decisions.</p>
             </div>
-            <!-- Interactive Filter Buttons -->
-            <div class="flex flex-wrap gap-2" id="skill-filters">
-                <button onclick="filterSkills('all', this)" class="filter-btn active px-3.5 py-1.5 rounded-lg text-xs font-semibold bg-accentCyan text-darkbg transition">All Stack</button>
-                <button onclick="filterSkills('bi', this)" class="filter-btn px-3.5 py-1.5 rounded-lg text-xs font-semibold bg-white/5 text-slate-300 hover:bg-white/10 transition">BI & Visualization</button>
-                <button onclick="filterSkills('prog', this)" class="filter-btn px-3.5 py-1.5 rounded-lg text-xs font-semibold bg-white/5 text-slate-300 hover:bg-white/10 transition">Programming & SQL</button>
-                <button onclick="filterSkills('excel', this)" class="filter-btn px-3.5 py-1.5 rounded-lg text-xs font-semibold bg-white/5 text-slate-300 hover:bg-white/10 transition">Advanced Excel</button>
-            </div>
-        </div>
-
-        <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6" id="skills-grid">
-            <!-- Card 1: BI -->
-            <div class="glass-card rounded-2xl p-6 skill-card" data-category="bi">
-                <div class="w-10 h-10 rounded-xl bg-accentAmber/15 text-accentAmber flex items-center justify-center mb-4 font-bold text-lg">📊</div>
-                <h3 class="font-display text-lg font-bold text-white mb-3">Business Intelligence</h3>
-                <div class="flex flex-wrap gap-2">
-                    <span class="skill-pill inline-flex items-center px-3 py-1 rounded-md text-xs font-semibold border shadow-sm bg-amber-300 text-slate-950 border-amber-200">Power BI (Advanced)</span>
-                    <span class="skill-pill inline-flex items-center px-3 py-1 rounded-md text-xs font-semibold border shadow-sm bg-orange-300 text-slate-950 border-orange-200">DAX</span>
-                    <span class="skill-pill inline-flex items-center px-3 py-1 rounded-md text-xs font-semibold border shadow-sm bg-cyan-300 text-slate-950 border-cyan-200">Interactive Dashboards</span>
-                    <span class="skill-pill inline-flex items-center px-3 py-1 rounded-md text-xs font-semibold border shadow-sm bg-violet-300 text-slate-950 border-violet-200">Data Modelling</span>
-                    <span class="skill-pill inline-flex items-center px-3 py-1 rounded-md text-xs font-semibold border shadow-sm bg-emerald-300 text-slate-950 border-emerald-200">Relationships</span>
-                    <span class="skill-pill inline-flex items-center px-3 py-1 rounded-md text-xs font-semibold border shadow-sm bg-blue-300 text-slate-950 border-blue-200">Tableau</span>
-                </div>
-            </div>
-
-            <!-- Card 2: Programming & Databases -->
-            <div class="glass-card rounded-2xl p-6 skill-card" data-category="prog">
-                <div class="w-10 h-10 rounded-xl bg-accentCyan/15 text-accentCyan flex items-center justify-center mb-4 font-bold text-lg">🐍</div>
-                <h3 class="font-display text-lg font-bold text-white mb-3">Programming & Databases</h3>
-                <div class="flex flex-wrap gap-2">
-                    <span class="skill-pill inline-flex items-center px-3 py-1 rounded-md text-xs font-semibold border shadow-sm bg-cyan-300 text-slate-950 border-cyan-200">Python</span>
-                    <span class="skill-pill inline-flex items-center px-3 py-1 rounded-md text-xs font-semibold border shadow-sm bg-rose-300 text-slate-950 border-rose-200">Pandas</span>
-                    <span class="skill-pill inline-flex items-center px-3 py-1 rounded-md text-xs font-semibold border shadow-sm bg-yellow-300 text-slate-950 border-yellow-200">NumPy</span>
-                    <span class="skill-pill inline-flex items-center px-3 py-1 rounded-md text-xs font-semibold border shadow-sm bg-purple-300 text-slate-950 border-purple-200">SQL</span>
-                    <span class="skill-pill inline-flex items-center px-3 py-1 rounded-md text-xs font-semibold border shadow-sm bg-sky-300 text-slate-950 border-sky-200">MySQL</span>
-                    <span class="skill-pill inline-flex items-center px-3 py-1 rounded-md text-xs font-semibold border shadow-sm bg-fuchsia-300 text-slate-950 border-fuchsia-200">GitHub</span>
-                </div>
-            </div>
-
-            <!-- Card 3: Excel & Data Analysis -->
-            <div class="glass-card rounded-2xl p-6 skill-card" data-category="excel">
-                <div class="w-10 h-10 rounded-xl bg-accentPink/15 text-accentPink flex items-center justify-center mb-4 font-bold text-lg">📈</div>
-                <h3 class="font-display text-lg font-bold text-white mb-3">Data Analysis & Excel</h3>
-                <div class="flex flex-wrap gap-2">
-                    <span class="skill-pill inline-flex items-center px-3 py-1 rounded-md text-xs font-semibold border shadow-sm bg-pink-300 text-slate-950 border-pink-200">MS Excel (Advanced)</span>
-                    <span class="skill-pill inline-flex items-center px-3 py-1 rounded-md text-xs font-semibold border shadow-sm bg-blue-300 text-slate-950 border-blue-200">XLOOKUP / VLOOKUP</span>
-                    <span class="skill-pill inline-flex items-center px-3 py-1 rounded-md text-xs font-semibold border shadow-sm bg-purple-300 text-slate-950 border-purple-200">INDEX-MATCH</span>
-                    <span class="skill-pill inline-flex items-center px-3 py-1 rounded-md text-xs font-semibold border shadow-sm bg-teal-300 text-slate-950 border-teal-200">Pivot Tables & Charts</span>
-                    <span class="skill-pill inline-flex items-center px-3 py-1 rounded-md text-xs font-semibold border shadow-sm bg-emerald-300 text-slate-950 border-emerald-200">Data Cleaning</span>
-                    <span class="skill-pill inline-flex items-center px-3 py-1 rounded-md text-xs font-semibold border shadow-sm bg-rose-300 text-slate-950 border-rose-200">Statistics</span>
-                </div>
+            <div class="flex flex-wrap gap-2" id="skill-filters" aria-label="Filter technical skills">
+                <button onclick="filterSkills('all', this)" class="filter-btn active">All Skills</button>
+                <button onclick="filterSkills('bi', this)" class="filter-btn">BI & Visualization</button>
+                <button onclick="filterSkills('prog', this)" class="filter-btn">Programming & SQL</button>
+                <button onclick="filterSkills('excel', this)" class="filter-btn">Excel & Analysis</button>
             </div>
         </div>
 
-        <!-- Soft Skills Bar -->
-        <div class="mt-6 glass-card rounded-2xl p-5 flex flex-wrap items-center justify-between gap-4">
-            <span class="text-xs font-bold uppercase tracking-wider text-accentPurple">Core Strengths:</span>
-            <div class="flex flex-wrap gap-2">
-                <span class="px-3 py-1 rounded-full text-xs bg-white/5 text-slate-300">Analytical Thinking</span>
-                <span class="px-3 py-1 rounded-full text-xs bg-white/5 text-slate-300">Problem-Solving</span>
-                <span class="px-3 py-1 rounded-full text-xs bg-white/5 text-slate-300">Teamwork</span>
-                <span class="px-3 py-1 rounded-full text-xs bg-white/5 text-slate-300">Time Management</span>
-                <span class="px-3 py-1 rounded-full text-xs bg-white/5 text-slate-300">Quick Learning</span>
-                <span class="px-3 py-1 rounded-full text-xs bg-white/5 text-slate-300">Communication Skills</span>
+        <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-5" id="skills-grid">
+            <article class="toolkit-card rounded-2xl p-6 skill-card" data-category="bi" style="--tool-accent:#f6c85f;--tool-glow:#f6c85f;--tool-icon-bg:rgba(246,200,95,.10);--tool-border:rgba(246,200,95,.28);--tool-shadow:rgba(246,200,95,.10)">
+                <div class="flex items-start justify-between gap-3 mb-6">
+                    <div class="toolkit-icon">BI</div>
+                    <span class="toolkit-count">01 / 03 &nbsp;·&nbsp; 06 TOOLS</span>
+                </div>
+                <h3 class="font-display text-lg font-bold text-white">Business Intelligence</h3>
+                <p class="toolkit-description mt-2 mb-5">Dashboards, reporting and visual data modelling.</p>
+                <div class="flex flex-wrap gap-2">
+                    <span class="skill-pill" style="--pill-accent:#f6c85f">Power BI <span class="text-amber-300 text-[9px] uppercase tracking-wider">Advanced</span></span>
+                    <span class="skill-pill" style="--pill-accent:#fb923c">DAX</span>
+                    <span class="skill-pill" style="--pill-accent:#22d3ee">Interactive Dashboards</span>
+                    <span class="skill-pill" style="--pill-accent:#a78bfa">Data Modelling</span>
+                    <span class="skill-pill" style="--pill-accent:#34d399">Relationships</span>
+                    <span class="skill-pill" style="--pill-accent:#60a5fa">Tableau</span>
+                </div>
+            </article>
+
+            <article class="toolkit-card rounded-2xl p-6 skill-card" data-category="prog" style="--tool-accent:#48d9d0;--tool-glow:#48d9d0;--tool-icon-bg:rgba(72,217,208,.10);--tool-border:rgba(72,217,208,.28);--tool-shadow:rgba(72,217,208,.10)">
+                <div class="flex items-start justify-between gap-3 mb-6">
+                    <div class="toolkit-icon">DEV</div>
+                    <span class="toolkit-count">02 / 03 &nbsp;·&nbsp; 06 TOOLS</span>
+                </div>
+                <h3 class="font-display text-lg font-bold text-white">Programming & Databases</h3>
+                <p class="toolkit-description mt-2 mb-5">Data preparation, analysis and database querying.</p>
+                <div class="flex flex-wrap gap-2">
+                    <span class="skill-pill" style="--pill-accent:#38bdf8">Python</span>
+                    <span class="skill-pill" style="--pill-accent:#fb7185">Pandas</span>
+                    <span class="skill-pill" style="--pill-accent:#facc15">NumPy</span>
+                    <span class="skill-pill" style="--pill-accent:#c084fc">SQL</span>
+                    <span class="skill-pill" style="--pill-accent:#38bdf8">MySQL</span>
+                    <span class="skill-pill" style="--pill-accent:#e879f9">GitHub</span>
+                </div>
+            </article>
+
+            <article class="toolkit-card rounded-2xl p-6 skill-card" data-category="excel" style="--tool-accent:#55d6a5;--tool-glow:#55d6a5;--tool-icon-bg:rgba(85,214,165,.10);--tool-border:rgba(85,214,165,.28);--tool-shadow:rgba(85,214,165,.10)">
+                <div class="flex items-start justify-between gap-3 mb-6">
+                    <div class="toolkit-icon">DATA</div>
+                    <span class="toolkit-count">03 / 03 &nbsp;·&nbsp; 06 TOOLS</span>
+                </div>
+                <h3 class="font-display text-lg font-bold text-white">Data Analysis & Excel</h3>
+                <p class="toolkit-description mt-2 mb-5">Spreadsheet techniques, data quality and statistics.</p>
+                <div class="flex flex-wrap gap-2">
+                    <span class="skill-pill" style="--pill-accent:#f472b6">MS Excel <span class="text-pink-300 text-[9px] uppercase tracking-wider">Advanced</span></span>
+                    <span class="skill-pill" style="--pill-accent:#60a5fa">XLOOKUP / VLOOKUP</span>
+                    <span class="skill-pill" style="--pill-accent:#c084fc">INDEX-MATCH</span>
+                    <span class="skill-pill" style="--pill-accent:#2dd4bf">Pivot Tables & Charts</span>
+                    <span class="skill-pill" style="--pill-accent:#34d399">Data Cleaning</span>
+                    <span class="skill-pill" style="--pill-accent:#fb7185">Statistics</span>
+                </div>
+            </article>
+        </div>
+
+        <div class="mt-7 toolkit-card rounded-2xl px-5 py-5" style="--tool-accent:#a78bfa;--tool-glow:#a78bfa;--tool-icon-bg:rgba(167,139,250,.10);--tool-border:rgba(167,139,250,.24);--tool-shadow:rgba(167,139,250,.08)">
+            <div class="flex flex-col md:flex-row md:items-center gap-4">
+                <div class="flex items-center gap-3 md:min-w-[170px]">
+                    <div class="toolkit-icon">CORE</div>
+                    <div>
+                        <span class="block text-white text-sm font-bold">Core Strengths</span>
+                        <span class="block text-slate-500 text-[10px] mt-1 uppercase tracking-wider">Professional skills</span>
+                    </div>
+                </div>
+                <div class="hidden md:block w-px h-10 bg-white/10"></div>
+                <div class="flex flex-wrap gap-2">
+                    <span class="skill-pill" style="--pill-accent:#a78bfa">Analytical Thinking</span>
+                    <span class="skill-pill" style="--pill-accent:#60a5fa">Problem-Solving</span>
+                    <span class="skill-pill" style="--pill-accent:#34d399">Teamwork</span>
+                    <span class="skill-pill" style="--pill-accent:#f6c85f">Time Management</span>
+                    <span class="skill-pill" style="--pill-accent:#22d3ee">Quick Learning</span>
+                    <span class="skill-pill" style="--pill-accent:#f472b6">Communication Skills</span>
+                </div>
             </div>
         </div>
     </section>
