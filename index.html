@@ -354,79 +354,115 @@
 
         <div class="grid md:grid-cols-3 gap-6">
             <!-- Project 1: Banking Management System -->
-            <div class="glass-card rounded-2xl overflow-hidden flex flex-col justify-between border-t-2 border-t-accentCyan">
-                <div>
-                    <div class="relative h-44 bg-gradient-to-br from-slate-900 via-cyan-950 to-slate-800 flex items-center justify-center overflow-hidden">
-                        <div class="absolute inset-0 opacity-20" style="background-image: radial-gradient(#67e8f9 1px, transparent 1px); background-size: 18px 18px;"></div>
-                        <svg viewBox="0 0 520 220" role="img" aria-label="Illustration of a digital bank building and ATM card" class="relative w-full h-full p-5">
-                            <defs>
-                                <linearGradient id="bankGlow" x1="0" x2="1" y1="0" y2="1"><stop offset="0" stop-color="#22d3ee"/><stop offset="1" stop-color="#0f766e"/></linearGradient>
-                            </defs>
-                            <rect x="18" y="18" width="484" height="184" rx="18" fill="#0f172a" stroke="#155e75" stroke-width="2"/>
-                            <path d="M75 83 L170 35 L265 83 Z" fill="url(#bankGlow)" opacity=".95"/>
-                            <rect x="86" y="86" width="168" height="8" rx="4" fill="#67e8f9"/>
-                            <g fill="#164e63" stroke="#67e8f9" stroke-width="3">
-                                <rect x="94" y="100" width="22" height="65" rx="4"/><rect x="132" y="100" width="22" height="65" rx="4"/><rect x="170" y="100" width="22" height="65" rx="4"/><rect x="208" y="100" width="22" height="65" rx="4"/>
-                            </g>
-                            <rect x="77" y="168" width="186" height="9" rx="4" fill="#22d3ee"/>
-                            <rect x="306" y="60" width="142" height="96" rx="12" fill="#0e7490" stroke="#a5f3fc" stroke-width="3"/>
-                            <rect x="321" y="76" width="112" height="12" rx="4" fill="#cffafe" opacity=".9"/>
-                            <rect x="321" y="98" width="72" height="7" rx="3" fill="#67e8f9"/>
-                            <rect x="321" y="114" width="112" height="26" rx="6" fill="#082f49"/>
-                            <circle cx="415" cy="127" r="5" fill="#2dd4bf"/>
-                            <text x="377" y="181" text-anchor="middle" fill="#a5f3fc" font-size="13" font-family="Arial" letter-spacing="3">PYTHON BANK</text>
-                        </svg>
-                    </div>
-                    <div class="px-5 pt-5">
-                        <div class="flex items-center justify-between mb-3">
-                            <span class="text-xs font-bold uppercase tracking-widest text-accentCyan">Application Preview</span>
-                            <span class="text-[10px] text-slate-500">Actual program screenshots</span>
+            <article class="glass-card rounded-3xl overflow-hidden flex flex-col border border-cyan-400/20 shadow-xl shadow-cyan-950/20 transition duration-300 hover:-translate-y-1 hover:border-cyan-300/50">
+                <div class="relative overflow-hidden bg-gradient-to-br from-cyan-50 via-sky-50 to-white px-6 py-7">
+                    <div class="absolute -right-8 -top-12 h-44 w-44 rounded-full bg-cyan-200/40 blur-2xl"></div>
+                    <div class="relative flex items-center justify-between gap-4">
+                        <div>
+                            <span class="inline-flex items-center gap-2 rounded-full border border-teal-200 bg-white/80 px-3 py-1 text-[10px] font-bold uppercase tracking-[0.18em] text-teal-800">
+                                <span class="h-1.5 w-1.5 rounded-full bg-teal-500"></span> Python Project
+                            </span>
+                            <h3 class="mt-3 font-display text-2xl font-bold tracking-tight text-slate-900">Banking Management<br>System</h3>
+                            <p class="mt-2 text-xs font-medium text-slate-600">A simple, secure-style console banking simulation</p>
                         </div>
-                        <div class="grid grid-cols-2 gap-3">
-                            <figure class="min-w-0 rounded-xl overflow-hidden border border-white/10 bg-slate-950">
-                                <img src="https://raw.githubusercontent.com/lakshaykumar20054-debug/Banking-Management-System/main/screenshots/login-screen.png"
-                                     alt="Banking Management System login screen with account number hidden"
-                                     loading="lazy" class="block w-full h-24 object-contain p-2">
-                                <figcaption class="px-3 py-2 text-[11px] font-medium text-slate-300 border-t border-white/10">Login Screen</figcaption>
-                            </figure>
-                            <figure class="min-w-0 rounded-xl overflow-hidden border border-white/10 bg-slate-950">
-                                <img src="https://raw.githubusercontent.com/lakshaykumar20054-debug/Banking-Management-System/main/screenshots/main-menu.png"
-                                     alt="Banking Management System main menu showing seven available options"
-                                     loading="lazy" class="block w-full h-24 object-contain p-2">
-                                <figcaption class="px-3 py-2 text-[11px] font-medium text-slate-300 border-t border-white/10">Main Menu</figcaption>
-                            </figure>
-                            <figure class="col-span-2 min-w-0 rounded-xl overflow-hidden border border-white/10 bg-slate-950">
-                                <img src="https://raw.githubusercontent.com/lakshaykumar20054-debug/Banking-Management-System/main/screenshots/mini-statement.png"
-                                     alt="Mini statement showing account opening, PIN change, deposit and withdrawal transactions"
-                                     loading="lazy" class="block w-full h-28 object-contain p-2">
-                                <figcaption class="px-3 py-2 text-[11px] font-medium text-slate-300 border-t border-white/10">Mini Statement · Transaction History</figcaption>
-                            </figure>
+                        <div class="relative flex h-24 w-24 shrink-0 items-center justify-center rounded-2xl border border-cyan-100 bg-white/90 shadow-lg shadow-cyan-900/10">
+                            <svg viewBox="0 0 96 96" role="img" aria-label="Bank building icon" class="h-20 w-20">
+                                <path d="M12 36 48 15l36 21H12Z" fill="#0f766e"/>
+                                <path d="M18 40h60v7H18zM21 74h54v7H21zM14 82h68v5H14z" fill="#155e75"/>
+                                <g fill="#67e8f9" stroke="#0e7490" stroke-width="2">
+                                    <rect x="23" y="49" width="9" height="23" rx="2"/><rect x="43.5" y="49" width="9" height="23" rx="2"/><rect x="64" y="49" width="9" height="23" rx="2"/>
+                                </g>
+                                <circle cx="48" cy="29" r="4" fill="#ecfeff"/>
+                            </svg>
                         </div>
                     </div>
-                    <div class="p-6">
-                        <div class="flex justify-between items-center mb-4">
-                            <span class="px-2.5 py-1 rounded-md text-xs font-semibold bg-accentCyan/15 text-accentCyan">Python • OOP</span>
-                            <span class="text-slate-500 text-xs">Console App</span>
+                    <div class="absolute bottom-0 left-0 h-1 w-full bg-gradient-to-r from-teal-500 via-cyan-400 to-sky-300"></div>
+                </div>
+
+                <div class="flex flex-1 flex-col p-5 sm:p-6">
+                    <div class="mb-4 flex flex-wrap items-center gap-2">
+                        <span class="rounded-lg bg-cyan-400/10 px-3 py-1.5 text-[11px] font-semibold text-cyan-200">Python 3</span>
+                        <span class="rounded-lg bg-cyan-400/10 px-3 py-1.5 text-[11px] font-semibold text-cyan-200">OOP</span>
+                        <span class="rounded-lg bg-cyan-400/10 px-3 py-1.5 text-[11px] font-semibold text-cyan-200">JSON Storage</span>
+                        <span class="ml-auto rounded-full border border-white/10 px-3 py-1 text-[10px] font-medium text-slate-400">Console Application</span>
+                    </div>
+
+                    <div class="mb-5">
+                        <div class="flex items-center justify-between gap-3">
+                            <h4 class="text-sm font-bold text-white">Application Preview</h4>
+                            <span class="text-[10px] uppercase tracking-wider text-slate-500">Real project screens</span>
                         </div>
-                        <h3 class="font-display text-xl font-bold text-white mb-2">Banking Management System</h3>
-                        <p class="text-sm text-slate-400 mb-4">
-                            A menu-driven banking simulation built with Python OOP and JSON storage. Account details, balance, PIN changes and transaction history persist between sessions.
-                        </p>
-                        <ul class="space-y-2 text-xs text-slate-300 mb-5">
-                            <li>• PIN login with limited attempts</li>
-                            <li>• Balance inquiry, deposits & withdrawals</li>
-                            <li>• PIN changes saved between sessions</li>
-                            <li>• JSON storage for balance and transaction history</li>
-                            <li>• Salted PIN hashing and input validation</li>
-                        </ul>
-                        <p class="text-xs text-slate-400 mb-4"><span class="text-accentCyan font-semibold">Tools:</span> Python 3, OOP, JSON, File Handling, hashlib, secrets, Exception Handling, DateTime</p>
-                        <a href="https://github.com/lakshaykumar20054-debug/Banking-Management-System" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-accentCyan/15 text-accentCyan hover:bg-accentCyan/25 text-xs font-semibold transition">
-                            View GitHub Repository <span aria-hidden="true">↗</span>
+                        <div class="mt-3 grid grid-cols-2 gap-3">
+                            <figure class="min-w-0 overflow-hidden rounded-xl border border-slate-200 bg-slate-50 shadow-sm">
+                                <div class="flex h-28 items-center justify-center overflow-hidden bg-slate-50 p-2">
+                                    <img src="https://raw.githubusercontent.com/lakshaykumar20054-debug/Banking-Management-System/main/screenshots/login-screen.png"
+                                         alt="Banking application login prompt"
+                                         loading="lazy" class="h-full w-full object-contain [filter:invert(1)]">
+                                </div>
+                                <figcaption class="border-t border-slate-200 bg-white px-3 py-2 text-[11px] font-semibold text-slate-700">01 · Login Screen</figcaption>
+                            </figure>
+                            <figure class="min-w-0 overflow-hidden rounded-xl border border-slate-200 bg-slate-50 shadow-sm">
+                                <div class="flex h-28 items-center justify-center overflow-hidden bg-slate-50 p-2">
+                                    <img src="https://raw.githubusercontent.com/lakshaykumar20054-debug/Banking-Management-System/main/screenshots/main-menu.png"
+                                         alt="Banking application main menu"
+                                         loading="lazy" class="h-full w-full object-contain [filter:invert(1)]">
+                                </div>
+                                <figcaption class="border-t border-slate-200 bg-white px-3 py-2 text-[11px] font-semibold text-slate-700">02 · Main Menu</figcaption>
+                            </figure>
+                            <figure class="col-span-2 min-w-0 overflow-hidden rounded-xl border border-slate-200 bg-slate-50 shadow-sm">
+                                <div class="flex h-32 items-center justify-center overflow-hidden bg-slate-50 p-2">
+                                    <img src="https://raw.githubusercontent.com/lakshaykumar20054-debug/Banking-Management-System/main/screenshots/mini-statement.png"
+                                         alt="Banking application mini statement with deposit and withdrawal records"
+                                         loading="lazy" class="h-full w-full object-contain [filter:invert(1)]">
+                                </div>
+                                <figcaption class="border-t border-slate-200 bg-white px-3 py-2 text-[11px] font-semibold text-slate-700">03 · Mini Statement &amp; Transaction History</figcaption>
+                            </figure>
+                        </div>
+                    </div>
+
+                    <div class="mb-5">
+                        <h4 class="mb-3 text-sm font-bold text-white">Key Features</h4>
+                        <div class="grid grid-cols-2 gap-2">
+                            <div class="rounded-xl border border-white/10 bg-white/[0.03] p-3">
+                                <p class="text-xs font-semibold text-slate-200">Account Login</p>
+                                <p class="mt-1 text-[10px] leading-relaxed text-slate-400">PIN authentication with limited attempts</p>
+                            </div>
+                            <div class="rounded-xl border border-white/10 bg-white/[0.03] p-3">
+                                <p class="text-xs font-semibold text-slate-200">Banking Operations</p>
+                                <p class="mt-1 text-[10px] leading-relaxed text-slate-400">Balance, deposits and withdrawals</p>
+                            </div>
+                            <div class="rounded-xl border border-white/10 bg-white/[0.03] p-3">
+                                <p class="text-xs font-semibold text-slate-200">PIN Management</p>
+                                <p class="mt-1 text-[10px] leading-relaxed text-slate-400">Change PIN with saved updates</p>
+                            </div>
+                            <div class="rounded-xl border border-white/10 bg-white/[0.03] p-3">
+                                <p class="text-xs font-semibold text-slate-200">Transaction History</p>
+                                <p class="mt-1 text-[10px] leading-relaxed text-slate-400">JSON-based persistent records</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="mb-5">
+                        <h4 class="mb-2 text-[10px] font-bold uppercase tracking-[0.16em] text-slate-500">Technology Stack</h4>
+                        <div class="flex flex-wrap gap-2">
+                            <span class="rounded-md border border-white/10 px-2.5 py-1 text-[10px] text-slate-300">Python</span>
+                            <span class="rounded-md border border-white/10 px-2.5 py-1 text-[10px] text-slate-300">OOP</span>
+                            <span class="rounded-md border border-white/10 px-2.5 py-1 text-[10px] text-slate-300">JSON</span>
+                            <span class="rounded-md border border-white/10 px-2.5 py-1 text-[10px] text-slate-300">File Handling</span>
+                            <span class="rounded-md border border-white/10 px-2.5 py-1 text-[10px] text-slate-300">hashlib</span>
+                            <span class="rounded-md border border-white/10 px-2.5 py-1 text-[10px] text-slate-300">Exception Handling</span>
+                        </div>
+                    </div>
+
+                    <div class="mt-auto border-t border-white/10 pt-4">
+                        <a href="https://github.com/lakshaykumar20054-debug/Banking-Management-System" target="_blank" rel="noopener noreferrer"
+                           class="inline-flex w-full items-center justify-center gap-2 rounded-xl bg-gradient-to-r from-cyan-500 to-teal-500 px-4 py-3 text-sm font-bold text-slate-950 shadow-lg shadow-cyan-950/20 transition hover:from-cyan-400 hover:to-teal-400">
+                            View Project on GitHub <span aria-hidden="true">↗</span>
                         </a>
-                        <p class="text-[11px] text-slate-500 mt-3">Run locally with Python • No browser live demo (console application)</p>
+                        <p class="mt-3 text-center text-[10px] text-slate-500">Run locally with Python · Educational project</p>
                     </div>
                 </div>
-            </div>
+            </article>
 
             <!-- Project 2 -->
             <div class="glass-card rounded-2xl p-6 flex flex-col justify-between border-t-2 border-t-accentPurple">
