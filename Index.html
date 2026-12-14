@@ -1,0 +1,515 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lakshay Kumar | Data Analyst Portfolio</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                        display: ['Space Grotesk', 'sans-serif'],
+                    },
+                    colors: {
+                        darkbg: '#09090f',
+                        cardbg: '#12131f',
+                        accentCyan: '#00f5d4',
+                        accentPurple: '#9b5de5',
+                        accentPink: '#f15bb5',
+                        accentAmber: '#fee440',
+                        accentBlue: '#00bbf9',
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        body {
+            background-color: #09090f;
+            color: #e2e8f0;
+            overflow-x: hidden;
+        }
+        .gradient-text {
+            background: linear-gradient(135deg, #00f5d4 0%, #00bbf9 40%, #9b5de5 75%, #f15bb5 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+        .glass-card {
+            background: rgba(18, 19, 31, 0.75);
+            backdrop-filter: blur(14px);
+            border: 1px solid rgba(255, 255, 255, 0.08);
+            transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+        .glass-card:hover {
+            transform: translateY(-4px);
+            border-color: rgba(0, 245, 212, 0.4);
+            box-shadow: 0 12px 30px -10px rgba(0, 245, 212, 0.18), 0 8px 20px -10px rgba(155, 93, 229, 0.2);
+        }
+        .blob {
+            position: fixed;
+            border-radius: 50%;
+            filter: blur(90px);
+            z-index: -1;
+            opacity: 0.28;
+            animation: float 14s infinite alternate ease-in-out;
+        }
+        @keyframes float {
+            0% { transform: translate(0, 0) scale(1); }
+            100% { transform: translate(40px, -40px) scale(1.1); }
+        }
+        .skill-pill {
+            transition: all 0.2s ease;
+        }
+        .skill-pill:hover {
+            transform: scale(1.05);
+        }
+    </style>
+</head>
+<body class="antialiased selection:bg-accentCyan selection:text-darkbg">
+
+    <!-- Ambient Colorful Background Blobs -->
+    <div class="blob bg-accentPurple w-96 h-96 top-[-50px] left-[-80px]"></div>
+    <div class="blob bg-accentCyan w-80 h-80 top-[35%] right-[-60px]" style="animation-delay: 3s;"></div>
+    <div class="blob bg-accentPink w-96 h-96 bottom-[-100px] left-[25%]" style="animation-delay: 6s;"></div>
+
+    <!-- Navigation -->
+    <nav class="sticky top-0 z-50 backdrop-blur-md bg-[#09090f]/80 border-b border-white/10">
+        <div class="max-w-6xl mx-auto px-6 py-4 flex justify-between items-center">
+            <a href="#" class="font-display text-xl font-bold tracking-tight flex items-center gap-2">
+                <span class="w-3 h-3 rounded-full bg-gradient-to-tr from-accentCyan to-accentPink animate-pulse"></span>
+                <span class="text-white">Lakshay<span class="text-accentCyan">.Data</span></span>
+            </a>
+            <div class="hidden md:flex items-center gap-7 text-sm font-medium text-slate-300">
+                <a href="#about" class="hover:text-accentCyan transition">About</a>
+                <a href="#skills" class="hover:text-accentBlue transition">Skills</a>
+                <a href="#experience" class="hover:text-accentPurple transition">Experience</a>
+                <a href="#projects" class="hover:text-accentPink transition">Projects</a>
+                <a href="#education" class="hover:text-accentAmber transition">Education</a>
+            </div>
+            <a href="#contact" class="px-4 py-2 rounded-full text-sm font-semibold bg-gradient-to-r from-accentCyan to-accentBlue text-darkbg hover:opacity-90 transition shadow-lg shadow-accentCyan/20">
+                Hire Me
+            </a>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header id="about" class="max-w-6xl mx-auto px-6 pt-16 pb-20 md:pt-24 md:pb-28">
+        <div class="grid md:grid-cols-12 gap-12 items-center">
+            <div class="md:col-span-8 space-y-6">
+                <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-white/5 border border-accentCyan/30 text-accentCyan text-xs font-semibold tracking-wide uppercase">
+                    <span class="w-2 h-2 rounded-full bg-accentCyan animate-ping"></span>
+                    Available for Data Analyst Roles & Internships
+                </div>
+                
+                <h1 class="font-display text-4xl sm:text-6xl font-bold tracking-tight text-white leading-[1.1]">
+                    Hi, I'm <span class="gradient-text">Lakshay Kumar</span>
+                </h1>
+                
+                <p class="text-xl sm:text-2xl font-display font-medium text-slate-300">
+                    Data Analyst | MBA Candidate & B.Com (Hons) Graduate
+                </p>
+
+                <p class="text-slate-400 text-base sm:text-lg leading-relaxed max-w-2xl">
+                    Transforming raw business data into actionable visual insights. Equipped with strong analytical foundations in <span class="text-accentCyan font-medium">Power BI</span>, <span class="text-accentBlue font-medium">SQL</span>, <span class="text-accentPurple font-medium">Python</span>, and <span class="text-accentPink font-medium">Advanced Excel</span> to drive smarter business performance and informed decision-making.
+                </p>
+
+                <div class="flex flex-wrap items-center gap-4 pt-2">
+                    <a href="#projects" class="px-6 py-3 rounded-xl font-semibold bg-gradient-to-r from-accentCyan via-accentBlue to-accentPurple text-darkbg hover:shadow-lg hover:shadow-accentCyan/25 transition">
+                        Explore Projects
+                    </a>
+                    <a href="mailto:lakshaykumar20054@gmail.com" class="px-6 py-3 rounded-xl font-semibold bg-white/5 border border-white/15 text-white hover:bg-white/10 transition flex items-center gap-2">
+                        <svg class="w-4 h-4 text-accentPink" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"></path></svg>
+                        lakshaykumar20054@gmail.com
+                    </a>
+                </div>
+            </div>
+
+            <!-- Recruiter Quick-Stats Card -->
+            <div class="md:col-span-4">
+                <div class="glass-card rounded-2xl p-6 border-t-2 border-t-accentCyan relative overflow-hidden">
+                    <div class="absolute top-0 right-0 w-24 h-24 bg-accentPurple/20 rounded-bl-full"></div>
+                    <h2 class="font-display text-lg font-bold text-white mb-4 flex items-center gap-2">
+                        <span class="text-accentAmber">⚡</span> Recruiter Snapshot
+                    </h2>
+                    <ul class="space-y-4 text-sm">
+                        <li class="flex justify-between items-center border-b border-white/10 pb-2.5">
+                            <span class="text-slate-400">Location</span>
+                            <span class="font-medium text-white">Rewari, Haryana</span>
+                        </li>
+                        <li class="flex justify-between items-center border-b border-white/10 pb-2.5">
+                            <span class="text-slate-400">Current Study</span>
+                            <span class="font-medium text-accentCyan">MBA (2026–2028)</span>
+                        </li>
+                        <li class="flex justify-between items-center border-b border-white/10 pb-2.5">
+                            <span class="text-slate-400">Undergrad</span>
+                            <span class="font-medium text-white">B.Com (Hons) • 7.56 CGPA</span>
+                        </li>
+                        <li class="flex justify-between items-center border-b border-white/10 pb-2.5">
+                            <span class="text-slate-400">Core Stack</span>
+                            <span class="font-medium text-accentPink">Power BI, SQL, Python, Excel</span>
+                        </li>
+                        <li class="flex justify-between items-center">
+                            <span class="text-slate-400">Languages</span>
+                            <span class="font-medium text-white">English, Hindi</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Technical Skills Section -->
+    <section id="skills" class="max-w-6xl mx-auto px-6 py-16">
+        <div class="flex flex-col md:flex-row md:items-end justify-between mb-10 gap-4">
+            <div>
+                <span class="text-accentCyan text-xs font-bold uppercase tracking-widest">Capabilities</span>
+                <h2 class="font-display text-3xl font-bold text-white mt-1">Technical & Analytical Toolkit</h2>
+            </div>
+            <!-- Interactive Filter Buttons -->
+            <div class="flex flex-wrap gap-2" id="skill-filters">
+                <button onclick="filterSkills('all', this)" class="filter-btn active px-3.5 py-1.5 rounded-lg text-xs font-semibold bg-accentCyan text-darkbg transition">All Stack</button>
+                <button onclick="filterSkills('bi', this)" class="filter-btn px-3.5 py-1.5 rounded-lg text-xs font-semibold bg-white/5 text-slate-300 hover:bg-white/10 transition">BI & Visualization</button>
+                <button onclick="filterSkills('prog', this)" class="filter-btn px-3.5 py-1.5 rounded-lg text-xs font-semibold bg-white/5 text-slate-300 hover:bg-white/10 transition">Programming & SQL</button>
+                <button onclick="filterSkills('excel', this)" class="filter-btn px-3.5 py-1.5 rounded-lg text-xs font-semibold bg-white/5 text-slate-300 hover:bg-white/10 transition">Advanced Excel</button>
+            </div>
+        </div>
+
+        <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6" id="skills-grid">
+            <!-- Card 1: BI -->
+            <div class="glass-card rounded-2xl p-6 skill-card" data-category="bi">
+                <div class="w-10 h-10 rounded-xl bg-accentAmber/15 text-accentAmber flex items-center justify-center mb-4 font-bold text-lg">📊</div>
+                <h3 class="font-display text-lg font-bold text-white mb-3">Business Intelligence</h3>
+                <div class="flex flex-wrap gap-2">
+                    <span class="skill-pill px-3 py-1 rounded-md text-xs font-medium bg-accentAmber/15 text-accentAmber border border-accentAmber/30">Power BI (Advanced)</span>
+                    <span class="skill-pill px-3 py-1 rounded-md text-xs font-medium bg-white/5 text-slate-200 border border-white/10">DAX</span>
+                    <span class="skill-pill px-3 py-1 rounded-md text-xs font-medium bg-white/5 text-slate-200 border border-white/10">Interactive Dashboards</span>
+                    <span class="skill-pill px-3 py-1 rounded-md text-xs font-medium bg-white/5 text-slate-200 border border-white/10">Data Modelling</span>
+                    <span class="skill-pill px-3 py-1 rounded-md text-xs font-medium bg-white/5 text-slate-200 border border-white/10">Relationships</span>
+                    <span class="skill-pill px-3 py-1 rounded-md text-xs font-medium bg-accentBlue/15 text-accentBlue border border-accentBlue/30">Tableau</span>
+                </div>
+            </div>
+
+            <!-- Card 2: Programming & Databases -->
+            <div class="glass-card rounded-2xl p-6 skill-card" data-category="prog">
+                <div class="w-10 h-10 rounded-xl bg-accentCyan/15 text-accentCyan flex items-center justify-center mb-4 font-bold text-lg">🐍</div>
+                <h3 class="font-display text-lg font-bold text-white mb-3">Programming & Databases</h3>
+                <div class="flex flex-wrap gap-2">
+                    <span class="skill-pill px-3 py-1 rounded-md text-xs font-medium bg-accentCyan/15 text-accentCyan border border-accentCyan/30">Python</span>
+                    <span class="skill-pill px-3 py-1 rounded-md text-xs font-medium bg-white/5 text-slate-200 border border-white/10">Pandas</span>
+                    <span class="skill-pill px-3 py-1 rounded-md text-xs font-medium bg-white/5 text-slate-200 border border-white/10">NumPy</span>
+                    <span class="skill-pill px-3 py-1 rounded-md text-xs font-medium bg-accentPurple/15 text-accentPurple border border-accentPurple/30">SQL</span>
+                    <span class="skill-pill px-3 py-1 rounded-md text-xs font-medium bg-white/5 text-slate-200 border border-white/10">MySQL</span>
+                    <span class="skill-pill px-3 py-1 rounded-md text-xs font-medium bg-white/5 text-slate-200 border border-white/10">GitHub</span>
+                </div>
+            </div>
+
+            <!-- Card 3: Excel & Data Analysis -->
+            <div class="glass-card rounded-2xl p-6 skill-card" data-category="excel">
+                <div class="w-10 h-10 rounded-xl bg-accentPink/15 text-accentPink flex items-center justify-center mb-4 font-bold text-lg">📈</div>
+                <h3 class="font-display text-lg font-bold text-white mb-3">Data Analysis & Excel</h3>
+                <div class="flex flex-wrap gap-2">
+                    <span class="skill-pill px-3 py-1 rounded-md text-xs font-medium bg-accentPink/15 text-accentPink border border-accentPink/30">MS Excel (Advanced)</span>
+                    <span class="skill-pill px-3 py-1 rounded-md text-xs font-medium bg-white/5 text-slate-200 border border-white/10">XLOOKUP / VLOOKUP</span>
+                    <span class="skill-pill px-3 py-1 rounded-md text-xs font-medium bg-white/5 text-slate-200 border border-white/10">INDEX-MATCH</span>
+                    <span class="skill-pill px-3 py-1 rounded-md text-xs font-medium bg-white/5 text-slate-200 border border-white/10">Pivot Tables & Charts</span>
+                    <span class="skill-pill px-3 py-1 rounded-md text-xs font-medium bg-white/5 text-slate-200 border border-white/10">Data Cleaning</span>
+                    <span class="skill-pill px-3 py-1 rounded-md text-xs font-medium bg-white/5 text-slate-200 border border-white/10">Statistics</span>
+                </div>
+            </div>
+        </div>
+
+        <!-- Soft Skills Bar -->
+        <div class="mt-6 glass-card rounded-2xl p-5 flex flex-wrap items-center justify-between gap-4">
+            <span class="text-xs font-bold uppercase tracking-wider text-accentPurple">Core Strengths:</span>
+            <div class="flex flex-wrap gap-2">
+                <span class="px-3 py-1 rounded-full text-xs bg-white/5 text-slate-300">Analytical Thinking</span>
+                <span class="px-3 py-1 rounded-full text-xs bg-white/5 text-slate-300">Problem-Solving</span>
+                <span class="px-3 py-1 rounded-full text-xs bg-white/5 text-slate-300">Teamwork</span>
+                <span class="px-3 py-1 rounded-full text-xs bg-white/5 text-slate-300">Time Management</span>
+                <span class="px-3 py-1 rounded-full text-xs bg-white/5 text-slate-300">Quick Learning</span>
+                <span class="px-3 py-1 rounded-full text-xs bg-white/5 text-slate-300">Communication Skills</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- Experience Section -->
+    <section id="experience" class="max-w-6xl mx-auto px-6 py-16">
+        <span class="text-accentPurple text-xs font-bold uppercase tracking-widest">Work History</span>
+        <h2 class="font-display text-3xl font-bold text-white mt-1 mb-8">Internship Experience</h2>
+
+        <div class="glass-card rounded-2xl p-8 border-l-4 border-l-accentPurple">
+            <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 mb-4">
+                <div>
+                    <h3 class="font-display text-xl font-bold text-white">Digital Marketing Intern</h3>
+                    <p class="text-accentCyan font-medium">Interns Tech Pvt. Ltd.</p>
+                </div>
+                <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-accentPurple/15 text-accentPurple text-xs font-semibold w-fit">
+                    May – June 2024 • 45 Days
+                </div>
+            </div>
+            <ul class="grid sm:grid-cols-2 gap-3 text-sm text-slate-300 mt-4">
+                <li class="flex items-start gap-2.5">
+                    <span class="text-accentCyan mt-0.5">▹</span>
+                    <span>Conducted keyword research and competitor analysis to guide campaign positioning.</span>
+                </li>
+                <li class="flex items-start gap-2.5">
+                    <span class="text-accentCyan mt-0.5">▹</span>
+                    <span>Monitored website traffic and digital campaign performance metrics.</span>
+                </li>
+                <li class="flex items-start gap-2.5">
+                    <span class="text-accentCyan mt-0.5">▹</span>
+                    <span>Analysed social media engagement trends and audience behaviour patterns.</span>
+                </li>
+                <li class="flex items-start gap-2.5">
+                    <span class="text-accentCyan mt-0.5">▹</span>
+                    <span>Prepared structured performance reports using Microsoft Excel to support marketing decisions.</span>
+                </li>
+            </ul>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="max-w-6xl mx-auto px-6 py-16">
+        <span class="text-accentPink text-xs font-bold uppercase tracking-widest">Hands-On Work</span>
+        <h2 class="font-display text-3xl font-bold text-white mt-1 mb-8">Featured Python Projects</h2>
+
+        <div class="grid md:grid-cols-3 gap-6">
+            <!-- Project 1 -->
+            <div class="glass-card rounded-2xl p-6 flex flex-col justify-between border-t-2 border-t-accentCyan">
+                <div>
+                    <div class="flex justify-between items-center mb-4">
+                        <span class="px-2.5 py-1 rounded-md text-xs font-semibold bg-accentCyan/15 text-accentCyan">Python • OOP</span>
+                        <span class="text-slate-500 text-xs">Console App</span>
+                    </div>
+                    <h3 class="font-display text-xl font-bold text-white mb-2">Banking Management System</h3>
+                    <p class="text-sm text-slate-400 mb-4">
+                        Console-based ATM simulation built using Object-Oriented Programming principles for secure banking workflows.
+                    </p>
+                    <ul class="space-y-2 text-xs text-slate-300 mb-6">
+                        <li>• Balance inquiry, cash deposit & withdrawal</li>
+                        <li>• PIN modification & mini-statement generation</li>
+                        <li>• Robust input validation using loops & lists</li>
+                    </ul>
+                </div>
+                <div class="pt-4 border-t border-white/10 flex items-center justify-between text-xs text-accentCyan font-medium">
+                    <span>Logic & Data Validation</span>
+                    <span>Python 3</span>
+                </div>
+            </div>
+
+            <!-- Project 2 -->
+            <div class="glass-card rounded-2xl p-6 flex flex-col justify-between border-t-2 border-t-accentPurple">
+                <div>
+                    <div class="flex justify-between items-center mb-4">
+                        <span class="px-2.5 py-1 rounded-md text-xs font-semibold bg-accentPurple/15 text-accentPurple">Python • Encapsulation</span>
+                        <span class="text-slate-500 text-xs">Record System</span>
+                    </div>
+                    <h3 class="font-display text-xl font-bold text-white mb-2">Student Management System</h3>
+                    <p class="text-sm text-slate-400 mb-4">
+                        Structured student record management application utilizing classes, objects, and strict data encapsulation.
+                    </p>
+                    <ul class="space-y-2 text-xs text-slate-300 mb-6">
+                        <li>• Private attributes protected via getters & setters</li>
+                        <li>• Seamless creation, display & record updates</li>
+                        <li>• Clean modular object-oriented architecture</li>
+                    </ul>
+                </div>
+                <div class="pt-4 border-t border-white/10 flex items-center justify-between text-xs text-accentPurple font-medium">
+                    <span>Data Integrity & OOP</span>
+                    <span>Python 3</span>
+                </div>
+            </div>
+
+            <!-- Project 3 -->
+            <div class="glass-card rounded-2xl p-6 flex flex-col justify-between border-t-2 border-t-accentPink">
+                <div>
+                    <div class="flex justify-between items-center mb-4">
+                        <span class="px-2.5 py-1 rounded-md text-xs font-semibold bg-accentPink/15 text-accentPink">Python • Tkinter GUI</span>
+                        <span class="text-slate-500 text-xs">Desktop UI</span>
+                    </div>
+                    <h3 class="font-display text-xl font-bold text-white mb-2">Interactive Login System</h3>
+                    <p class="text-sm text-slate-400 mb-4">
+                        Graphical user authentication interface engineered with Python Tkinter for intuitive user interaction.
+                    </p>
+                    <ul class="space-y-2 text-xs text-slate-300 mb-6">
+                        <li>• Real-time username & password validation</li>
+                        <li>• Interactive show/hide password toggle</li>
+                        <li>• Form reset & dynamic alert message-boxes</li>
+                    </ul>
+                </div>
+                <div class="pt-4 border-t border-white/10 flex items-center justify-between text-xs text-accentPink font-medium">
+                    <span>GUI & Event Handling</span>
+                    <span>Tkinter</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Education, Certifications & Achievements -->
+    <section id="education" class="max-w-6xl mx-auto px-6 py-16">
+        <div class="grid lg:grid-cols-2 gap-10">
+            <!-- Education Column -->
+            <div>
+                <span class="text-accentAmber text-xs font-bold uppercase tracking-widest">Academic Background</span>
+                <h2 class="font-display text-2xl font-bold text-white mt-1 mb-6">Education</h2>
+                <div class="space-y-4">
+                    <div class="glass-card rounded-xl p-5 border-l-2 border-l-accentAmber">
+                        <div class="flex justify-between items-start">
+                            <div>
+                                <h3 class="font-bold text-white">Master of Business Administration (MBA)</h3>
+                                <p class="text-sm text-slate-400">SGT University</p>
+                            </div>
+                            <span class="text-xs font-semibold px-2.5 py-1 rounded bg-accentAmber/15 text-accentAmber">2026 – 2028 (Pursuing)</span>
+                        </div>
+                    </div>
+
+                    <div class="glass-card rounded-xl p-5 border-l-2 border-l-accentCyan">
+                        <div class="flex justify-between items-start">
+                            <div>
+                                <h3 class="font-bold text-white">Bachelor of Commerce — B.Com (Hons)</h3>
+                                <p class="text-sm text-slate-400">SGT University</p>
+                            </div>
+                            <span class="text-xs font-semibold px-2.5 py-1 rounded bg-accentCyan/15 text-accentCyan">2026 • CGPA: 7.56</span>
+                        </div>
+                    </div>
+
+                    <div class="glass-card rounded-xl p-5">
+                        <div class="flex justify-between items-start">
+                            <div>
+                                <h3 class="font-bold text-white">Class XII (CBSE)</h3>
+                                <p class="text-sm text-slate-400">Holy Child Public School</p>
+                            </div>
+                            <span class="text-xs font-medium text-slate-300">2023 • 75%</span>
+                        </div>
+                    </div>
+
+                    <div class="glass-card rounded-xl p-5">
+                        <div class="flex justify-between items-start">
+                            <div>
+                                <h3 class="font-bold text-white">Class X (CBSE)</h3>
+                                <p class="text-sm text-slate-400">Holy Child Public School</p>
+                            </div>
+                            <span class="text-xs font-medium text-slate-300">2021 • 65%</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Certifications & Achievements Column -->
+            <div class="space-y-8">
+                <div>
+                    <span class="text-accentBlue text-xs font-bold uppercase tracking-widest">Credentials</span>
+                    <h2 class="font-display text-2xl font-bold text-white mt-1 mb-6">Certifications & Courses</h2>
+                    <div class="space-y-3">
+                        <div class="glass-card rounded-xl p-4 flex justify-between items-center">
+                            <div>
+                                <h4 class="font-semibold text-white text-sm">Advanced Excel</h4>
+                                <p class="text-xs text-slate-400">SGT University</p>
+                            </div>
+                            <span class="text-xs font-bold text-accentCyan">2026</span>
+                        </div>
+                        <div class="glass-card rounded-xl p-4 flex justify-between items-center">
+                            <div>
+                                <h4 class="font-semibold text-white text-sm">Human Resource Management Course</h4>
+                                <p class="text-xs text-slate-400">Interns Tech Pvt. Ltd.</p>
+                            </div>
+                            <span class="text-xs font-bold text-accentPurple">2025</span>
+                        </div>
+                        <div class="glass-card rounded-xl p-4 flex justify-between items-center">
+                            <div>
+                                <h4 class="font-semibold text-white text-sm">Digital Marketing Course</h4>
+                                <p class="text-xs text-slate-400">Interns Tech Pvt. Ltd.</p>
+                            </div>
+                            <span class="text-xs font-bold text-accentPink">2024</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div>
+                    <span class="text-accentPink text-xs font-bold uppercase tracking-widest">Highlights</span>
+                    <h2 class="font-display text-2xl font-bold text-white mt-1 mb-4">Academic & Extracurricular</h2>
+                    <div class="glass-card rounded-xl p-5 space-y-4">
+                        <div class="flex items-start gap-3">
+                            <span class="text-xl">🎓</span>
+                            <div>
+                                <h4 class="font-semibold text-white text-sm">Research Paper Presentation — IIC 2025</h4>
+                                <p class="text-xs text-slate-300 mt-1">
+                                    Presented <em>“Marketing in the Digital Age: Consumer Behaviour”</em> at the International Interdisciplinary Conference (Theme: Rewiring the Future Through Law, Management, Communication, Technology and Engineering for Sustainability).
+                                </p>
+                            </div>
+                        </div>
+                        <div class="flex items-start gap-3 pt-3 border-t border-white/10">
+                            <span class="text-xl">♟️</span>
+                            <div>
+                                <h4 class="font-semibold text-white text-sm">Chess Event — Management Fest AURA 2025</h4>
+                                <p class="text-xs text-slate-400 mt-0.5">Certificate of Participation demonstrating strategic thinking and focus.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact / Recruiter CTA Footer -->
+    <footer id="contact" class="max-w-6xl mx-auto px-6 pt-10 pb-20">
+        <div class="glass-card rounded-3xl p-8 md:p-12 text-center relative overflow-hidden border border-accentCyan/30">
+            <div class="absolute inset-0 bg-gradient-to-r from-accentCyan/10 via-accentPurple/10 to-accentPink/10 pointer-events-none"></div>
+            <h2 class="font-display text-3xl md:text-4xl font-bold text-white mb-3">Ready to Turn Data Into Impact?</h2>
+            <p class="text-slate-300 max-w-xl mx-auto mb-8 text-sm sm:text-base">
+                Currently seeking Data Analyst roles and analytics opportunities. Let's connect to discuss how my skills in Power BI, SQL, Python, and Excel can support your team.
+            </p>
+            <div class="flex flex-wrap justify-center gap-4">
+                <a href="mailto:lakshaykumar20054@gmail.com" class="px-6 py-3 rounded-xl font-semibold bg-accentCyan text-darkbg hover:opacity-90 transition">
+                    📧 lakshaykumar20054@gmail.com
+                </a>
+                <a href="tel:+919817340308" class="px-6 py-3 rounded-xl font-semibold bg-white/10 text-white border border-white/15 hover:bg-white/15 transition">
+                    📞 +91 9817340308
+                </a>
+                <span class="px-6 py-3 rounded-xl font-medium bg-white/5 text-slate-300 border border-white/10">
+                    📍 Rewari, Haryana
+                </span>
+            </div>
+            <p class="text-xs text-slate-500 mt-10">© 2026 Lakshay Kumar • Data Analyst Portfolio</p>
+        </div>
+    </footer>
+
+    <!-- Interactive Filter Script -->
+    <script>
+        function filterSkills(category, btnEl) {
+            const cards = document.querySelectorAll('.skill-card');
+            const buttons = document.querySelectorAll('.filter-btn');
+
+            buttons.forEach(btn => {
+                btn.classList.remove('bg-accentCyan', 'text-darkbg');
+                btn.classList.add('bg-white/5', 'text-slate-300');
+            });
+
+            if (btnEl) {
+                btnEl.classList.remove('bg-white/5', 'text-slate-300');
+                btnEl.classList.add('bg-accentCyan', 'text-darkbg');
+            }
+
+            cards.forEach(card => {
+                if (category === 'all' || card.dataset.category === category) {
+                    card.style.display = 'block';
+                } else {
+                    card.style.display = 'none';
+                }
+            });
+        }
+    </script>
+</body>
+</html>
+```[cite: 1, 2]
+
+### How to Use It
+1. Copy the code block above[cite: 1, 2].
+2. Paste it into a plain text editor (like Notepad or VS Code) and save it as `index.html`[cite: 2].
+3. Double-click `index.html` to open it in any web browser—no build tools or local server required.
