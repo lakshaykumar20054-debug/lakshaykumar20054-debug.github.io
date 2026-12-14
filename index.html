@@ -64,10 +64,13 @@
             100% { transform: translate(40px, -40px) scale(1.1); }
         }
         .skill-pill {
-            transition: all 0.2s ease;
+            transition: transform 0.22s ease, filter 0.22s ease, box-shadow 0.22s ease;
+            cursor: default;
         }
         .skill-pill:hover {
-            transform: scale(1.05);
+            transform: translateY(-2px) scale(1.04);
+            filter: brightness(1.04);
+            box-shadow: 0 7px 16px rgba(0, 0, 0, 0.18);
         }
     </style>
 </head>
@@ -189,12 +192,12 @@
                 <div class="w-10 h-10 rounded-xl bg-accentAmber/15 text-accentAmber flex items-center justify-center mb-4 font-bold text-lg">📊</div>
                 <h3 class="font-display text-lg font-bold text-white mb-3">Business Intelligence</h3>
                 <div class="flex flex-wrap gap-2">
-                    <span class="skill-pill px-3 py-1 rounded-md text-xs font-medium bg-accentAmber/15 text-accentAmber border border-accentAmber/30">Power BI (Advanced)</span>
-                    <span class="skill-pill px-3 py-1 rounded-md text-xs font-medium bg-white/5 text-slate-200 border border-white/10">DAX</span>
-                    <span class="skill-pill px-3 py-1 rounded-md text-xs font-medium bg-white/5 text-slate-200 border border-white/10">Interactive Dashboards</span>
-                    <span class="skill-pill px-3 py-1 rounded-md text-xs font-medium bg-white/5 text-slate-200 border border-white/10">Data Modelling</span>
-                    <span class="skill-pill px-3 py-1 rounded-md text-xs font-medium bg-white/5 text-slate-200 border border-white/10">Relationships</span>
-                    <span class="skill-pill px-3 py-1 rounded-md text-xs font-medium bg-accentBlue/15 text-accentBlue border border-accentBlue/30">Tableau</span>
+                    <span class="skill-pill inline-flex items-center px-3 py-1 rounded-md text-xs font-semibold border shadow-sm bg-amber-300 text-slate-950 border-amber-200">Power BI (Advanced)</span>
+                    <span class="skill-pill inline-flex items-center px-3 py-1 rounded-md text-xs font-semibold border shadow-sm bg-orange-300 text-slate-950 border-orange-200">DAX</span>
+                    <span class="skill-pill inline-flex items-center px-3 py-1 rounded-md text-xs font-semibold border shadow-sm bg-cyan-300 text-slate-950 border-cyan-200">Interactive Dashboards</span>
+                    <span class="skill-pill inline-flex items-center px-3 py-1 rounded-md text-xs font-semibold border shadow-sm bg-violet-300 text-slate-950 border-violet-200">Data Modelling</span>
+                    <span class="skill-pill inline-flex items-center px-3 py-1 rounded-md text-xs font-semibold border shadow-sm bg-emerald-300 text-slate-950 border-emerald-200">Relationships</span>
+                    <span class="skill-pill inline-flex items-center px-3 py-1 rounded-md text-xs font-semibold border shadow-sm bg-blue-300 text-slate-950 border-blue-200">Tableau</span>
                 </div>
             </div>
 
@@ -203,12 +206,12 @@
                 <div class="w-10 h-10 rounded-xl bg-accentCyan/15 text-accentCyan flex items-center justify-center mb-4 font-bold text-lg">🐍</div>
                 <h3 class="font-display text-lg font-bold text-white mb-3">Programming & Databases</h3>
                 <div class="flex flex-wrap gap-2">
-                    <span class="skill-pill px-3 py-1 rounded-md text-xs font-medium bg-accentCyan/15 text-accentCyan border border-accentCyan/30">Python</span>
-                    <span class="skill-pill px-3 py-1 rounded-md text-xs font-medium bg-white/5 text-slate-200 border border-white/10">Pandas</span>
-                    <span class="skill-pill px-3 py-1 rounded-md text-xs font-medium bg-white/5 text-slate-200 border border-white/10">NumPy</span>
-                    <span class="skill-pill px-3 py-1 rounded-md text-xs font-medium bg-accentPurple/15 text-accentPurple border border-accentPurple/30">SQL</span>
-                    <span class="skill-pill px-3 py-1 rounded-md text-xs font-medium bg-white/5 text-slate-200 border border-white/10">MySQL</span>
-                    <span class="skill-pill px-3 py-1 rounded-md text-xs font-medium bg-white/5 text-slate-200 border border-white/10">GitHub</span>
+                    <span class="skill-pill inline-flex items-center px-3 py-1 rounded-md text-xs font-semibold border shadow-sm bg-cyan-300 text-slate-950 border-cyan-200">Python</span>
+                    <span class="skill-pill inline-flex items-center px-3 py-1 rounded-md text-xs font-semibold border shadow-sm bg-rose-300 text-slate-950 border-rose-200">Pandas</span>
+                    <span class="skill-pill inline-flex items-center px-3 py-1 rounded-md text-xs font-semibold border shadow-sm bg-yellow-300 text-slate-950 border-yellow-200">NumPy</span>
+                    <span class="skill-pill inline-flex items-center px-3 py-1 rounded-md text-xs font-semibold border shadow-sm bg-purple-300 text-slate-950 border-purple-200">SQL</span>
+                    <span class="skill-pill inline-flex items-center px-3 py-1 rounded-md text-xs font-semibold border shadow-sm bg-sky-300 text-slate-950 border-sky-200">MySQL</span>
+                    <span class="skill-pill inline-flex items-center px-3 py-1 rounded-md text-xs font-semibold border shadow-sm bg-fuchsia-300 text-slate-950 border-fuchsia-200">GitHub</span>
                 </div>
             </div>
 
@@ -217,12 +220,12 @@
                 <div class="w-10 h-10 rounded-xl bg-accentPink/15 text-accentPink flex items-center justify-center mb-4 font-bold text-lg">📈</div>
                 <h3 class="font-display text-lg font-bold text-white mb-3">Data Analysis & Excel</h3>
                 <div class="flex flex-wrap gap-2">
-                    <span class="skill-pill px-3 py-1 rounded-md text-xs font-medium bg-accentPink/15 text-accentPink border border-accentPink/30">MS Excel (Advanced)</span>
-                    <span class="skill-pill px-3 py-1 rounded-md text-xs font-medium bg-white/5 text-slate-200 border border-white/10">XLOOKUP / VLOOKUP</span>
-                    <span class="skill-pill px-3 py-1 rounded-md text-xs font-medium bg-white/5 text-slate-200 border border-white/10">INDEX-MATCH</span>
-                    <span class="skill-pill px-3 py-1 rounded-md text-xs font-medium bg-white/5 text-slate-200 border border-white/10">Pivot Tables & Charts</span>
-                    <span class="skill-pill px-3 py-1 rounded-md text-xs font-medium bg-white/5 text-slate-200 border border-white/10">Data Cleaning</span>
-                    <span class="skill-pill px-3 py-1 rounded-md text-xs font-medium bg-white/5 text-slate-200 border border-white/10">Statistics</span>
+                    <span class="skill-pill inline-flex items-center px-3 py-1 rounded-md text-xs font-semibold border shadow-sm bg-pink-300 text-slate-950 border-pink-200">MS Excel (Advanced)</span>
+                    <span class="skill-pill inline-flex items-center px-3 py-1 rounded-md text-xs font-semibold border shadow-sm bg-blue-300 text-slate-950 border-blue-200">XLOOKUP / VLOOKUP</span>
+                    <span class="skill-pill inline-flex items-center px-3 py-1 rounded-md text-xs font-semibold border shadow-sm bg-purple-300 text-slate-950 border-purple-200">INDEX-MATCH</span>
+                    <span class="skill-pill inline-flex items-center px-3 py-1 rounded-md text-xs font-semibold border shadow-sm bg-teal-300 text-slate-950 border-teal-200">Pivot Tables & Charts</span>
+                    <span class="skill-pill inline-flex items-center px-3 py-1 rounded-md text-xs font-semibold border shadow-sm bg-emerald-300 text-slate-950 border-emerald-200">Data Cleaning</span>
+                    <span class="skill-pill inline-flex items-center px-3 py-1 rounded-md text-xs font-semibold border shadow-sm bg-rose-300 text-slate-950 border-rose-200">Statistics</span>
                 </div>
             </div>
         </div>
