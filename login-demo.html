@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#071522">
+<title>Interactive Login System | Live Demo</title>
+<style>
+:root{color-scheme:dark;--bg:#06111f;--panel:#0c1c2d;--panel2:#10263a;--line:rgba(119,211,222,.17);--teal:#5eead4;--cyan:#67e8f9;--muted:#91a4b7;--white:#edf7fb;--red:#fb7185;--amber:#fbbf24}
+*{box-sizing:border-box}body{margin:0;min-height:100vh;background:radial-gradient(ellipse at 12% 0%,rgba(13,148,136,.16),transparent 34%),radial-gradient(ellipse at 95% 80%,rgba(8,145,178,.12),transparent 32%),linear-gradient(145deg,#06111f,#091b2b 58%,#06111f);font-family:Inter,ui-sans-serif,system-ui,-apple-system,Segoe UI,sans-serif;color:var(--white)}
+a{color:var(--cyan);text-decoration:none}.wrap{max-width:1080px;margin:auto;padding:28px 22px 48px}.top{display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap}.brand{display:flex;align-items:center;gap:10px;font-weight:800;letter-spacing:-.02em}.brandmark{display:grid;place-items:center;width:36px;height:36px;border:1px solid rgba(94,234,212,.3);border-radius:12px;background:rgba(94,234,212,.1);color:var(--teal)}.top a{font-size:12px;font-weight:700}.intro{padding:46px 0 25px}.eyebrow{font-size:10px;letter-spacing:.2em;text-transform:uppercase;color:var(--teal);font-weight:800}.intro h1{font-size:clamp(30px,5vw,48px);letter-spacing:-.05em;line-height:1.05;margin:13px 0 10px}.intro h1 span{color:var(--teal)}.intro p{max-width:720px;color:#a8bac8;font-size:13px;line-height:1.8;margin:0}.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:19px}.chips span{padding:7px 10px;border:1px solid var(--line);border-radius:9px;background:rgba(94,234,212,.05);color:#b9f7ed;font-size:10px;font-weight:700}
+.notice{display:flex;gap:12px;align-items:flex-start;padding:13px 15px;border:1px solid rgba(251,191,36,.2);border-radius:14px;background:rgba(251,191,36,.055);color:#d9e2eb;font-size:11px;line-height:1.65;margin:4px 0 18px}.notice b{color:#fde68a}
+.layout{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(270px,.75fr);gap:16px;align-items:start}.panel{border:1px solid var(--line);border-radius:20px;background:linear-gradient(145deg,rgba(13,34,51,.97),rgba(7,23,37,.98));box-shadow:0 22px 60px rgba(0,0,0,.24);overflow:hidden}.panelhead{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:18px 21px;border-bottom:1px solid var(--line)}.panelhead h2{font-size:13px;margin:0}.pill{border:1px solid rgba(94,234,212,.22);border-radius:99px;background:rgba(94,234,212,.07);color:#a7f3d0;padding:6px 9px;font-size:9px;font-weight:800}.body{padding:24px}.loginbox{max-width:420px;margin:auto}.loginbox h3{font-size:22px;margin:0 0 5px}.sub{font-size:11px;color:var(--muted);margin:0 0 23px}label{display:block;font-size:10px;font-weight:800;letter-spacing:.07em;color:#d8e7ee;margin:0 0 8px}.field{position:relative;margin-bottom:17px}.field input{width:100%;height:45px;border:1px solid rgba(148,163,184,.19);border-radius:11px;background:#071522;color:var(--white);padding:0 13px;font-size:12px;outline:none;transition:border .2s,box-shadow .2s}.field input:focus{border-color:rgba(94,234,212,.65);box-shadow:0 0 0 3px rgba(94,234,212,.08)}.field input::placeholder{color:#657b8d}.fieldrow{display:flex;gap:8px}.fieldrow input{flex:1;min-width:0}.smallbtn{border:1px solid rgba(94,234,212,.24);border-radius:10px;background:rgba(94,234,212,.07);color:#baf7ed;padding:0 13px;font-size:10px;font-weight:800;cursor:pointer}.toolsrow{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;margin:-3px 0 16px}.check{display:flex;align-items:center;gap:7px;color:var(--muted);font-size:10px;cursor:pointer}.check input{accent-color:#5eead4}.strength-head{display:flex;justify-content:space-between;color:var(--muted);font-size:9px;font-weight:800;letter-spacing:.1em;margin-bottom:7px}.strength-head b{letter-spacing:0;color:var(--muted)}.track{height:5px;background:#1a3042;border-radius:99px;overflow:hidden;margin-bottom:17px}.fill{height:100%;width:0;background:var(--muted);border-radius:99px;transition:width .25s,background .25s}.btn{height:44px;border:0;border-radius:11px;padding:0 15px;font-size:11px;font-weight:900;letter-spacing:.05em;cursor:pointer;transition:transform .2s,filter .2s}.btn:hover{transform:translateY(-1px);filter:brightness(1.08)}.primary{width:100%;color:#04131e;background:linear-gradient(100deg,#5eead4,#67e8f9);box-shadow:0 8px 24px rgba(13,148,136,.16)}.secondary{width:100%;margin-top:9px;color:#dbeafe;background:#142a3e;border:1px solid rgba(148,163,184,.13)}.btn:disabled{opacity:.45;cursor:not-allowed;transform:none}.status{min-height:34px;padding:10px 11px;border:1px solid rgba(148,163,184,.1);border-radius:10px;background:rgba(255,255,255,.025);color:var(--muted);font-size:10px;line-height:1.5;margin-top:14px}.status.success{color:#8ef0d9;border-color:rgba(94,234,212,.24)}.status.error{color:#fda4af;border-color:rgba(251,113,133,.22)}.status.warn{color:#fde68a;border-color:rgba(251,191,36,.22)}.demo-creds{margin-top:17px;padding:13px;border:1px dashed rgba(94,234,212,.22);border-radius:12px;background:rgba(94,234,212,.035);font-size:10px;line-height:1.8;color:var(--muted)}.demo-creds b{color:#d8fff7}.side{padding:20px}.side h3{font-size:13px;margin:0 0 13px}.feature{display:flex;gap:10px;padding:12px 0;border-bottom:1px solid rgba(148,163,184,.1)}.feature:last-child{border:0}.featureicon{width:29px;height:29px;flex:none;display:grid;place-items:center;border:1px solid rgba(94,234,212,.2);border-radius:9px;background:rgba(94,234,212,.07);color:var(--teal);font-size:12px}.feature b{display:block;font-size:10px;margin-bottom:3px}.feature small{display:block;color:var(--muted);font-size:9px;line-height:1.5}.activity{margin-top:16px}.activity-head{display:flex;justify-content:space-between;align-items:center;margin-bottom:10px}.activity-head h3{margin:0;font-size:12px}.activity-head button{border:0;background:none;color:var(--cyan);font-size:9px;font-weight:800;cursor:pointer}.log{display:grid;gap:7px;max-height:170px;overflow:auto}.logitem{display:flex;justify-content:space-between;gap:10px;padding:9px 10px;border:1px solid rgba(148,163,184,.1);border-radius:9px;background:rgba(255,255,255,.02);font-size:9px;color:#b8c8d5}.logitem time{color:#71879a;white-space:nowrap}.empty{padding:13px;text-align:center;color:#71879a;font-size:10px;border:1px dashed rgba(148,163,184,.14);border-radius:9px}
+.dashboard{display:none}.dashboard.active{display:block}.dashwelcome{padding:17px;border:1px solid rgba(94,234,212,.2);border-radius:14px;background:rgba(94,234,212,.055)}.dashwelcome small{color:var(--teal);font-size:9px;font-weight:800;letter-spacing:.14em}.dashwelcome h3{margin:7px 0 4px;font-size:22px}.dashwelcome p{margin:0;color:var(--muted);font-size:10px}.dashgrid{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:12px}.dashstat{padding:13px;border:1px solid rgba(148,163,184,.12);border-radius:11px;background:rgba(255,255,255,.025)}.dashstat small{color:var(--muted);font-size:9px}.dashstat b{display:block;margin-top:5px;font-size:15px;color:var(--teal)}.logout{margin-top:14px}
+footer{padding:23px 0 0;text-align:center;color:#6e8496;font-size:9px;line-height:1.7}
+@media(max-width:760px){.layout{grid-template-columns:1fr}.intro{padding-top:32px}.side{order:2}}@media(max-width:440px){.wrap{padding:20px 14px 35px}.body{padding:19px}.panelhead{padding:15px}.top a{font-size:10px}}
+</style>
+</head>
+<body>
+<main class="wrap">
+<header class="top"><div class="brand"><span class="brandmark">⌑</span><span>Interactive Login <span style="color:var(--teal)">System</span></span></div><a href="https://lakshaykumar20054-debug.github.io/#projects">← Back to Portfolio</a></header>
+<section class="intro"><div class="eyebrow">Python Application · Live Browser Preview</div><h1>Interactive <span>Login System</span></h1><p>Explore a browser-based demonstration of the Python Tkinter login project. Test credential validation, password tools, form controls and session feedback in a safe sample environment.</p><div class="chips"><span>Python 3</span><span>Tkinter</span><span>GUI</span><span>Input Validation</span><span>Password Tools</span></div></section>
+<div class="notice"><span style="font-size:17px">ⓘ</span><div><b>Educational demo only.</b> This page simulates login behavior in your browser. It does not create an account, store credentials, connect to a server or protect real information. Use only the sample credentials shown below.</div></div>
+<div class="layout">
+<section class="panel">
+<div class="panelhead"><h2 id="panelTitle">Secure Demo Login</h2><span class="pill">LOCAL SIMULATION</span></div>
+<div class="body">
+<div class="loginbox" id="loginView">
+<h3>Welcome back</h3><p class="sub">Enter the sample credentials to explore the login flow.</p>
+<form id="loginForm" novalidate>
+<div class="field"><label for="username">USERNAME</label><input id="username" name="username" autocomplete="off" placeholder="Enter your username" maxlength="32"></div>
+<div class="field"><label for="password">PASSWORD</label><div class="fieldrow"><input id="password" name="password" type="password" autocomplete="off" placeholder="Enter your password" maxlength="64"><button class="smallbtn" id="togglePassword" type="button">Show</button></div></div>
+<div class="toolsrow"><label class="check"><input type="checkbox" id="remember"> Remember username</label><label class="check"><input type="checkbox" id="capsAlert" checked> Caps Lock hint</label></div>
+<div class="strength-head"><span>PASSWORD STRENGTH</span><b id="strengthText">Not entered</b></div><div class="track"><div class="fill" id="strengthFill"></div></div>
+<button class="btn primary" id="loginButton" type="submit">SIGN IN <span aria-hidden="true">→</span></button>
+<button class="btn secondary" id="resetButton" type="button">Reset Form</button>
+<div class="status" id="status" role="status" aria-live="polite">Ready. Enter your demo credentials.</div>
+</form>
+<div class="demo-creds"><b>Demo credentials</b><br>Username: <b>admin</b><br>Password: <b>admin123</b><br>Maximum attempts: <b>3</b></div>
+</div>
+<div class="dashboard" id="dashboardView"><div class="dashwelcome"><small>AUTHENTICATION SUCCESSFUL</small><h3 id="welcomeName">Welcome, admin</h3><p>You have entered the simulated demo workspace.</p></div><div class="dashgrid"><div class="dashstat"><small>SESSION STATUS</small><b>Active</b></div><div class="dashstat"><small>AUTH METHOD</small><b>Demo Login</b></div></div><button class="btn secondary logout" id="logoutButton" type="button">LOG OUT</button></div>
+</div>
+</section>
+<aside>
+<section class="panel side"><h3>Interactive Features &amp; Tools</h3>
+<div class="feature"><span class="featureicon">◉</span><div><b>Show / Hide Password</b><small>Toggle password visibility while typing.</small></div></div>
+<div class="feature"><span class="featureicon">▰</span><div><b>Password Strength Meter</b><small>Checks length, letter case, numbers and symbols.</small></div></div>
+<div class="feature"><span class="featureicon">✓</span><div><b>Input Validation</b><small>Checks empty fields and sample credentials.</small></div></div>
+<div class="feature"><span class="featureicon">3×</span><div><b>Login Attempt Limit</b><small>Locks the demo after three incorrect attempts.</small></div></div>
+<div class="feature"><span class="featureicon">⌨</span><div><b>Keyboard &amp; Form Controls</b><small>Press Enter to sign in; reset fields or remember the username.</small></div></div>
+<div class="feature"><span class="featureicon">◷</span><div><b>Activity Feedback</b><small>See login success, errors and reset events in the activity log.</small></div></div>
+</section>
+<section class="panel side activity"><div class="activity-head"><h3>Session Activity</h3><button id="clearLog" type="button">CLEAR LOG</button></div><div class="log" id="activityLog"><div class="empty">No activity yet. Try the demo login.</div></div></section>
+</aside>
+</div>
+<footer>Built by Lakshay Kumar · Python &amp; Tkinter learning project<br>Browser preview is a simulation only. No credentials are transmitted or saved.</footer>
+</main>
+<script>
+(function(){
+"use strict";
+const $=id=>document.getElementById(id);
+const DEMO_USER="admin",DEMO_PASS="admin123",MAX_ATTEMPTS=3;
+let attempts=0,locked=false,savedUsername="";
+const time=()=>new Date().toLocaleTimeString([], {hour:"2-digit",minute:"2-digit",second:"2-digit"});
+function setStatus(message,type){$("status").textContent=message;$("status").className="status"+(type?" "+type:"");}
+function log(message){const box=$("activityLog");const empty=box.querySelector(".empty");if(empty)empty.remove();const row=document.createElement("div");row.className="logitem";const text=document.createElement("span");text.textContent=message;const stamp=document.createElement("time");stamp.textContent=time();row.append(text,stamp);box.prepend(row);}
+function strength(value){
+ let score=0;if(value.length>=8)score++;if(/[a-z]/.test(value))score++;if(/[A-Z]/.test(value))score++;if(/[0-9]/.test(value))score++;if(/[^A-Za-z0-9]/.test(value))score++;
+ const labels=["Not entered","Very weak","Weak","Fair","Good","Strong"];
+ const widths=[0,18,36,55,78,100];
+ const colors=["#91a4b7","#fb7185","#fb7185","#fbbf24","#5eead4","#5eead4"];
+ const index=value?score:0;
+ $("strengthText").textContent=labels[index];$("strengthText").style.color=colors[index];$("strengthFill").style.width=widths[index]+"%";$("strengthFill").style.background=colors[index];
+}
+$("password").addEventListener("input",e=>strength(e.target.value));
+$("togglePassword").addEventListener("click",()=>{const field=$("password");const visible=field.type==="password";field.type=visible?"text":"password";$("togglePassword").textContent=visible?"Hide":"Show";});
+$("password").addEventListener("keyup",e=>{if($("capsAlert").checked&&e.getModifierState&&e.getModifierState("CapsLock"))setStatus("Caps Lock is on. Check your password case.","warn");});
+$("loginForm").addEventListener("submit",e=>{
+ e.preventDefault();if(locked){setStatus("Demo locked after three failed attempts. Refresh this page to restart.","error");return;}
+ const username=$("username").value.trim(),password=$("password").value;
+ if(!username||!password){setStatus("Please enter both username and password.","warn");log("Validation: missing field");return;}
+ if(username===DEMO_USER&&password===DEMO_PASS){
+   if($("remember").checked)savedUsername=username;
+   setStatus("Login successful. Welcome, "+username+"!","success");log("Successful demo login");$("loginView").style.display="none";$("dashboardView").classList.add("active");$("welcomeName").textContent="Welcome, "+username;$("panelTitle").textContent="Demo Workspace";return;
+ }
+ attempts++;const remaining=MAX_ATTEMPTS-attempts;log("Incorrect login details");
+ if(remaining<=0){locked=true;$("loginButton").disabled=true;setStatus("Access locked after three incorrect attempts. Refresh to restart.","error");log("Demo session locked");}
+ else setStatus("Incorrect username or password. "+remaining+" attempt(s) remaining.","error");
+});
+$("resetButton").addEventListener("click",()=>{$("username").value=savedUsername;$("password").value="";$("password").type="password";$("togglePassword").textContent="Show";strength("");setStatus("Form reset. The attempt counter is unchanged.","");$("username").focus();log("Login form reset");});
+$("logoutButton").addEventListener("click",()=>{$("dashboardView").classList.remove("active");$("loginView").style.display="block";$("password").value="";$("password").type="password";$("togglePassword").textContent="Show";$("panelTitle").textContent="Secure Demo Login";strength("");setStatus("You have logged out of the demo.","");log("Logged out of demo workspace");});
+$("clearLog").addEventListener("click",()=>{$("activityLog").innerHTML='<div class="empty">Activity log cleared.</div>';});
+})();
+</script>
+</body>
+</html>
