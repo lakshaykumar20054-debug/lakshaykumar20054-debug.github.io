@@ -789,8 +789,8 @@
                 <div class="banking-visual-hero relative overflow-hidden border-b border-teal-200/15 bg-[radial-gradient(ellipse_at_82%_0%,rgba(45,212,191,0.16),transparent_38%),linear-gradient(145deg,#071522_0%,#0b2030_52%,#071522_100%)] px-6 pb-6 pt-11 sm:px-7 sm:pb-7">
                     <style>
                         .banking-visual-hero{min-width:0;height:auto;overflow:hidden}
-                        .banking-screen-stage{position:relative;width:100%;height:246px;overflow:hidden;border:1px solid rgba(94,190,220,.24);border-radius:18px;background:radial-gradient(ellipse at 50% 55%,rgba(19,67,91,.42),transparent 72%),linear-gradient(145deg,#081827,#0b2030 58%,#071522);box-shadow:0 18px 42px rgba(0,0,0,.38),inset 0 1px 0 rgba(255,255,255,.045)}
-                        .banking-screen-slide{position:absolute;inset:0;display:flex;min-width:0;flex-direction:column;opacity:0;visibility:hidden;transition:opacity 1.1s ease-in-out,visibility 1.1s ease-in-out}
+                        .banking-screen-stage{position:relative;width:100%;aspect-ratio:16/9;height:auto;min-height:0;overflow:hidden;border:1px solid rgba(94,190,220,.24);border-radius:18px;background:radial-gradient(ellipse at 50% 55%,rgba(19,67,91,.42),transparent 72%),linear-gradient(145deg,#081827,#0b2030 58%,#071522);box-shadow:0 18px 42px rgba(0,0,0,.38),inset 0 1px 0 rgba(255,255,255,.045)}
+                        .banking-screen-slide{position:absolute;inset:0;display:flex;min-width:0;flex-direction:column;opacity:0;visibility:hidden;transition:opacity 1.1s ease-in-out,visibility 1.1s ease-in-out}.banking-screen-slide figcaption{display:none!important}.banking-screen-slide .screen-image-wrap{display:flex;flex:1;min-width:0;min-height:0;align-items:center;justify-content:center;overflow:hidden;padding:0!important;background:linear-gradient(145deg,#081827 0%,#0b2030 58%,#071522 100%)}.banking-screen-slide img{display:block;width:100%;height:100%;max-width:100%;max-height:100%;object-fit:contain;object-position:center;filter:drop-shadow(0 0 14px rgba(56,189,248,.14))}
                         .banking-screen-slide.is-active{opacity:1;visibility:visible}
                         .banking-screen-slide figcaption{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center;gap:5px 10px;min-height:40px;height:auto;flex:none;min-width:0;padding:8px 12px;border-bottom:1px solid rgba(255,255,255,.07);background:rgba(255,255,255,.025);color:#b9f6ee;font-size:9px;line-height:1.45;font-weight:700;letter-spacing:.09em;text-transform:uppercase}
                         .banking-screen-slide figcaption span{display:block;min-width:0;max-width:100%;overflow-wrap:anywhere;word-break:normal}
@@ -808,7 +808,7 @@
                         .banking-project-heading h3{display:block;width:100%;max-width:100%;margin:0;font-size:clamp(1.25rem,4.2vw,1.65rem);line-height:1.2;letter-spacing:-.035em;white-space:normal;overflow-wrap:normal;word-break:normal} .banking-project-heading h3 span{display:inline}
                         .banking-project-heading p{max-width:100%;font-size:11px;line-height:1.75;overflow-wrap:break-word}
                         @media(max-width:480px){
-                            .banking-screen-stage{height:230px}
+                            .banking-screen-stage{height:auto;aspect-ratio:16/9}
                             .banking-screen-slide figcaption{grid-template-columns:minmax(0,1fr);gap:2px;padding:7px 10px;font-size:8px;letter-spacing:.07em}
                             .banking-screen-slide figcaption span:last-child{justify-self:start;text-align:left}
                             .banking-screen-slide .screen-image-wrap{padding:8px}
@@ -818,10 +818,6 @@
                     </style>
                     <div class="pointer-events-none absolute -right-16 -top-20 h-56 w-56 rounded-full bg-teal-300/[0.08] blur-3xl"></div>
                     <div class="relative">
-                        <div class="banking-project-heading project-title-area mt-0 mb-5">
-                            <h3 class="font-display font-extrabold text-white">Banking Management <span class="bg-gradient-to-r from-teal-200 via-cyan-300 to-sky-300 bg-clip-text text-transparent">System</span></h3>
-                        </div>
-
                         <div class="banking-screen-stage">
                             <figure class="banking-screen-slide is-active">
                                 <figcaption><span>01 / 03 · Main banking menu</span><span class="text-slate-500">Python CLI</span></figcaption>
