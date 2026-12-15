@@ -243,7 +243,36 @@
         @media (prefers-reduced-motion: reduce) {
             .toolkit-card, .skill-pill, .filter-btn { transition: none; }
         }
-    </style>
+    
+        /* Cyan analytics hero — inspired by the supplied visual reference */
+        .hero-stage{background:radial-gradient(ellipse at 12% 50%,rgba(0,176,205,.16),transparent 34%),radial-gradient(ellipse at 88% 40%,rgba(0,229,218,.12),transparent 32%),linear-gradient(115deg,#03101e 0%,#04182a 52%,#020d1b 100%);min-height:520px}
+        .hero-glow{position:absolute;pointer-events:none;filter:blur(70px);border-radius:999px;opacity:.5}
+        .hero-glow-left{width:250px;height:250px;background:#00c9dc;left:-140px;top:80px}
+        .hero-glow-right{width:300px;height:260px;background:#007fba;right:-120px;top:70px}
+        .hero-orbit{position:absolute;border:1px solid rgba(18,230,228,.13);border-radius:50%;pointer-events:none;transform:rotate(-18deg)}
+        .hero-orbit-one{width:760px;height:310px;left:-190px;top:90px}
+        .hero-orbit-two{width:900px;height:380px;right:-390px;top:65px}
+        .hero-avatar-wrap{position:relative;width:190px;height:220px;display:flex;align-items:center;justify-content:center}
+        .hero-avatar{width:174px;height:174px;border-radius:50%;display:grid;place-items:center;background:radial-gradient(circle at 50% 35%,#123e54,#071b2c 68%);border:2px solid #13e6e0;box-shadow:0 0 0 8px rgba(12,222,223,.07),0 0 38px rgba(0,226,225,.28),inset 0 0 30px rgba(0,216,226,.12);color:#9dfcf4;font-family:'Space Grotesk',sans-serif;font-size:48px;font-weight:700;letter-spacing:-4px}
+        .avatar-orbit-dot{position:absolute;width:13px;height:13px;border-radius:50%;background:#20fff0;box-shadow:0 0 18px #20fff0;top:25px;right:10px}
+        .avatar-caption{position:absolute;bottom:2px;padding:8px 14px;border:1px solid rgba(17,224,225,.28);border-radius:99px;background:#061a2b;color:#b8f9f5;font-size:9px;font-weight:800;letter-spacing:.2em}
+        .hero-cyan-title{color:#12e7e1;text-shadow:0 0 24px rgba(18,231,225,.2)}
+        .hero-primary-btn,.hero-outline-btn{display:inline-flex;align-items:center;gap:10px;padding:12px 20px;border-radius:999px;font-size:12px;font-weight:800;transition:all .25s ease}
+        .hero-primary-btn{background:linear-gradient(100deg,#13e7df,#09b7db);color:#03111f;box-shadow:0 0 24px rgba(0,224,220,.22)}
+        .hero-primary-btn:hover{transform:translateY(-3px);box-shadow:0 8px 30px rgba(0,224,220,.32)}
+        .hero-outline-btn{border:1px solid rgba(19,231,225,.55);color:#e3ffff;background:rgba(5,30,48,.5)}
+        .hero-outline-btn:hover{background:rgba(12,211,211,.13);transform:translateY(-3px)}
+        .hero-analytics-art{max-width:330px;width:100%;margin:auto;filter:drop-shadow(0 0 22px rgba(0,211,220,.13));animation:heroFloat 6s ease-in-out infinite}
+        .hero-analytics-art svg{width:100%;height:auto;overflow:visible}
+        .art-label{text-align:center;margin-top:-4px;font-size:9px;letter-spacing:.22em;font-weight:800;color:#7eabbc}
+        .hero-tools-strip{display:flex;justify-content:center;align-items:center;gap:clamp(18px,4vw,54px);flex-wrap:wrap;margin:34px auto 0;padding:17px 10px 0;border-top:1px solid rgba(22,214,224,.16);max-width:1050px}
+        .hero-tools-strip span{display:flex;align-items:center;gap:8px;color:#a8c0d0;font-size:11px;font-weight:700;letter-spacing:.04em}
+        .hero-tools-strip b{font-size:21px;line-height:1}
+        .tool-excel{color:#21c987}.tool-sql{color:#42c9f4}.tool-python{color:#ffd34e}.tool-powerbi{color:#f6ce39}.tool-tableau{color:#d58bff}.tool-stats{color:#23e4d9}
+        @keyframes heroFloat{0%,100%{transform:translateY(0)}50%{transform:translateY(-9px)}}
+        @media(max-width:1023px){.hero-stage{min-height:unset}.hero-avatar-wrap{height:190px}.hero-analytics-art{max-width:280px}}
+        @media(max-width:640px){.hero-avatar{width:145px;height:145px;font-size:40px}.hero-avatar-wrap{height:175px}.hero-tools-strip{gap:16px 22px;margin-top:24px}.hero-tools-strip span{font-size:10px}.hero-orbit-one{left:-440px}.hero-orbit-two{right:-600px}}
+</style>
 </head>
 <body class="antialiased selection:bg-accentCyan selection:text-darkbg">
 
@@ -253,94 +282,87 @@
     <div class="blob bg-accentPink w-96 h-96 bottom-[-100px] left-[25%]" style="animation-delay: 6s;"></div>
 
     <!-- Navigation -->
-    <nav class="sticky top-0 z-50 backdrop-blur-md bg-[#09090f]/80 border-b border-white/10">
-        <div class="max-w-6xl mx-auto px-6 py-4 flex justify-between items-center">
-            <a href="#" class="font-display text-xl font-bold tracking-tight flex items-center gap-2">
-                <span class="flex h-9 w-9 items-center justify-center rounded-xl bg-gradient-to-br from-accentCyan via-teal-400 to-accentPink text-sm font-extrabold text-darkbg shadow-lg shadow-accentCyan/20">LK</span>
+    <nav class="sticky top-0 z-50 border-b border-cyan-300/15 bg-[#020d1b]/90 backdrop-blur-xl">
+        <div class="max-w-7xl mx-auto px-5 lg:px-8 py-3 flex justify-between items-center">
+            <a href="#about" class="flex items-center gap-3 group">
+                <span class="flex h-10 w-10 items-center justify-center rounded-full border border-cyan-300/70 bg-cyan-400/10 text-cyan-300 font-extrabold shadow-[0_0_18px_rgba(0,240,230,.28)]">LK</span>
                 <span class="flex flex-col leading-tight">
-                    <span class="text-base font-extrabold tracking-tight text-white">Lakshay <span class="gradient-text">Kumar</span></span>
-                    <span class="mt-0.5 text-[9px] font-bold uppercase tracking-[0.22em] text-accentCyan">Data Analyst</span>
+                    <span class="text-sm font-extrabold tracking-wide text-white">Lakshay Kumar</span>
+                    <span class="text-[10px] tracking-[.18em] uppercase text-cyan-300">Data Analyst</span>
                 </span>
             </a>
-            <div class="hidden md:flex items-center gap-7 text-sm font-medium text-slate-300">
-                <a href="#about" class="hover:text-accentCyan transition">About</a>
-                <a href="#skills" class="hover:text-accentBlue transition">Skills</a>
-                <a href="#experience" class="hover:text-accentPurple transition">Experience</a>
-                <a href="#projects" class="hover:text-accentPink transition">Projects</a>
-                <a href="#education" class="hover:text-accentAmber transition">Education</a>
+            <div class="hidden lg:flex items-center gap-6 text-xs font-semibold tracking-wide text-slate-300">
+                <a href="#about" class="hover:text-cyan-300 transition">Home</a>
+                <a href="#about-details" class="hover:text-cyan-300 transition">About</a>
+                <a href="#skills" class="hover:text-cyan-300 transition">Skills</a>
+                <a href="#projects" class="hover:text-cyan-300 transition">Projects</a>
+                <a href="#experience" class="hover:text-cyan-300 transition">Experience</a>
+                <a href="#education" class="hover:text-cyan-300 transition">Education</a>
+                <a href="#contact" class="hover:text-cyan-300 transition">Contact</a>
             </div>
-            <a href="#contact" class="px-4 py-2 rounded-full text-sm font-semibold bg-gradient-to-r from-accentCyan to-accentBlue text-darkbg hover:opacity-90 transition shadow-lg shadow-accentCyan/20">
-                Hire Me
-            </a>
+            <a href="#contact" class="rounded-full border border-cyan-300/50 bg-cyan-300/10 px-4 py-2 text-xs font-bold text-cyan-200 hover:bg-cyan-300 hover:text-[#03111f] transition">Let’s Connect ↗</a>
         </div>
     </nav>
 
-    <!-- Hero Section -->
-    <header id="about" class="max-w-6xl mx-auto px-6 pt-16 pb-20 md:pt-24 md:pb-28">
-        <div class="grid md:grid-cols-12 gap-12 items-center">
-            <div class="md:col-span-8 space-y-6">
-                <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-white/5 border border-accentCyan/30 text-accentCyan text-xs font-semibold tracking-wide uppercase">
-                    <span class="w-2 h-2 rounded-full bg-accentCyan animate-ping"></span>
-                    Available for Data Analyst Roles & Internships
+    <!-- Reference-inspired Data Analyst Hero -->
+    <header id="about" class="hero-stage relative isolate overflow-hidden border-b border-cyan-300/15">
+        <div class="hero-orbit hero-orbit-one"></div>
+        <div class="hero-orbit hero-orbit-two"></div>
+        <div class="hero-glow hero-glow-left"></div>
+        <div class="hero-glow hero-glow-right"></div>
+        <div class="relative z-10 max-w-7xl mx-auto px-5 lg:px-8 pt-12 md:pt-16 pb-8">
+            <div class="grid lg:grid-cols-[.82fr_1.45fr_1fr] gap-8 lg:gap-10 items-center">
+                <div class="flex justify-center lg:justify-start">
+                    <div class="hero-avatar-wrap">
+                        <div class="hero-avatar"><span>LK</span></div>
+                        <span class="avatar-orbit-dot"></span>
+                        <div class="avatar-caption"><span class="h-2 w-2 rounded-full bg-cyan-300 inline-block mr-2"></span>DATA ANALYST</div>
+                    </div>
                 </div>
-                
-                <h1 class="font-display text-4xl sm:text-6xl font-bold tracking-tight text-white leading-[1.1]">
-                    Hi, I'm <span class="gradient-text">Lakshay Kumar</span>
-                </h1>
-                
-                <p class="text-xl sm:text-2xl font-display font-medium text-slate-300">
-                    Data Analyst | MBA Candidate & B.Com (Hons) Graduate
-                </p>
-
-                <p class="text-slate-400 text-base sm:text-lg leading-relaxed max-w-2xl">
-                    Transforming raw business data into actionable visual insights. Equipped with strong analytical foundations in <span class="text-accentCyan font-medium">Power BI</span>, <span class="text-accentBlue font-medium">SQL</span>, <span class="text-accentPurple font-medium">Python</span>, and <span class="text-accentPink font-medium">Advanced Excel</span> to drive smarter business performance and informed decision-making.
-                </p>
-
-                <div class="flex flex-wrap items-center gap-4 pt-2">
-                    <a href="#projects" class="px-6 py-3 rounded-xl font-semibold bg-gradient-to-r from-accentCyan via-accentBlue to-accentPurple text-darkbg hover:shadow-lg hover:shadow-accentCyan/25 transition">
-                        Explore Projects
-                    </a>
-                    <a href="mailto:lakshaykumar20054@gmail.com" class="px-6 py-3 rounded-xl font-semibold bg-white/5 border border-white/15 text-white hover:bg-white/10 transition flex items-center gap-2">
-                        <svg class="w-4 h-4 text-accentPink" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"></path></svg>
-                        lakshaykumar20054@gmail.com
-                    </a>
+                <div class="text-center lg:text-left space-y-4">
+                    <p class="inline-flex items-center gap-2 rounded-full border border-cyan-300/25 bg-cyan-300/[.07] px-3 py-1.5 text-[10px] font-bold uppercase tracking-[.2em] text-cyan-200">
+                        <span class="h-2 w-2 rounded-full bg-cyan-300 animate-pulse"></span> Open to Data Analyst Opportunities
+                    </p>
+                    <h1 class="font-display text-4xl sm:text-5xl xl:text-6xl font-bold leading-[1.02] tracking-tight text-white">
+                        Lakshay Kumar<br><span class="hero-cyan-title">Data Analyst</span>
+                    </h1>
+                    <p class="font-display text-lg sm:text-xl font-semibold text-slate-200">Turning data into meaningful business insights</p>
+                    <p class="mx-auto lg:mx-0 max-w-xl text-sm leading-7 text-slate-400">
+                        I am an aspiring Data Analyst with skills in Excel, SQL, Python and Power BI, passionate about data analytics and solving real-world business problems.
+                    </p>
+                    <div class="flex flex-wrap justify-center lg:justify-start gap-3 pt-1">
+                        <a href="#projects" class="hero-primary-btn">View My Projects <span>→</span></a>
+                        <a href="#contact" class="hero-outline-btn">Contact Me</a>
+                    </div>
+                </div>
+                <div class="hero-analytics-art" aria-label="Decorative analytics dashboard illustration">
+                    <svg viewBox="0 0 330 285" role="img" aria-hidden="true">
+                        <defs>
+                            <linearGradient id="heroBars" x1="0" y1="1" x2="0" y2="0"><stop offset="0" stop-color="#087eaa"/><stop offset="1" stop-color="#12f4e5"/></linearGradient>
+                            <linearGradient id="heroLine" x1="0" y1="1" x2="1" y2="0"><stop stop-color="#00a8d8"/><stop offset="1" stop-color="#20ffe0"/></linearGradient>
+                        </defs>
+                        <rect x="18" y="22" width="292" height="235" rx="20" fill="#061a2b" fill-opacity=".7" stroke="#16d9e8" stroke-opacity=".25"/>
+                        <path d="M36 92 L82 74 L123 83 L168 48 L211 56 L276 18" fill="none" stroke="url(#heroLine)" stroke-width="3" stroke-linecap="round"/>
+                        <path d="M267 19 L278 18 L274 30" fill="none" stroke="#20ffe0" stroke-width="3" stroke-linecap="round"/>
+                        <g fill="url(#heroBars)">
+                            <rect x="45" y="147" width="18" height="54" rx="3"/><rect x="77" y="127" width="18" height="74" rx="3"/>
+                            <rect x="109" y="111" width="18" height="90" rx="3"/><rect x="141" y="91" width="18" height="110" rx="3"/>
+                            <rect x="173" y="105" width="18" height="96" rx="3"/><rect x="205" y="75" width="18" height="126" rx="3"/>
+                            <rect x="237" y="57" width="18" height="144" rx="3"/>
+                        </g>
+                        <g stroke="#0cb6ca" stroke-opacity=".35"><path d="M35 210H276M35 226H276"/></g>
+                        <circle cx="244" cy="232" r="34" fill="none" stroke="#075b83" stroke-width="15"/>
+                        <circle cx="244" cy="232" r="34" fill="none" stroke="#14e4db" stroke-width="15" stroke-dasharray="145 214" transform="rotate(-90 244 232)"/>
+                        <circle cx="244" cy="232" r="34" fill="none" stroke="#138dc0" stroke-width="15" stroke-dasharray="55 214" stroke-dashoffset="-145" transform="rotate(-90 244 232)"/>
+                    </svg>
+                    <div class="art-label"><span class="text-cyan-300">●</span> BUSINESS INTELLIGENCE</div>
                 </div>
             </div>
-
-            <!-- Recruiter Quick-Stats Card -->
-            <div class="md:col-span-4">
-                <div class="glass-card rounded-2xl p-6 border-t-2 border-t-accentCyan relative overflow-hidden">
-                    <div class="absolute top-0 right-0 w-24 h-24 bg-accentPurple/20 rounded-bl-full"></div>
-                    <h2 class="font-display text-lg font-bold text-white mb-4 flex items-center gap-2">
-                        <span class="text-accentAmber">⚡</span> Recruiter Snapshot
-                    </h2>
-                    <ul class="space-y-4 text-sm">
-                        <li class="flex justify-between items-center border-b border-white/10 pb-2.5">
-                            <span class="text-slate-400">Location</span>
-                            <span class="font-medium text-white">Rewari, Haryana</span>
-                        </li>
-                        <li class="flex justify-between items-center border-b border-white/10 pb-2.5">
-                            <span class="text-slate-400">Current Study</span>
-                            <span class="font-medium text-accentCyan">MBA (2026–2028)</span>
-                        </li>
-                        <li class="flex justify-between items-center border-b border-white/10 pb-2.5">
-                            <span class="text-slate-400">Undergrad</span>
-                            <span class="font-medium text-white">B.Com (Hons) • 7.56 CGPA</span>
-                        </li>
-                        <li class="flex justify-between items-center border-b border-white/10 pb-2.5">
-                            <span class="text-slate-400">Core Stack</span>
-                            <span class="font-medium text-accentPink">Power BI, SQL, Python, Excel</span>
-                        </li>
-                        <li class="flex justify-between items-center">
-                            <span class="text-slate-400">Languages</span>
-                            <span class="font-medium text-white">English, Hindi</span>
-                        </li>
-                    </ul>
-                </div>
+            <div class="hero-tools-strip">
+                <span><b class="tool-excel">▦</b>Excel</span><span><b class="tool-sql">▤</b>SQL</span><span><b class="tool-python">⌘</b>Python</span><span><b class="tool-powerbi">▥</b>Power BI</span><span><b class="tool-tableau">✣</b>Tableau</span><span><b class="tool-stats">∑</b>Statistics</span>
             </div>
         </div>
     </header>
-
     <!-- Technical Skills Section -->
     <section id="skills" class="max-w-6xl mx-auto px-6 py-20">
         <div class="flex flex-col lg:flex-row lg:items-end justify-between mb-9 gap-6">
