@@ -346,6 +346,19 @@
         @media(max-width:640px){.hero-flip-scene{height:225px}.hero-flip-face{inset:18px 38px 42px}.hero-flip-back{inset:27px 18px 48px}.hero-flip-back strong{font-size:23px}.project-window{height:250px}}
         @media(prefers-reduced-motion:reduce){.hero-flip-card{animation:none}.project-slide{transition:none}.hero-analytics-art{animation:none}}
     </style>
+
+<style>
+/* Portfolio projects: consistent card alignment and balanced whitespace */
+#projects{padding-top:5.5rem!important;padding-bottom:5.5rem!important}
+#projects .grid{align-items:stretch}
+#projects article,#projects .project-card{height:100%;display:flex;flex-direction:column}
+#projects article>div:last-child,#projects .project-card>div:last-child{flex:1;display:flex;flex-direction:column}
+#projects article .mt-auto{margin-top:auto}
+#projects article img{display:block;width:100%;object-fit:cover}
+#projects article a{min-height:42px}
+@media(max-width:767px){#projects{padding-top:3.5rem!important;padding-bottom:3.5rem!important}#projects article{height:auto}}
+</style>
+
 </head>
 <body class="antialiased selection:bg-accentCyan selection:text-darkbg">
 
