@@ -754,12 +754,33 @@
     <section id="projects" class="max-w-6xl mx-auto px-6 py-16">
         <span class="text-accentPink text-xs font-bold uppercase tracking-widest">Hands-On Work</span>
         <h2 class="font-display text-3xl font-bold text-white mt-1 mb-6">Featured Data Analytics &amp; Python Projects</h2>
-        <div class="mb-7 rounded-2xl border border-cyan-300/10 bg-slate-900/55 p-3 sm:p-4">
-            <div class="mb-3 flex flex-wrap items-center justify-between gap-2"><p class="text-[10px] font-bold uppercase tracking-[0.2em] text-slate-400">Explore by category</p><p id="project-filter-status" class="text-[10px] text-slate-500" aria-live="polite">Showing all 4 projects</p></div>
-            <div class="flex flex-wrap gap-2" role="group" aria-label="Filter projects by category">
-                <button type="button" class="project-filter-btn rounded-xl border border-cyan-300/40 bg-cyan-300/15 px-4 py-2.5 text-xs font-bold text-cyan-100 transition" data-filter="all" aria-pressed="true">All Projects <span class="ml-1 text-cyan-200/70">04</span></button>
-                <button type="button" class="project-filter-btn rounded-xl border border-white/10 bg-white/[0.03] px-4 py-2.5 text-xs font-semibold text-slate-300 transition hover:border-cyan-300/30 hover:text-cyan-100" data-filter="python" aria-pressed="false">Python &amp; Applications <span class="ml-1 text-slate-500">03</span></button>
-                <button type="button" class="project-filter-btn rounded-xl border border-white/10 bg-white/[0.03] px-4 py-2.5 text-xs font-semibold text-slate-300 transition hover:border-cyan-300/30 hover:text-cyan-100" data-filter="analytics" aria-pressed="false">Data Analytics <span class="ml-1 text-slate-500">01</span></button>
+        <style>
+          /* Premium category selector */
+          .project-category-panel{position:relative;overflow:hidden;border:1px solid rgba(103,232,249,.16);background:linear-gradient(135deg,rgba(10,29,45,.94),rgba(8,22,36,.88));box-shadow:0 18px 48px rgba(0,0,0,.2),inset 0 1px 0 rgba(255,255,255,.035)}
+          .project-category-panel:before{content:"";position:absolute;inset:0 auto 0 0;width:2px;background:linear-gradient(180deg,#5eead4,#38bdf8,transparent)}
+          .project-filter-btn{position:relative;display:inline-flex;align-items:center;gap:10px;min-height:44px;padding:9px 15px;border:1px solid rgba(148,163,184,.17);border-radius:13px;background:rgba(255,255,255,.025);color:#aebdca;font-size:11px;font-weight:700;letter-spacing:.015em;transition:transform .25s ease,border-color .25s ease,background .25s ease,color .25s ease,box-shadow .25s ease}
+          .project-filter-btn:hover{transform:translateY(-2px);border-color:rgba(103,232,249,.42);background:rgba(34,211,238,.07);color:#e0fbff}
+          .project-filter-btn .filter-count{display:inline-grid;place-items:center;min-width:23px;height:22px;padding:0 6px;border:1px solid rgba(148,163,184,.16);border-radius:7px;background:rgba(148,163,184,.08);color:#94a3b8;font-size:9px;font-variant-numeric:tabular-nums}
+          .project-filter-btn[aria-pressed="true"]{border-color:rgba(94,234,212,.62);background:linear-gradient(135deg,rgba(45,212,191,.17),rgba(56,189,248,.11));color:#d9fffb;box-shadow:0 0 0 1px rgba(45,212,191,.08),0 8px 24px rgba(13,148,136,.12)}
+          .project-filter-btn[aria-pressed="true"]:after{content:"";position:absolute;left:14px;right:14px;bottom:-1px;height:2px;border-radius:4px;background:linear-gradient(90deg,#5eead4,#38bdf8)}
+          .project-filter-btn[aria-pressed="true"] .filter-count{border-color:rgba(94,234,212,.3);background:rgba(45,212,191,.15);color:#a7f3d0}
+          #project-cards-grid .project-card[hidden]{display:none!important}
+          /* Reusable image carousel: add .project-image-slide images inside [data-auto-carousel]. */
+          [data-auto-carousel]{position:relative;isolation:isolate}
+          [data-auto-carousel] .project-image-slide{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;opacity:0;transition:opacity 1.15s ease-in-out}
+          [data-auto-carousel] .project-image-slide.is-active{opacity:1}
+          [data-auto-carousel] .project-image-slide:first-child{position:relative}
+          .banking-screen-stage{perspective:none}
+          .banking-screen-slide{animation:none;opacity:0;transform:none;transition:opacity 1.25s ease-in-out}
+          .banking-screen-slide.is-active{opacity:1}
+          @media(prefers-reduced-motion:reduce){[data-auto-carousel] .project-image-slide,.banking-screen-slide{transition:none}}
+        </style>
+        <div class="project-category-panel mb-7 rounded-2xl p-4 sm:p-5">
+            <div class="relative mb-4 flex flex-wrap items-center justify-between gap-2"><div><p class="text-[10px] font-bold uppercase tracking-[0.2em] text-cyan-100/75">Explore by category</p><p class="mt-1 text-[10px] text-slate-500">Find projects by skill area</p></div><p id="project-filter-status" class="rounded-lg border border-white/10 bg-white/[0.03] px-3 py-1.5 text-[10px] font-semibold text-slate-400" aria-live="polite">Showing all 4 projects</p></div>
+            <div class="relative flex flex-wrap gap-2.5" role="group" aria-label="Filter projects by category">
+                <button type="button" class="project-filter-btn" data-filter="all" aria-pressed="true">All Projects <span class="filter-count">04</span></button>
+                <button type="button" class="project-filter-btn" data-filter="python" aria-pressed="false">Python &amp; Applications <span class="filter-count">03</span></button>
+                <button type="button" class="project-filter-btn" data-filter="analytics" aria-pressed="false">Data Analytics <span class="filter-count">01</span></button>
             </div>
         </div>
         <div id="project-cards-grid" class="grid md:grid-cols-3 gap-6">
@@ -767,10 +788,9 @@
             <article data-project-category="python" class="project-card group relative flex flex-col overflow-hidden rounded-3xl border border-teal-300/20 bg-slate-900/80 shadow-[0_18px_55px_rgba(2,20,34,0.35)] transition-all duration-300 hover:-translate-y-1.5 hover:border-teal-300/50 hover:shadow-[0_24px_65px_rgba(13,148,136,0.14)]">
                 <div class="banking-visual-hero relative overflow-hidden border-b border-teal-200/15 bg-[radial-gradient(ellipse_at_82%_0%,rgba(45,212,191,0.16),transparent_38%),linear-gradient(145deg,#071522_0%,#0b2030_52%,#071522_100%)] p-5 sm:p-6">
                     <style>
-                        .banking-screen-stage{position:relative;height:246px;perspective:1000px;overflow:hidden;border:1px solid rgba(94,190,220,.24);border-radius:18px;background:radial-gradient(ellipse at 50% 55%,rgba(19,67,91,.42),transparent 72%),linear-gradient(145deg,#081827,#0b2030 58%,#071522);box-shadow:0 18px 42px rgba(0,0,0,.38),inset 0 1px 0 rgba(255,255,255,.045)}
-                        .banking-screen-slide{position:absolute;inset:0;display:flex;flex-direction:column;animation:bankingScreenFlip 12s infinite;backface-visibility:hidden;transform-origin:center center;opacity:0}
-                        .banking-screen-slide:nth-child(2){animation-delay:4s}
-                        .banking-screen-slide:nth-child(3){animation-delay:8s}
+                        .banking-screen-stage{position:relative;height:246px;overflow:hidden;border:1px solid rgba(94,190,220,.24);border-radius:18px;background:radial-gradient(ellipse at 50% 55%,rgba(19,67,91,.42),transparent 72%),linear-gradient(145deg,#081827,#0b2030 58%,#071522);box-shadow:0 18px 42px rgba(0,0,0,.38),inset 0 1px 0 rgba(255,255,255,.045)}
+                        .banking-screen-slide{position:absolute;inset:0;display:flex;flex-direction:column;opacity:0;transition:opacity 1.25s ease-in-out}
+                        .banking-screen-slide.is-active{opacity:1}
                         .banking-screen-slide figcaption{height:36px;flex:none;display:flex;align-items:center;justify-content:space-between;padding:0 13px;border-bottom:1px solid rgba(255,255,255,.07);background:rgba(255,255,255,.025);color:#b9f6ee;font-size:9px;font-weight:700;letter-spacing:.14em;text-transform:uppercase}
                         .banking-screen-slide .screen-image-wrap{flex:1;min-height:0;display:flex;align-items:center;justify-content:center;padding:12px 16px}
                         .banking-screen-slide img{display:block;max-width:100%;max-height:100%;width:100%;height:100%;object-fit:contain;filter:grayscale(1) sepia(.82) saturate(2.2) hue-rotate(150deg) brightness(1.12) contrast(1.12) drop-shadow(0 0 14px rgba(56,189,248,.14));mix-blend-mode:screen}
@@ -779,7 +799,7 @@
                         @media(max-width:420px){.banking-screen-slide:nth-child(2) img{transform:scale(1.12)}}
                         @keyframes bankingScreenFlip{0%{opacity:0;transform:rotateY(75deg) scale(.94)}4%,27%{opacity:1;transform:rotateY(0) scale(1)}33%{opacity:0;transform:rotateY(-75deg) scale(.94)}100%{opacity:0;transform:rotateY(-75deg) scale(.94)}}
                         @media(max-width:420px){.banking-screen-stage{height:220px}}
-                        @media(prefers-reduced-motion:reduce){.banking-screen-slide{animation:none;opacity:0}.banking-screen-slide:first-child{opacity:1}}
+                        @media(prefers-reduced-motion:reduce){.banking-screen-slide{transition:none}}
                     </style>
                     <div class="pointer-events-none absolute -right-16 -top-20 h-56 w-56 rounded-full bg-teal-300/[0.08] blur-3xl"></div>
                     <div class="relative">
@@ -789,7 +809,7 @@
                         </div>
 
                         <div class="banking-screen-stage">
-                            <figure class="banking-screen-slide">
+                            <figure class="banking-screen-slide is-active">
                                 <figcaption><span>01 / 03 · Main banking menu</span><span class="text-slate-500">Python CLI</span></figcaption>
                                 <div class="screen-image-wrap"><img src="https://raw.githubusercontent.com/lakshaykumar20054-debug/Banking-Management-System/main/screenshots/main-menu.png" alt="Banking system main menu screen"></div>
                             </figure>
@@ -1155,29 +1175,54 @@
 
 <script>
 document.addEventListener('DOMContentLoaded', function () {
- const buttons = document.querySelectorAll('.project-filter-btn');
- const cards = document.querySelectorAll('#project-cards-grid .project-card');
- const status = document.getElementById('project-filter-status');
- buttons.forEach(function(button) {
-  button.addEventListener('click', function() {
-   const selected = button.dataset.filter; let visible = 0;
-   cards.forEach(function(card) {
-    const show = selected === 'all' || card.dataset.projectCategory === selected;
-    card.hidden = !show; if(show) visible++;
-   });
-   buttons.forEach(function(item) {
-    const active = item === button;
-    item.setAttribute('aria-pressed', active ? 'true' : 'false');
-    item.classList.toggle('border-cyan-300/40', active);
-    item.classList.toggle('bg-cyan-300/15', active);
-    item.classList.toggle('text-cyan-100', active);
-    item.classList.toggle('border-white/10', !active);
-    item.classList.toggle('bg-white/[0.03]', !active);
-    item.classList.toggle('text-slate-300', !active);
-   });
-   status.textContent = 'Showing ' + visible + ' ' + (visible === 1 ? 'project' : 'projects');
+  // Category filtering
+  const buttons = document.querySelectorAll('.project-filter-btn');
+  const cards = document.querySelectorAll('#project-cards-grid .project-card');
+  const status = document.getElementById('project-filter-status');
+  buttons.forEach(function(button) {
+    button.addEventListener('click', function() {
+      const selected = button.dataset.filter;
+      let visible = 0;
+      cards.forEach(function(card) {
+        const show = selected === 'all' || card.dataset.projectCategory === selected;
+        card.hidden = !show;
+        if (show) visible++;
+      });
+      buttons.forEach(function(item) {
+        item.setAttribute('aria-pressed', item === button ? 'true' : 'false');
+      });
+      status.textContent = 'Showing ' + visible + ' ' + (visible === 1 ? 'project' : 'projects');
+    });
   });
- });
+
+  // Reusable auto image carousel with a soft cross-fade.
+  // For a new project, wrap its screenshots in [data-auto-carousel] and
+  // give every image the class "project-image-slide"; add data-interval="4500" if desired.
+  document.querySelectorAll('[data-auto-carousel]').forEach(function(carousel) {
+    const slides = Array.from(carousel.querySelectorAll('.project-image-slide'));
+    if (slides.length < 2) return;
+    let active = 0;
+    slides.forEach(function(slide, index) {
+      slide.classList.toggle('is-active', index === 0);
+    });
+    const interval = Math.max(2500, Number(carousel.dataset.interval) || 4500);
+    window.setInterval(function() {
+      slides[active].classList.remove('is-active');
+      active = (active + 1) % slides.length;
+      slides[active].classList.add('is-active');
+    }, interval);
+  });
+
+  // Banking showcase: reuse the same fade behavior for its three screenshots.
+  const bankingSlides = Array.from(document.querySelectorAll('.banking-screen-slide'));
+  if (bankingSlides.length > 1) {
+    let current = 0;
+    window.setInterval(function() {
+      bankingSlides[current].classList.remove('is-active');
+      current = (current + 1) % bankingSlides.length;
+      bankingSlides[current].classList.add('is-active');
+    }, 4500);
+  }
 });
 </script>
 </body>
