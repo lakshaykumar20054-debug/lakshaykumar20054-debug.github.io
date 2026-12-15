@@ -770,7 +770,17 @@
           [data-auto-carousel] .project-image-slide{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;opacity:0;transition:opacity 1.15s ease-in-out}
           [data-auto-carousel] .project-image-slide.is-active{opacity:1}
           [data-auto-carousel] .project-image-slide:first-child{position:relative}
-          .banking-screen-stage{perspective:none}
+          /* Unified theatre-style project previews */
+          .banking-screen-stage{width:100%;aspect-ratio:16/9;height:auto;min-height:0;border-radius:0;border-left:0;border-right:0;border-top:0;box-shadow:none;background:#071522}
+          .banking-screen-slide{inset:0}
+          .banking-screen-slide figcaption{display:none!important}
+          .banking-screen-slide .screen-image-wrap{width:100%;height:100%;padding:0!important;background:#071522}
+          .banking-screen-slide img{width:100%;height:100%;max-width:100%;max-height:100%;object-fit:contain;object-position:center;filter:none}
+          .student-visual-hero{width:100%;aspect-ratio:16/9;background:#071522}
+          .student-visual-hero img{width:100%;height:100%;aspect-ratio:auto;object-fit:contain;object-position:center;background:#071522}
+          .student-visual-hero img,.banking-screen-slide img{image-rendering:auto}
+          @media(max-width:480px){.banking-screen-stage{width:100%;aspect-ratio:16/9;height:auto}.banking-screen-slide .screen-image-wrap{padding:0!important}}
+                    .banking-screen-stage{perspective:none}
           .banking-screen-slide{animation:none;opacity:0;transform:none;transition:opacity 1.25s ease-in-out}
           .banking-screen-slide.is-active{opacity:1}
           @media(prefers-reduced-motion:reduce){[data-auto-carousel] .project-image-slide,.banking-screen-slide{transition:none}}
@@ -966,8 +976,8 @@
             <!-- Project 4: Sales Performance Analysis Dashboard -->
             <article data-project-category="analytics" class="project-card group relative flex flex-col overflow-hidden rounded-3xl border border-teal-300/20 bg-slate-900/80 shadow-[0_18px_55px_rgba(2,20,34,0.35)] transition-all duration-300 hover:-translate-y-1.5 hover:border-teal-300/50 hover:shadow-[0_24px_65px_rgba(13,148,136,0.14)]">
                 <div class="relative w-full overflow-hidden border-b border-teal-200/15 bg-[#071522]">
-                    <div class="relative w-full aspect-video overflow-hidden bg-[#081522] p-3 sm:p-4">
-                        <div class="h-full w-full overflow-hidden rounded-xl border border-teal-200/20 bg-[#081522]/95 p-3 sm:p-4 shadow-[0_18px_42px_rgba(0,0,0,.35)]">
+                    <div class="relative w-full aspect-video overflow-hidden bg-[#071522] p-0">
+                        <div class="h-full w-full overflow-hidden rounded-none border-0 bg-[#081522] p-3 sm:p-4 shadow-none">
                             <div class="grid grid-cols-2 gap-2 sm:grid-cols-4">
                                 <div class="rounded-xl border border-white/[0.08] bg-white/[0.035] p-2.5"><p class="text-[8px] font-semibold uppercase tracking-wider text-slate-500">Revenue</p><p class="mt-1 text-sm font-extrabold text-white">₹29.06L</p></div>
                                 <div class="rounded-xl border border-white/[0.08] bg-white/[0.035] p-2.5"><p class="text-[8px] font-semibold uppercase tracking-wider text-slate-500">Profit</p><p class="mt-1 text-sm font-extrabold text-teal-300">₹12.45L</p></div>
