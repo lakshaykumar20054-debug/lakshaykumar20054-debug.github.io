@@ -359,6 +359,68 @@
 @media(max-width:767px){#projects{padding-top:3.5rem!important;padding-bottom:3.5rem!important}#projects article{height:auto}}
 </style>
 
+<style>
+
+        /* Project cards: normalize the first row's visual height and content rhythm */
+        #projects > .grid.md\\:grid-cols-3 { align-items: stretch; }
+        #projects > .grid.md\\:grid-cols-3 > article,
+        #projects > .grid.md\\:grid-cols-3 > .glass-card {
+            height: 100%;
+            min-width: 0;
+            display: flex;
+            flex-direction: column;
+            align-self: stretch;
+        }
+        #projects > .grid.md\\:grid-cols-3 > article:nth-child(1) > div:first-child,
+        #projects > .grid.md\\:grid-cols-3 > article:nth-child(2) > div:first-child {
+            height: 360px;
+            min-height: 360px;
+            flex: 0 0 360px;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            overflow: hidden;
+        }
+        #projects > .grid.md\\:grid-cols-3 > article:nth-child(2) > div:first-child img {
+            width: 100%;
+            height: 255px;
+            max-height: 255px;
+            object-fit: contain;
+            object-position: center;
+            flex: 0 0 auto;
+        }
+        #projects > .grid.md\\:grid-cols-3 > article:nth-child(1) > div:nth-child(2),
+        #projects > .grid.md\\:grid-cols-3 > article:nth-child(2) > div:nth-child(2) {
+            flex: 1 1 auto;
+        }
+        #projects > .grid.md\\:grid-cols-3 > .glass-card {
+            padding: 28px !important;
+            justify-content: flex-start;
+            background: linear-gradient(145deg,rgba(10,34,51,.98),rgba(6,20,35,.98)) !important;
+            border: 1px solid rgba(85,210,220,.20);
+            border-top: 3px solid #38dcd7;
+            border-radius: 24px;
+        }
+        #projects > .grid.md\\:grid-cols-3 > .glass-card > div:first-child {
+            flex: 1 1 auto;
+        }
+        #projects > .grid.md\\:grid-cols-3 > .glass-card > div:last-child {
+            margin-top: auto;
+        }
+        @media(max-width:767px) {
+            #projects > .grid.md\\:grid-cols-3 > article:nth-child(1) > div:first-child,
+            #projects > .grid.md\\:grid-cols-3 > article:nth-child(2) > div:first-child {
+                height: auto;
+                min-height: 300px;
+                flex-basis: auto;
+            }
+            #projects > .grid.md\\:grid-cols-3 > article:nth-child(2) > div:first-child img {
+                height: auto;
+                max-height: 230px;
+            }
+        }
+</style>
+
 </head>
 <body class="antialiased selection:bg-accentCyan selection:text-darkbg">
 
