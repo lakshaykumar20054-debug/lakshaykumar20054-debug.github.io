@@ -1098,7 +1098,12 @@
         </div>
     </footer>
 
-    <!-- Interactive Filter Script -->
+    <style>
+/* Ensure filtered project cards stay hidden even when their Tailwind layout uses flex/grid. */
+#project-cards-grid .project-card[hidden]{display:none!important}
+</style>
+
+<!-- Interactive Filter Script -->
     <script>
         function filterSkills(category, btnEl) {
             const cards = document.querySelectorAll('.skill-card');
