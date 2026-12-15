@@ -788,18 +788,28 @@
             <article data-project-category="python" class="project-card group relative flex flex-col overflow-hidden rounded-3xl border border-teal-300/20 bg-slate-900/80 shadow-[0_18px_55px_rgba(2,20,34,0.35)] transition-all duration-300 hover:-translate-y-1.5 hover:border-teal-300/50 hover:shadow-[0_24px_65px_rgba(13,148,136,0.14)]">
                 <div class="banking-visual-hero relative overflow-hidden border-b border-teal-200/15 bg-[radial-gradient(ellipse_at_82%_0%,rgba(45,212,191,0.16),transparent_38%),linear-gradient(145deg,#071522_0%,#0b2030_52%,#071522_100%)] p-5 sm:p-6">
                     <style>
-                        .banking-screen-stage{position:relative;height:246px;overflow:hidden;border:1px solid rgba(94,190,220,.24);border-radius:18px;background:radial-gradient(ellipse at 50% 55%,rgba(19,67,91,.42),transparent 72%),linear-gradient(145deg,#081827,#0b2030 58%,#071522);box-shadow:0 18px 42px rgba(0,0,0,.38),inset 0 1px 0 rgba(255,255,255,.045)}
-                        .banking-screen-slide{position:absolute;inset:0;display:flex;flex-direction:column;opacity:0;transition:opacity 1.25s ease-in-out}
-                        .banking-screen-slide.is-active{opacity:1}
-                        .banking-screen-slide figcaption{min-height:40px;height:auto;flex:none;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:5px 10px;padding:9px 13px;border-bottom:1px solid rgba(255,255,255,.07);background:rgba(255,255,255,.025);color:#b9f6ee;font-size:9px;line-height:1.45;font-weight:700;letter-spacing:.1em;text-transform:uppercase;overflow-wrap:anywhere}
-                        .banking-screen-slide figcaption span{min-width:0}
-                        .banking-screen-slide figcaption span:last-child{margin-left:auto;color:#94a3b8}
-                        .banking-screen-slide .screen-image-wrap{flex:1;min-height:0;display:flex;align-items:center;justify-content:center;padding:12px 16px;background:linear-gradient(145deg,#081827 0%,#0b2030 58%,#071522 100%)}
-                        .banking-screen-slide img{display:block;max-width:100%;max-height:100%;width:100%;height:100%;object-fit:contain;filter:drop-shadow(0 0 14px rgba(56,189,248,.14));mix-blend-mode:screen}
-                        .banking-screen-slide:nth-child(2) .screen-image-wrap{padding:5px 10px;background:linear-gradient(90deg,#081827,#0b2030 50%,#081827)}
-                        .banking-screen-slide:nth-child(2) img{width:100%;height:100%;max-width:100%;max-height:100%;object-fit:contain;transform:none;filter:drop-shadow(0 0 14px rgba(56,189,248,.14));mix-blend-mode:screen}
-                        @keyframes bankingScreenFlip{0%{opacity:0;transform:rotateY(75deg) scale(.94)}4%,27%{opacity:1;transform:rotateY(0) scale(1)}33%{opacity:0;transform:rotateY(-75deg) scale(.94)}100%{opacity:0;transform:rotateY(-75deg) scale(.94)}}
-                        @media(max-width:420px){.banking-screen-stage{height:220px}}
+                        .banking-visual-hero{min-width:0;height:auto;overflow:hidden}
+                        .banking-screen-stage{position:relative;width:100%;height:246px;overflow:hidden;border:1px solid rgba(94,190,220,.24);border-radius:18px;background:radial-gradient(ellipse at 50% 55%,rgba(19,67,91,.42),transparent 72%),linear-gradient(145deg,#081827,#0b2030 58%,#071522);box-shadow:0 18px 42px rgba(0,0,0,.38),inset 0 1px 0 rgba(255,255,255,.045)}
+                        .banking-screen-slide{position:absolute;inset:0;display:flex;min-width:0;flex-direction:column;opacity:0;visibility:hidden;transition:opacity 1.1s ease-in-out,visibility 1.1s ease-in-out}
+                        .banking-screen-slide.is-active{opacity:1;visibility:visible}
+                        .banking-screen-slide figcaption{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center;gap:5px 10px;min-height:40px;height:auto;flex:none;min-width:0;padding:8px 12px;border-bottom:1px solid rgba(255,255,255,.07);background:rgba(255,255,255,.025);color:#b9f6ee;font-size:9px;line-height:1.45;font-weight:700;letter-spacing:.09em;text-transform:uppercase}
+                        .banking-screen-slide figcaption span{display:block;min-width:0;max-width:100%;overflow-wrap:anywhere;word-break:normal}
+                        .banking-screen-slide figcaption span:last-child{justify-self:end;text-align:right;color:#94a3b8}
+                        .banking-screen-slide .screen-image-wrap{display:flex;flex:1;min-width:0;min-height:0;align-items:center;justify-content:center;overflow:hidden;padding:10px 14px;background:linear-gradient(145deg,#081827 0%,#0b2030 58%,#071522 100%)}
+                        .banking-screen-slide img{display:block;width:auto;height:auto;max-width:100%;max-height:100%;object-fit:contain;object-position:center;filter:drop-shadow(0 0 14px rgba(56,189,248,.14))}
+                        .banking-screen-slide:nth-child(2) .screen-image-wrap{padding:8px 12px;background:linear-gradient(90deg,#081827,#0b2030 50%,#081827)}
+                        .banking-screen-slide:nth-child(2) img{width:auto;height:auto;max-width:100%;max-height:100%;object-fit:contain;transform:none}
+                        .banking-project-heading{min-width:0;width:100%;padding:0 1px 4px}
+                        .banking-project-heading .banking-eyebrow{max-width:100%;font-size:9px;line-height:1.7;letter-spacing:.2em;overflow-wrap:anywhere}
+                        .banking-project-heading h3{max-width:100%;margin:0;font-size:clamp(1.4rem,5.2vw,1.95rem);line-height:1.16;letter-spacing:-.04em;overflow-wrap:break-word;word-break:normal}
+                        .banking-project-heading p{max-width:100%;font-size:11px;line-height:1.75;overflow-wrap:break-word}
+                        @media(max-width:480px){
+                            .banking-screen-stage{height:230px}
+                            .banking-screen-slide figcaption{grid-template-columns:minmax(0,1fr);gap:2px;padding:7px 10px;font-size:8px;letter-spacing:.07em}
+                            .banking-screen-slide figcaption span:last-child{justify-self:start;text-align:left}
+                            .banking-screen-slide .screen-image-wrap{padding:8px}
+                            .banking-project-heading h3{font-size:clamp(1.35rem,6vw,1.7rem)}
+                        }
                         @media(prefers-reduced-motion:reduce){.banking-screen-slide{transition:none}}
                     </style>
                     <div class="pointer-events-none absolute -right-16 -top-20 h-56 w-56 rounded-full bg-teal-300/[0.08] blur-3xl"></div>
@@ -824,10 +834,10 @@
                             </figure>
                         </div>
 
-                        <div class="mt-5 min-w-0 px-1 pb-2">
-                            <p class="mb-2 max-w-full text-[9px] font-bold uppercase leading-relaxed tracking-[0.22em] text-teal-200/80">Featured Project <span class="mx-1 text-slate-600">/</span> Python Application</p>
-                            <h3 class="max-w-full break-words font-display text-[clamp(1.45rem,5.2vw,1.95rem)] font-extrabold leading-[1.16] tracking-[-0.04em] text-white">Banking Management <span class="bg-gradient-to-r from-teal-200 via-cyan-300 to-sky-300 bg-clip-text text-transparent">System</span></h3>
-                            <p class="mt-3 max-w-md text-[11px] leading-[1.75] text-slate-400 sm:text-xs">A Python-based banking application designed to manage secure account access, essential banking operations and transaction records.</p>
+                        <div class="banking-project-heading mt-5">
+                            <p class="banking-eyebrow mb-2 font-bold uppercase text-teal-200/80">Featured Project <span class="mx-1 text-slate-600">/</span> Python Application</p>
+                            <h3 class="font-display font-extrabold text-white">Banking Management <span class="bg-gradient-to-r from-teal-200 via-cyan-300 to-sky-300 bg-clip-text text-transparent">System</span></h3>
+                            <p class="mt-3 max-w-md text-slate-400 sm:text-xs">A Python-based banking application designed to manage secure account access, essential banking operations and transaction records.</p>
                         </div>
                     </div>
 
