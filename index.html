@@ -1144,18 +1144,31 @@ document.addEventListener('DOMContentLoaded', function () {
 
 <style>
   /* Banking card slideshow: blend the screenshots' black canvas into the portfolio navy. */
-  .banking-card-carousel { background:#071522; isolation:isolate; }
+  .banking-card-carousel {
+    background:#071522;
+    isolation:isolate;
+  }
   .banking-card-slide {
     box-sizing:border-box;
-    width:100%; height:100%;
-    padding:8%;
-    opacity:0; visibility:hidden; z-index:0;
-    object-fit:contain; object-position:center;
-    transform:scale(.55);
-    background:transparent; mix-blend-mode:normal;
-    transition:opacity 1s ease-in-out, visibility 1s ease-in-out, transform 1s ease-in-out;
+    display:block;
+    width:100%;
+    height:100%;
+    padding:0;
+    opacity:0;
+    visibility:hidden;
+    z-index:0;
+    object-fit:contain;
+    object-position:center center;
+    transform:none;
+    background:transparent;
+    mix-blend-mode:screen;
+    transition:opacity 1s ease-in-out, visibility 1s ease-in-out;
   }
-  .banking-card-slide.is-active { opacity:1; visibility:visible; z-index:1; }
+  .banking-card-slide.is-active {
+    opacity:1;
+    visibility:visible;
+    z-index:1;
+  }
   @media(prefers-reduced-motion:reduce){.banking-card-slide{transition:none}}
 </style>
 <script>
