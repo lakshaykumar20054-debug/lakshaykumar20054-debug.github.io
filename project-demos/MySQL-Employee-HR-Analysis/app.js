@@ -26,16 +26,21 @@ const money=n=>new Intl.NumberFormat("en-IN",{style:"currency",currency:"INR",ma
 const departments=[...new Set(employees.map(e=>e.department))];
 const active=employees.filter(e=>e.status==="Active");
 const avg=Math.round(active.reduce((s,e)=>s+e.salary,0)/active.length);
-document.getElementById("kpis").innerHTML=[["22","Sample employees"],[departments.length,"Departments"],[active.length,"Active employees"],[money(avg),"Average active salary"]].map(([v,l])=>'<article class="kpi"><strong>'+v+'</strong><small>'+l+'</small></article>').join("");
-const count=departments.map(d=>[d,employees.filter(e=>e.department===d).length]);
-const avgs=departments.map(d=>{const group=active.filter(e=>e.department===d);return[d,group.length?Math.round(group.reduce((s,e)=>s+e.salary,0)/group.length):0]});
-function bars(target,data,formatter=x=>x,max=Math.max(...data.map(x=>x[1]))){document.getElementById(target).innerHTML=data.map(([label,value])=>'<div class="bar-row"><span>'+label+'</span><div class="track"><div class="fill" style="width:'+Math.max(0,value/max*100)+'%"></div></div><b>'+formatter(value)+'</b></div>').join("")}
-bars("deptChart",count,x=>x);bars("salaryChart",avgs,x=>Math.round(x/1000)+"k");
-const statuses=["Active","On Leave","Exited"].map(s=>[s,employees.filter(e=>e.status===s).length]);
-document.getElementById("statusChart").innerHTML=statuses.map(([s,n])=>'<div class="status-row"><span>'+s+'</span><b>'+n+' · '+Math.round(n/employees.length*100)+'%</b></div>').join("");
+function bars(target,data,formatter=x=>x,max=Math.max(1,...data.map(x=>x[1]))){document.getElementById(target).innerHTML=data.map(([label,value])=>'<div class="bar-row"><span>'+label+'</span><div class="track"><div class="fill" style="width:'+Math.max(0,value/max*100)+'%"></div></div><b>'+formatter(value)+'</b></div>').join("")}
+function renderSummary(rows){
+ const activeRows=rows.filter(e=>e.status==="Active");
+ const avg=activeRows.length?Math.round(activeRows.reduce((sum,e)=>sum+e.salary,0)/activeRows.length):0;
+ document.getElementById("kpis").innerHTML=[[rows.length,"Filtered employees"],[new Set(rows.map(e=>e.department)).size,"Departments"],[activeRows.length,"Active employees"],[money(avg),"Average active salary"]].map(([v,l])=>'<article class="kpi"><strong>'+v+'</strong><small>'+l+'</small></article>').join("");
+ const depts=[...new Set(rows.map(e=>e.department))];
+ const count=depts.map(d=>[d,rows.filter(e=>e.department===d).length]);
+ const avgs=depts.map(d=>{const group=activeRows.filter(e=>e.department===d);return[d,group.length?Math.round(group.reduce((sum,e)=>sum+e.salary,0)/group.length):0]});
+ bars("deptChart",count,x=>x);bars("salaryChart",avgs,x=>Math.round(x/1000)+"k");
+ const statuses=["Active","On Leave","Exited"].map(st=>[st,rows.filter(e=>e.status===st).length]);
+ document.getElementById("statusChart").innerHTML=statuses.map(([st,n])=>'<div class="status-row"><span>'+st+'</span><b>'+n+' · '+(rows.length?Math.round(n/rows.length*100):0)+'%</b></div>').join("");
+}
 const dept=document.getElementById("department"),status=document.getElementById("status");
 departments.forEach(d=>{const o=document.createElement("option");o.value=d;o.textContent=d;dept.appendChild(o)});
 function filtered(){const q=document.getElementById("search").value.trim().toLowerCase(),d=dept.value,st=status.value;return employees.filter(e=>(!d||e.department===d)&&(!st||e.status===st)&&[e.name,e.role,e.department,String(e.id)].join(" ").toLowerCase().includes(q))}
-function render(){const rows=filtered();document.getElementById("employees").innerHTML=rows.map(e=>'<tr><td><span class="person">'+e.name+'</span><span class="sub">ID '+e.id+'</span></td><td>'+e.department+'</td><td>'+e.role+'</td><td>'+e.hire+'</td><td>'+money(e.salary)+'</td><td><span class="pill '+(e.status==="On Leave"?"leave":e.status==="Exited"?"exited":"")+'">'+e.status+'</span></td></tr>').join("");document.getElementById("recordCount").textContent="Showing "+rows.length+" of "+employees.length+" synthetic sample records."}
+function render(){const rows=filtered();renderSummary(rows);document.getElementById("employees").innerHTML=rows.map(e=>'<tr><td><span class="person">'+e.name+'</span><span class="sub">ID '+e.id+'</span></td><td>'+e.department+'</td><td>'+e.role+'</td><td>'+e.hire+'</td><td>'+money(e.salary)+'</td><td><span class="pill '+(e.status==="On Leave"?"leave":e.status==="Exited"?"exited":"")+'">'+e.status+'</span></td></tr>').join("");document.getElementById("recordCount").textContent="Showing "+rows.length+" of "+employees.length+" synthetic sample records."}
 function exportCSV(){const rows=filtered(),header=["employee_id","employee_name","department","job_title","hire_date","annual_salary","employment_status"];const quote=v=>'"'+String(v).replaceAll('"','""')+'"';const csv=[header.join(","),...rows.map(e=>[e.id,e.name,e.department,e.role,e.hire,e.salary,e.status].map(quote).join(","))].join("\n");const blob=new Blob([csv],{type:"text/csv;charset=utf-8"}),url=URL.createObjectURL(blob),a=document.createElement("a");a.href=url;a.download="hr_employee_filtered_export.csv";a.click();URL.revokeObjectURL(url)}
 document.getElementById("search").addEventListener("input",render);dept.addEventListener("change",render);status.addEventListener("change",render);document.getElementById("export").addEventListener("click",exportCSV);render();
