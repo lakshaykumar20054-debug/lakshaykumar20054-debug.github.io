@@ -1542,7 +1542,7 @@ html body .hero-stage .project-window:after{
 }
 
 
-/* HIGH-CONTRAST CTA LABELS — email and project demo buttons */
+/* HIGH-CONTRAST CTA LABELS — keep Live Demo and View GitHub distinct */
 html body #contact a[href^="mailto:"]{
   background:linear-gradient(110deg,#78adf4 0%,#a9ceff 100%)!important;
   color:#06101d!important;
@@ -1556,23 +1556,31 @@ html body #contact a[href^="mailto:"]:hover{
   color:#06101d!important;
   -webkit-text-fill-color:#06101d!important;
 }
-html body #projects a[href*="demo"],
-html body #projects a[href*="Demo"],
-html body #projects a[href$=".html"]{
+/* Live Demo links use the published GitHub Pages demo host only */
+html body #projects a[href^="https://lakshaykumar20054-debug.github.io/project-demos/"]{
+  background:linear-gradient(110deg,#78adf4 0%,#a9ceff 100%)!important;
+  border:1px solid rgba(169,206,255,.58)!important;
   color:#06101d!important;
   -webkit-text-fill-color:#06101d!important;
   font-weight:850!important;
+  box-shadow:0 8px 22px rgba(37,99,235,.18)!important;
 }
-html body #projects a[href*="demo"] *,
-html body #projects a[href*="Demo"] *,
-html body #projects a[href$=".html"] *{
+html body #projects a[href^="https://lakshaykumar20054-debug.github.io/project-demos/"] *,
+html body #projects a[href^="https://lakshaykumar20054-debug.github.io/project-demos/"]:hover{
   color:#06101d!important;
   -webkit-text-fill-color:#06101d!important;
 }
-html body #projects a[href*="demo"]:hover,
-html body #projects a[href*="Demo"]:hover,
-html body #projects a[href$=".html"]:hover{
-  color:#06101d!important;
-  -webkit-text-fill-color:#06101d!important;
-  filter:brightness(1.08);
+/* View GitHub links remain dark with readable light-blue labels */
+html body #projects a[href^="https://github.com/"]{
+  background:rgba(120,173,244,.09)!important;
+  border:1px solid rgba(120,173,244,.38)!important;
+  color:#cfe2ff!important;
+  -webkit-text-fill-color:#cfe2ff!important;
+  font-weight:800!important;
+  box-shadow:none!important;
+}
+html body #projects a[href^="https://github.com/"] *,
+html body #projects a[href^="https://github.com/"]:hover{
+  color:#cfe2ff!important;
+  -webkit-text-fill-color:#cfe2ff!important;
 }
