@@ -2127,5 +2127,36 @@ footer{background:#040a14!important;border-top:1px solid rgba(74,174,225,.18)!im
       @media(prefers-reduced-motion:reduce){.hero-stage *{scroll-behavior:auto!important;transition-duration:.01ms!important;animation-duration:.01ms!important}}
     </style>
 
+
+    <style id="lakshay-hero-3d-finish">
+      .hero-stage{overflow:hidden;isolation:isolate}
+      .hero-avatar-wrap{width:250px!important;height:280px!important;animation:heroFloat 6s ease-in-out infinite}
+      .hero-flip-scene{width:250px!important;height:270px!important;transform-style:preserve-3d}
+      .hero-flip-card{will-change:transform;transform-style:preserve-3d}
+      .hero-flip-face{backface-visibility:hidden;overflow:hidden}
+      .hero-flip-front{border-radius:34px!important}
+      .hero-flip-back{border-radius:30px!important}
+      .hero-avatar-wrap:before{content:"";position:absolute;width:230px;height:230px;border-radius:50%;border:1px solid rgba(207,174,238,.22);transform:rotateX(68deg) rotateZ(-22deg) translateZ(-24px);box-shadow:0 0 30px rgba(173,123,218,.12);pointer-events:none}
+      .hero-avatar-wrap:after{content:"";position:absolute;width:174px;height:18px;bottom:5px;left:38px;border-radius:50%;background:rgba(0,0,0,.65);filter:blur(13px);transform:rotateX(65deg);pointer-events:none;z-index:-1}
+      .hero-project-stage{animation:heroFloat 7s ease-in-out infinite .7s}
+      .project-window{position:relative;overflow:hidden}
+      .project-window:after{content:"";position:absolute;inset:0;pointer-events:none;background:linear-gradient(120deg,transparent 15%,rgba(236,215,255,.08) 42%,transparent 65%);transform:translateX(-120%);animation:heroSheen 7s ease-in-out infinite}
+      .project-window-top>span,.project-window-top>span:nth-child(2),.project-window-top>span:nth-child(3){background:#b99bd5!important;box-shadow:0 0 9px rgba(191,153,226,.42)}
+      .project-window-top>span:nth-child(2){background:#e5d8f1!important}
+      .project-window-top>span:nth-child(3){background:#8f6bb3!important}
+      .hero-stage .tool-excel,.hero-stage .tool-sql,.hero-stage .tool-python,.hero-stage .tool-powerbi,.hero-stage .tool-tableau,.hero-stage .tool-stats{color:#d8c3ed!important}
+      .hero-tools-strip span{color:#c9bbd8!important}
+      .hero-tools-strip{border-color:rgba(192,157,231,.18)!important}
+      .hero-stage .text-cyan-200,.hero-stage .text-cyan-300{color:#ddc9f3!important}
+      .hero-stage .border-cyan-300\/25,.hero-stage .border-cyan-300\/15{border-color:rgba(190,153,229,.34)!important}
+      .hero-stage .bg-cyan-300\/\[\.07\],.hero-stage .bg-cyan-300\/10,.hero-stage .bg-cyan-300{background-color:rgba(181,140,222,.16)!important}
+      .hero-stage .hero-primary-btn{background:linear-gradient(120deg,#e2c8ff,#a978d4 55%,#8154aa)!important}
+      @keyframes heroFloat{0%,100%{transform:translateY(0) rotateX(0deg)}50%{transform:translateY(-9px) rotateX(2deg)}}
+      @keyframes heroSheen{0%,65%,100%{transform:translateX(-120%)}82%{transform:translateX(120%)}}
+      @media(max-width:1023px){.hero-avatar-wrap{margin:0 auto!important}.hero-project-stage{animation:none}}
+      @media(max-width:480px){.hero-flip-scene{width:220px!important;height:245px!important}.hero-avatar-wrap{width:220px!important;height:250px!important}}
+      @media(prefers-reduced-motion:reduce){.hero-avatar-wrap,.hero-project-stage,.project-window:after{animation:none!important}}
+    </style>
+
 </body>
 </html>
