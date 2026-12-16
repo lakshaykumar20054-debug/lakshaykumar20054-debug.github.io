@@ -2166,6 +2166,14 @@ footer{background:#040a14!important;border-top:1px solid rgba(74,174,225,.18)!im
       .hero-flip-front{transform:rotateY(0deg) translateZ(1px)!important;backface-visibility:hidden!important}
       .hero-flip-back{transform:rotateY(180deg) translateZ(1px)!important;backface-visibility:hidden!important;direction:ltr!important;writing-mode:horizontal-tb!important}
       .hero-flip-back .hero-back-kicker,.hero-flip-back strong{display:block!important;direction:ltr!important;writing-mode:horizontal-tb!important;unicode-bidi:isolate!important;transform:none!important;rotate:none!important}
+
+      /* Prevent the front lettering from showing through mirrored during the 3D turn */
+      .hero-flip-front{animation:heroFrontFace 8s ease-in-out infinite!important}
+      .hero-flip-back{animation:heroBackFace 8s ease-in-out infinite!important}
+      @keyframes heroFrontFace{0%,34%,96%,100%{opacity:1;visibility:visible}42%,88%{opacity:0;visibility:hidden}}
+      @keyframes heroBackFace{0%,38%,90%,100%{opacity:0;visibility:hidden}46%,84%{opacity:1;visibility:visible}}
+      .hero-flip-front .hero-monogram,.hero-flip-front .hero-face-caption,
+      .hero-flip-back .hero-back-kicker,.hero-flip-back strong{direction:ltr!important;unicode-bidi:isolate!important;writing-mode:horizontal-tb!important}
 </style>
 
 </body>
