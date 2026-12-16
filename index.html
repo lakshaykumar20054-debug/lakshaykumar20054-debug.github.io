@@ -2270,6 +2270,12 @@ svg [stroke]:not([stroke="none"]){stroke:#555!important}
 ::selection{background:#222!important;color:#fff!important}
 :focus-visible{outline:2px solid #333!important;outline-offset:3px!important}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;scroll-behavior:auto!important}}
+
+/* High-specificity neutralization of legacy section-specific accent rules */
+body *:not(svg):not(path):not(img):not(video):not(canvas){color:#111!important;text-shadow:none!important}
+body button,body button *,body [role="button"],body [role="button"] *,body input[type="submit"],body input[type="submit"] *,body .hero-primary-btn,body .hero-primary-btn *{color:#fff!important}
+body a,body a *{color:#222!important}
+body .gradient-text,body .hero-cyan-title,body .text-accentCyan,body .text-accentBlue{background:none!important;background-image:none!important;-webkit-text-fill-color:#111!important;color:#111!important}
 </style>
 </body>
 </html>
