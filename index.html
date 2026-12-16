@@ -910,9 +910,11 @@
           slides[active].classList.add(direction >= 0 ? 'is-entering-up' : 'is-entering-down');
           requestAnimationFrame(() => {
             slides[active].classList.add('is-active');
-            slides[active].classList.remove('is-entering-up', 'is-entering-down');
           });
-          window.setTimeout(() => previous?.classList.remove('is-exiting-up', 'is-exiting-down'), 1700);
+          window.setTimeout(() => {
+            previous?.classList.remove('is-exiting-up', 'is-exiting-down');
+            slides[active]?.classList.remove('is-entering-up', 'is-entering-down');
+          }, 1700);
           count.textContent = String(active + 1).padStart(2,'0') + ' / ' + String(slides.length).padStart(2,'0');
         };
         const restart = () => { clearInterval(timer); timer = setInterval(() => show(active + 1, 1), 7600); };
