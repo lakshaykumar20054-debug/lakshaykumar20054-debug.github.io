@@ -1450,3 +1450,93 @@ html body .bg-white\/10 *,html body .bg-white\/5 *{
   color:#dce8f8!important;
 }
 
+
+
+/* HERO PURPLE CLEANUP — match the existing midnight navy + blue theme */
+html body .hero-stage{
+  --hero-accent:#78adf4!important;
+  --hero-accent-bright:#a9ceff!important;
+  background-image:
+    radial-gradient(ellipse at 12% 18%,rgba(56,130,210,.16),transparent 38%),
+    radial-gradient(ellipse at 88% 72%,rgba(34,190,220,.10),transparent 40%),
+    linear-gradient(115deg,#061322 0%,#0a1e35 50%,#050f20 100%)!important;
+}
+html body .hero-stage:before{
+  background:
+    radial-gradient(ellipse at 12% 20%,rgba(56,189,248,.13),transparent 38%),
+    radial-gradient(ellipse at 88% 72%,rgba(34,211,238,.10),transparent 40%)!important;
+}
+html body .hero-stage:after{background:linear-gradient(transparent,rgba(2,8,18,.55))!important}
+html body .hero-glow-left{background:#2563eb!important;opacity:.34!important}
+html body .hero-glow-right{background:#0891b2!important;opacity:.32!important}
+html body .hero-orbit,
+html body .hero-avatar-wrap:before{border-color:rgba(96,165,250,.2)!important}
+html body .hero-flip-face,
+html body .hero-flip-front,
+html body .hero-flip-back{
+  background:linear-gradient(145deg,#173653 0%,#0b192b 55%,#102a43 100%)!important;
+  border-color:rgba(96,165,250,.48)!important;
+  color:#eaf5ff!important;
+  box-shadow:0 18px 42px rgba(0,0,0,.38),0 0 28px rgba(37,99,235,.14)!important;
+}
+html body .hero-monogram,
+html body .hero-back-kicker,
+html body .hero-flip-back strong{
+  color:#dcecff!important;
+  text-shadow:0 0 22px rgba(96,165,250,.24)!important;
+}
+html body .hero-face-caption,
+html body .hero-back-role,
+html body .hero-tools-strip span{color:#b8cde4!important}
+html body .hero-back-role,
+html body .avatar-caption{
+  background:rgba(10,31,53,.9)!important;
+  border-color:rgba(96,165,250,.36)!important;
+}
+html body .hero-cyan-title{color:#78adf4!important;text-shadow:0 0 24px rgba(59,130,246,.22)!important}
+html body .gradient-text{
+  background:linear-gradient(100deg,#f5f8ff 0%,#78adf4 55%,#a9ceff 100%)!important;
+  background-clip:text!important;-webkit-background-clip:text!important;
+  -webkit-text-fill-color:transparent!important;
+}
+html body .hero-primary-btn{
+  background:linear-gradient(110deg,#326ba9,#5f96d9)!important;
+  color:#f7fbff!important;
+  box-shadow:0 9px 28px rgba(37,99,235,.22)!important;
+}
+html body .hero-primary-btn:hover{box-shadow:0 12px 32px rgba(37,99,235,.3)!important}
+html body .hero-outline-btn{
+  background:rgba(9,25,44,.82)!important;
+  border-color:rgba(120,173,244,.48)!important;
+  color:#eaf3ff!important;
+}
+html body .hero-outline-btn:hover{background:rgba(59,130,246,.12)!important}
+html body .hero-tools-strip{border-color:rgba(96,165,250,.2)!important}
+html body .hero-tools-strip .tool-excel,
+html body .hero-tools-strip .tool-sql,
+html body .hero-tools-strip .tool-python,
+html body .hero-tools-strip .tool-powerbi,
+html body .hero-tools-strip .tool-tableau,
+html body .hero-tools-strip .tool-stats{color:#78adf4!important}
+html body .hero-project-stage .project-window,
+html body .hero-project-stage .project-window-top,
+html body .hero-project-stage .project-preview,
+html body .hero-project-stage .dashboard-preview{
+  background:linear-gradient(145deg,#102943,#09182a)!important;
+  border-color:rgba(96,165,250,.24)!important;
+}
+html body .hero-project-stage .mini-chart i{background:linear-gradient(180deg,#78adf4,#22d3ee)!important;box-shadow:0 0 12px rgba(56,189,248,.18)!important}
+html body .hero-project-stage .bank-card-visual{background:linear-gradient(130deg,#174568,#0b2036 60%,#126078)!important;border-color:rgba(120,173,244,.5)!important}
+html body .hero-project-stage .db-cylinder{background:linear-gradient(90deg,rgba(56,130,210,.14),rgba(34,211,238,.22))!important;border-color:#78adf4!important}
+html body .hero-project-stage .login-avatar{background:linear-gradient(135deg,#326ba9,#174568)!important}
+html body .hero-stage .text-cyan-200,
+html body .hero-stage .text-cyan-300{color:#a9ceff!important}
+html body .hero-stage .border-cyan-300\/25,
+html body .hero-stage .border-cyan-300\/15{border-color:rgba(120,173,244,.32)!important}
+html body .hero-stage .bg-cyan-300\/\[\.07\],
+html body .hero-stage .bg-cyan-300\/10,
+html body .hero-stage .bg-cyan-300{background-color:rgba(56,189,248,.12)!important}
+html body .hero-stage .bg-cyan-300.animate-pulse{background:#78adf4!important}
+html body .hero-stage .project-window:after{
+  background:linear-gradient(120deg,transparent 15%,rgba(120,173,244,.08) 42%,transparent 65%)!important;
+}
