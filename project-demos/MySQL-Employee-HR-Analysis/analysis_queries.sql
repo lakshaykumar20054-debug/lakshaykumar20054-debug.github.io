@@ -1,3 +1,4 @@
+USE hr_analytics;
 -- Run after creating the table and importing employees.csv.
 -- MySQL 8.0+ | All records in this project are synthetic.
 
