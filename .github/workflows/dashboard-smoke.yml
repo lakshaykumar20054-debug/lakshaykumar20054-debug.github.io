@@ -1,0 +1,31 @@
+name: Live Dashboard Browser Smoke Tests
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - 'project-demos/**'
+      - 'sales-demo.html'
+      - 'scripts/dashboard-smoke.mjs'
+      - '.github/workflows/dashboard-smoke.yml'
+
+jobs:
+  browser-smoke:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - name: Install Playwright
+        run: |
+          npm install --no-save playwright
+          npx playwright install --with-deps chromium
+      - name: Test deployed live dashboards
+        env:
+          BASE_URL: https://lakshaykumar20054-debug.github.io
+        run: node scripts/dashboard-smoke.mjs
