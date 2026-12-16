@@ -2011,10 +2011,10 @@ html body .hero-project-stage .project-slide.is-active{
   z-index:2!important;
 }
 html body .hero-project-stage .project-slide.is-active.is-entering-up{
-  animation:heroFilmEnterUp 1.65s cubic-bezier(.22,.68,.18,1) both!important;
+  animation:heroFilmEnterUp 0.78s cubic-bezier(.22,.68,.18,1) both!important;
 }
 html body .hero-project-stage .project-slide.is-active.is-entering-down{
-  animation:heroFilmEnterDown 1.65s cubic-bezier(.22,.68,.18,1) both!important;
+  animation:heroFilmEnterDown 0.78s cubic-bezier(.22,.68,.18,1) both!important;
 }
 html body .hero-project-stage .project-slide.is-exiting-up,
 html body .hero-project-stage .project-slide.is-exiting-down{
@@ -2024,10 +2024,10 @@ html body .hero-project-stage .project-slide.is-exiting-down{
   pointer-events:none!important;
 }
 html body .hero-project-stage .project-slide.is-exiting-up{
-  animation:heroFilmExitUp 1.65s cubic-bezier(.22,.68,.18,1) both!important;
+  animation:heroFilmExitUp 0.78s cubic-bezier(.22,.68,.18,1) both!important;
 }
 html body .hero-project-stage .project-slide.is-exiting-down{
-  animation:heroFilmExitDown 1.65s cubic-bezier(.22,.68,.18,1) both!important;
+  animation:heroFilmExitDown 0.78s cubic-bezier(.22,.68,.18,1) both!important;
 }
 @keyframes heroFilmEnterUp{
   0%{transform:translate3d(0,72px,0) scale(.985);opacity:0}
