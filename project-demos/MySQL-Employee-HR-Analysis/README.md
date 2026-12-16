@@ -20,6 +20,7 @@ The included `employees.csv` contains 22 **synthetic** employee records and seve
 - `analysis_queries.sql` — 11 analysis and validation queries
 - `index.html`, `styles.css`, `app.js` — responsive interactive dashboard
 - `insights.md` — interpretation and limitations
+- `DATA_DICTIONARY.md` — field definitions, data rules and KPI definitions
 - `tests.sql` — database assertions for the sample data
 - `.github/workflows/hr-database-checks.yml` — automated MySQL checks
 
