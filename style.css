@@ -1872,3 +1872,111 @@ html body #contact input[type="button"]:hover{
   border-color:rgba(120,173,244,.78)!important;
   transform:translateY(-2px)!important;
 }
+
+
+/* HERO PROJECT SHOWCASE — vertical filmstrip carousel */
+html body .hero-project-stage{
+  width:100%!important;
+  max-width:410px!important;
+  margin:0 auto!important;
+  position:relative!important;
+}
+html body .hero-project-stage .project-flip-shell{
+  position:relative!important;
+  height:390px!important;
+  min-height:390px!important;
+  perspective:none!important;
+  overflow:hidden!important;
+  border-radius:22px!important;
+  background:linear-gradient(180deg,rgba(10,29,51,.72),rgba(4,15,29,.9))!important;
+  border:1px solid rgba(120,173,244,.22)!important;
+  box-shadow:0 18px 48px rgba(0,0,0,.24),inset 0 0 28px rgba(72,135,215,.07)!important;
+}
+html body .hero-project-stage .project-flip-shell:before,
+html body .hero-project-stage .project-flip-shell:after{
+  content:""!important;
+  position:absolute!important;
+  z-index:5!important;
+  top:0!important;
+  bottom:0!important;
+  width:13px!important;
+  pointer-events:none!important;
+  background:repeating-linear-gradient(to bottom,rgba(120,173,244,.62) 0 9px,transparent 9px 20px)!important;
+  opacity:.72!important;
+}
+html body .hero-project-stage .project-flip-shell:before{left:5px!important}
+html body .hero-project-stage .project-flip-shell:after{right:5px!important}
+html body .hero-project-stage .project-slide{
+  position:absolute!important;
+  inset:0!important;
+  padding:13px 23px 12px!important;
+  opacity:0!important;
+  visibility:hidden!important;
+  transform:translate3d(0,34px,0) scale(.97)!important;
+  transform-origin:center!important;
+  transition:transform .62s cubic-bezier(.2,.75,.2,1),opacity .42s ease,visibility .42s ease!important;
+}
+html body .hero-project-stage .project-slide.is-active{
+  opacity:1!important;
+  visibility:visible!important;
+  transform:translate3d(0,0,0) scale(1)!important;
+  z-index:2!important;
+}
+html body .hero-project-stage .hero-project-window{
+  height:300px!important;
+  border-radius:15px!important;
+  padding:12px!important;
+  box-shadow:0 12px 30px rgba(0,0,0,.25)!important;
+}
+html body .hero-project-stage .hero-showcase-image{
+  height:210px!important;
+  object-fit:contain!important;
+}
+html body .hero-project-stage .project-slide-caption{
+  display:flex!important;
+  flex-direction:column!important;
+  gap:5px!important;
+  padding:10px 5px 0!important;
+  text-align:center!important;
+}
+html body .hero-project-stage .project-slide-caption b{
+  color:#f2f7ff!important;
+  font-size:14px!important;
+  line-height:1.35!important;
+}
+html body .hero-project-stage .project-slide-caption span{
+  color:#91b8e9!important;
+  font-size:10px!important;
+  letter-spacing:.08em!important;
+  text-transform:uppercase!important;
+}
+html body .project-showcase-controls{
+  display:flex!important;
+  align-items:center!important;
+  justify-content:space-between!important;
+  gap:12px!important;
+  margin-top:13px!important;
+  padding:0 3px!important;
+}
+html body .project-showcase-controls button{
+  width:38px!important;
+  height:38px!important;
+  border-radius:11px!important;
+  background:#0b1b30!important;
+  border:1px solid rgba(120,173,244,.45)!important;
+  color:#f4f8ff!important;
+  transition:background .2s ease,transform .2s ease!important;
+}
+html body .project-showcase-controls button:hover{
+  background:#173456!important;
+  transform:translateY(-2px)!important;
+}
+@media(max-width:640px){
+  html body .hero-project-stage{max-width:360px!important}
+  html body .hero-project-stage .project-flip-shell{
+    height:350px!important;min-height:350px!important
+  }
+  html body .hero-project-stage .project-slide{padding:11px 20px 10px!important}
+  html body .hero-project-stage .hero-project-window{height:265px!important}
+  html body .hero-project-stage .hero-showcase-image{height:180px!important}
+}
