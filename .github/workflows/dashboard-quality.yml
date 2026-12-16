@@ -1,0 +1,83 @@
+name: Portfolio Dashboard Quality
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'project-demos/**'
+      - 'sales-demo.html'
+      - '.github/workflows/dashboard-quality.yml'
+  pull_request:
+    paths:
+      - 'project-demos/**'
+      - 'sales-demo.html'
+      - '.github/workflows/dashboard-quality.yml'
+  workflow_dispatch:
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - name: Validate JavaScript syntax
+        shell: bash
+        run: |
+          set -euo pipefail
+          while IFS= read -r -d '' file; do
+            echo "Checking $file"
+            node --check "$file"
+          done < <(find project-demos -type f -name '*.js' -print0)
+      - name: Validate dashboard assets and data configuration
+        run: |
+          python - <<'PY'
+          from html.parser import HTMLParser
+          from pathlib import Path
+          import json
+          import re
+
+          class AssetParser(HTMLParser):
+              def __init__(self):
+                  super().__init__()
+                  self.assets = []
+              def handle_starttag(self, tag, attrs):
+                  attrs = dict(attrs)
+                  if tag == "script" and attrs.get("src"):
+                      self.assets.append(attrs["src"])
+                  if tag == "link" and "stylesheet" in attrs.get("rel", "").split() and attrs.get("href"):
+                      self.assets.append(attrs["href"])
+
+          pages = list(Path("project-demos").glob("*/index.html")) + [Path("sales-demo.html")]
+          errors = []
+          checked = 0
+          for page in pages:
+              parser = AssetParser()
+              source = page.read_text(encoding="utf-8")
+              parser.feed(source)
+              for asset in parser.assets:
+                  if asset.startswith(("http://", "https://", "//", "data:")):
+                      continue
+                  target = (page.parent / asset).resolve()
+                  if not target.is_file():
+                      errors.append(f"{page}: missing local asset {asset}")
+              match = re.search(r"window\.DASHBOARD_CONFIG\s*=\s*(\{.*?\})</script>", source)
+              if match:
+                  try:
+                      config = json.loads(match.group(1))
+                      for key in ("kind", "dataUrl", "columns"):
+                          if key not in config:
+                              errors.append(f"{page}: dashboard config missing {key}")
+                      if not config.get("dataUrl", "").startswith("https://raw.githubusercontent.com/"):
+                          errors.append(f"{page}: dataUrl is not a public raw GitHub CSV URL")
+                  except Exception as exc:
+                      errors.append(f"{page}: invalid dashboard config JSON: {exc}")
+              checked += 1
+          if errors:
+              print("\n".join(errors))
+              raise SystemExit(1)
+          print(f"Validated local CSS/JS assets and inspected {checked} live demo pages.")
+          PY
