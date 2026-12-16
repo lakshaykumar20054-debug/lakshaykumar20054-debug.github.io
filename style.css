@@ -1542,45 +1542,57 @@ html body .hero-stage .project-window:after{
 }
 
 
-/* HIGH-CONTRAST CTA LABELS — keep Live Demo and View GitHub distinct */
-html body #contact a[href^="mailto:"]{
+/* ONE CONSISTENT STYLE FOR ALL PORTFOLIO ACTION BUTTONS */
+html body .hero-primary-btn,
+html body .hero-outline-btn,
+html body #projects article a[target="_blank"],
+html body #projects .project-card a[target="_blank"],
+html body #contact a[href^="mailto:"],
+html body #contact a[href^="tel:"],
+html body #contact a[href*="github.com"],
+html body header a[target="_blank"],
+html body header a[href="#contact"]{
+  display:inline-flex!important;
+  min-height:44px!important;
+  align-items:center!important;
+  justify-content:center!important;
+  gap:8px!important;
+  padding:12px 18px!important;
+  border:1px solid rgba(169,206,255,.62)!important;
+  border-radius:12px!important;
   background:linear-gradient(110deg,#78adf4 0%,#a9ceff 100%)!important;
   color:#06101d!important;
   -webkit-text-fill-color:#06101d!important;
-  border:1px solid rgba(169,206,255,.58)!important;
-  box-shadow:0 9px 26px rgba(37,99,235,.22)!important;
+  font-size:12px!important;
   font-weight:800!important;
+  line-height:1.25!important;
+  text-decoration:none!important;
+  box-shadow:0 8px 22px rgba(37,99,235,.17)!important;
+  transition:transform .22s ease,filter .22s ease,box-shadow .22s ease!important;
 }
+html body .hero-primary-btn *,
+html body .hero-outline-btn *,
+html body #projects article a[target="_blank"] *,
+html body #projects .project-card a[target="_blank"] *,
 html body #contact a[href^="mailto:"] *,
-html body #contact a[href^="mailto:"]:hover{
+html body #contact a[href^="tel:"] *,
+html body #contact a[href*="github.com"] *,
+html body header a[target="_blank"] *,
+html body header a[href="#contact"] *{
   color:#06101d!important;
   -webkit-text-fill-color:#06101d!important;
 }
-/* Live Demo links use the published GitHub Pages demo host only */
-html body #projects a[href^="https://lakshaykumar20054-debug.github.io/project-demos/"]{
-  background:linear-gradient(110deg,#78adf4 0%,#a9ceff 100%)!important;
-  border:1px solid rgba(169,206,255,.58)!important;
-  color:#06101d!important;
-  -webkit-text-fill-color:#06101d!important;
-  font-weight:850!important;
-  box-shadow:0 8px 22px rgba(37,99,235,.18)!important;
+html body .hero-primary-btn:hover,
+html body .hero-outline-btn:hover,
+html body #projects article a[target="_blank"]:hover,
+html body #projects .project-card a[target="_blank"]:hover,
+html body #contact a[href^="mailto:"]:hover,
+html body #contact a[href^="tel:"]:hover,
+html body #contact a[href*="github.com"]:hover,
+html body header a[target="_blank"]:hover,
+html body header a[href="#contact"]:hover{
+  transform:translateY(-2px)!important;
+  filter:brightness(1.06)!important;
+  box-shadow:0 12px 28px rgba(37,99,235,.25)!important;
 }
-html body #projects a[href^="https://lakshaykumar20054-debug.github.io/project-demos/"] *,
-html body #projects a[href^="https://lakshaykumar20054-debug.github.io/project-demos/"]:hover{
-  color:#06101d!important;
-  -webkit-text-fill-color:#06101d!important;
-}
-/* View GitHub links remain dark with readable light-blue labels */
-html body #projects a[href^="https://github.com/"]{
-  background:rgba(120,173,244,.09)!important;
-  border:1px solid rgba(120,173,244,.38)!important;
-  color:#cfe2ff!important;
-  -webkit-text-fill-color:#cfe2ff!important;
-  font-weight:800!important;
-  box-shadow:none!important;
-}
-html body #projects a[href^="https://github.com/"] *,
-html body #projects a[href^="https://github.com/"]:hover{
-  color:#cfe2ff!important;
-  -webkit-text-fill-color:#cfe2ff!important;
-}
+/* Carousel arrows and filter chips retain their own functional control states. */
