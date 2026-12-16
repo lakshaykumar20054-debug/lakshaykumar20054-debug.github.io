@@ -1,12 +1,13 @@
-# Key observations (synthetic sample only)
+# Key observations — synthetic sample only
 
-This section describes the 22 fictional records bundled with the project. It must not be interpreted as findings about a real organisation.
+The following findings describe only the 22 fictional records bundled with this portfolio project. They are not findings about a real organisation.
 
-- The sample spans six departments: Engineering, Finance, Human Resources, Marketing, Operations and Sales.
-- Active headcount is 19; two records are marked On Leave and one is marked Exited.
-- Engineering has the largest total sample group (five records).
-- Salary comparisons should be made within comparable roles and levels. Department averages alone do not establish pay equity.
-- The sample is too small and intentionally constructed for a portfolio walkthrough. It is not suitable for attrition prediction, benchmarking, compensation decisions or workforce planning.
+- The sample covers six departments: Engineering, Finance, Human Resources, Marketing, Operations and Sales.
+- Status counts are 19 Active, two On Leave and one Exited.
+- Engineering has the largest department group with five records.
+- Average annual salary among the 19 Active sample records is approximately ₹78,211; this is a sample arithmetic mean, not a market benchmark.
+- Department and role comparisons require context such as seniority, location, hours and job level. Department averages alone do not establish pay equity.
+- This dataset is too small and deliberately constructed for a portfolio demonstration. It is not suitable for attrition prediction, benchmarking, compensation decisions or workforce planning.
 
-## Recommended next analysis with real approved data
-Validate role levels and salary units, define consistent status dates, compare median as well as average compensation, and examine hiring and exit trends across multiple periods while protecting employee privacy.
+## Next steps with approved real data
+Validate job levels and salary units, define consistent as-of dates, compare medians as well as means, and examine hiring and exit trends across multiple periods while protecting employee privacy.
