@@ -2174,6 +2174,15 @@ footer{background:#040a14!important;border-top:1px solid rgba(74,174,225,.18)!im
       @keyframes heroBackFace{0%,38%,90%,100%{opacity:0;visibility:hidden}46%,84%{opacity:1;visibility:visible}}
       .hero-flip-front .hero-monogram,.hero-flip-front .hero-face-caption,
       .hero-flip-back .hero-back-kicker,.hero-flip-back strong{direction:ltr!important;unicode-bidi:isolate!important;writing-mode:horizontal-tb!important}
+
+      /* Reliable two-sided identity swap: keep all lettering unmirrored */
+      .hero-flip-card{animation:none!important;transform:none!important;transform-style:flat!important}
+      .hero-flip-face{backface-visibility:visible!important;transform:none!important;inset:28px 28px 48px!important}
+      .hero-flip-front{animation:heroFaceFront 8s ease-in-out infinite!important}
+      .hero-flip-back{animation:heroFaceBack 8s ease-in-out infinite!important;inset:38px 10px 58px!important;transform:none!important}
+      .hero-flip-back .hero-back-kicker,.hero-flip-back strong{direction:ltr!important;writing-mode:horizontal-tb!important;unicode-bidi:isolate!important;transform:none!important;rotate:none!important}
+      @keyframes heroFaceFront{0%,40%,100%{opacity:1;visibility:visible}50%,90%{opacity:0;visibility:hidden}}
+      @keyframes heroFaceBack{0%,40%,100%{opacity:0;visibility:hidden}50%,90%{opacity:1;visibility:visible}}
 </style>
 
 </body>
