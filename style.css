@@ -1540,3 +1540,39 @@ html body .hero-stage .bg-cyan-300.animate-pulse{background:#78adf4!important}
 html body .hero-stage .project-window:after{
   background:linear-gradient(120deg,transparent 15%,rgba(120,173,244,.08) 42%,transparent 65%)!important;
 }
+
+
+/* HIGH-CONTRAST CTA LABELS — email and project demo buttons */
+html body #contact a[href^="mailto:"]{
+  background:linear-gradient(110deg,#78adf4 0%,#a9ceff 100%)!important;
+  color:#06101d!important;
+  -webkit-text-fill-color:#06101d!important;
+  border:1px solid rgba(169,206,255,.58)!important;
+  box-shadow:0 9px 26px rgba(37,99,235,.22)!important;
+  font-weight:800!important;
+}
+html body #contact a[href^="mailto:"] *,
+html body #contact a[href^="mailto:"]:hover{
+  color:#06101d!important;
+  -webkit-text-fill-color:#06101d!important;
+}
+html body #projects a[href*="demo"],
+html body #projects a[href*="Demo"],
+html body #projects a[href$=".html"]{
+  color:#06101d!important;
+  -webkit-text-fill-color:#06101d!important;
+  font-weight:850!important;
+}
+html body #projects a[href*="demo"] *,
+html body #projects a[href*="Demo"] *,
+html body #projects a[href$=".html"] *{
+  color:#06101d!important;
+  -webkit-text-fill-color:#06101d!important;
+}
+html body #projects a[href*="demo"]:hover,
+html body #projects a[href*="Demo"]:hover,
+html body #projects a[href$=".html"]:hover{
+  color:#06101d!important;
+  -webkit-text-fill-color:#06101d!important;
+  filter:brightness(1.08);
+}
