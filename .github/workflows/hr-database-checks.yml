@@ -28,17 +28,18 @@ jobs:
           --health-retries=10
     steps:
       - uses: actions/checkout@v4
-      - name: Install MySQL client
-        run: sudo apt-get update && sudo apt-get install -y mysql-client
+      - name: Locate MySQL service container
+        run: |
+          MYSQL_CONTAINER=$(docker ps -q --filter "ancestor=mysql:8.0" | head -n 1)
+          test -n "$MYSQL_CONTAINER"
+          echo "MYSQL_CONTAINER=$MYSQL_CONTAINER" >> "$GITHUB_ENV"
       - name: Create schema
-        run: mysql -h127.0.0.1 -uroot -proot < project-demos/MySQL-Employee-HR-Analysis/schema.sql
-      - name: Import synthetic CSV
-        run: >-
-          mysql --local-infile=1 -h127.0.0.1 -uroot -proot hr_analytics
-          -e "LOAD DATA LOCAL INFILE 'project-demos/MySQL-Employee-HR-Analysis/employees.csv'
-          INTO TABLE employees FIELDS TERMINATED BY ',' ENCLOSED BY '\"'
-          LINES TERMINATED BY '\n' IGNORE 1 LINES;"
+        run: docker exec -i "$MYSQL_CONTAINER" mysql -uroot -proot < project-demos/MySQL-Employee-HR-Analysis/schema.sql
+      - name: Copy and import synthetic CSV
+        run: |
+          docker cp project-demos/MySQL-Employee-HR-Analysis/employees.csv "$MYSQL_CONTAINER":/var/lib/mysql-files/employees.csv
+          docker exec "$MYSQL_CONTAINER" mysql -uroot -proot hr_analytics -e "LOAD DATA INFILE '/var/lib/mysql-files/employees.csv' INTO TABLE employees FIELDS TERMINATED BY ',' ENCLOSED BY '\"' LINES TERMINATED BY '\n' IGNORE 1 LINES;"
       - name: Run analytical SQL
-        run: mysql -h127.0.0.1 -uroot -proot hr_analytics < project-demos/MySQL-Employee-HR-Analysis/analysis_queries.sql
+        run: docker exec -i "$MYSQL_CONTAINER" mysql -uroot -proot hr_analytics < project-demos/MySQL-Employee-HR-Analysis/analysis_queries.sql
       - name: Assert sample data quality
-        run: mysql -h127.0.0.1 -uroot -proot hr_analytics < project-demos/MySQL-Employee-HR-Analysis/tests.sql
+        run: docker exec -i "$MYSQL_CONTAINER" mysql -uroot -proot hr_analytics < project-demos/MySQL-Employee-HR-Analysis/tests.sql
