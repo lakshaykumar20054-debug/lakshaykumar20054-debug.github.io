@@ -548,7 +548,7 @@
                     <div class="hero-avatar-wrap hero-flip-scene" aria-label="Lakshay Kumar, Data Analyst">
                         <div class="hero-flip-card">
                             <div class="hero-flip-face hero-flip-front"><span class="hero-monogram">Lakshay<br>Kumar</span><span class="hero-face-caption">DATA ANALYST</span></div>
-                            <div class="hero-flip-face hero-flip-back"><span class="hero-back-kicker">PORTFOLIO</span><strong>Lakshay<br>Kumar</strong><span class="hero-back-role">DATA ANALYST</span></div>
+                            <div class="hero-flip-face hero-flip-back"><span class="hero-back-kicker">LK</span><strong>DATA<br>ANALYST</strong></div>
                         </div>
                         <span class="avatar-orbit-dot"></span>
                         <div class="avatar-caption"><span class="h-2 w-2 rounded-full bg-cyan-300 inline-block mr-2"></span>OPEN TO OPPORTUNITIES</div>
@@ -2157,6 +2157,9 @@ footer{background:#040a14!important;border-top:1px solid rgba(74,174,225,.18)!im
       @media(max-width:480px){.hero-flip-scene{width:220px!important;height:245px!important}.hero-avatar-wrap{width:220px!important;height:250px!important}}
       @media(prefers-reduced-motion:reduce){.hero-avatar-wrap,.hero-project-stage,.project-window:after{animation:none!important}}
           .hero-monogram{font-size:clamp(25px,3vw,34px)!important;letter-spacing:-1.2px!important;line-height:1.05!important;text-align:center;white-space:normal}
+      .hero-flip-back{transform:rotateY(180deg)!important;backface-visibility:hidden!important}
+      .hero-flip-back strong{font-size:clamp(23px,2.5vw,30px)!important;line-height:1.08!important;letter-spacing:.04em!important;text-align:center;transform:none!important}
+      .hero-flip-back .hero-back-kicker{font-size:clamp(34px,4vw,44px)!important;line-height:1!important;letter-spacing:.08em!important;color:#e2c8ff!important}
 </style>
 
 </body>
