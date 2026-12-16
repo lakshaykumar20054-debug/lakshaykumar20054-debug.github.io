@@ -1718,5 +1718,81 @@ img{max-width:100%}
 }
 </style>
 
+
+<style id="neon-background-match-all-sections">
+/* Match every portfolio section to the same black / cyan / violet particle atmosphere */
+html,body{background-color:#02050b!important}
+body{
+ background-image:
+ radial-gradient(ellipse at 5% 12%,rgba(0,220,235,.13),transparent 32%),
+ radial-gradient(ellipse at 96% 22%,rgba(166,70,255,.14),transparent 34%),
+ linear-gradient(180deg,rgba(1,5,12,.58),rgba(1,5,12,.82)),
+ url('./neon-particle-wave.svg')!important;
+ background-position:center top,center top,center top,center top!important;
+ background-size:cover,cover,cover,cover!important;
+ background-repeat:no-repeat,no-repeat,no-repeat,no-repeat!important;
+ background-attachment:fixed,fixed,fixed,fixed!important;
+ color:#effcff!important
+}
+/* Full-width atmospheric backdrop behind each content section */
+#skills,#experience,#projects,#education{
+ position:relative!important;isolation:isolate!important;
+ background:linear-gradient(115deg,rgba(2,10,19,.88),rgba(4,7,18,.88) 52%,rgba(12,5,24,.88))!important;
+ border-top:1px solid rgba(32,230,237,.12)!important;
+ border-bottom:1px solid rgba(182,92,255,.10)!important;
+ box-shadow:inset 0 26px 55px rgba(0,0,0,.16),inset 0 -26px 55px rgba(0,0,0,.18)!important
+}
+#skills:before,#experience:before,#projects:before,#education:before{
+ content:"";position:absolute;inset:0;z-index:-1;pointer-events:none;
+ background:radial-gradient(ellipse at 0% 15%,rgba(32,230,237,.095),transparent 38%),radial-gradient(ellipse at 100% 80%,rgba(182,92,255,.095),transparent 40%);
+}
+#skills>.max-w-6xl,#experience>.max-w-6xl,#projects>.max-w-6xl,#education>.max-w-6xl{position:relative;z-index:1}
+/* Cards: consistent deep glass surface, not the previous teal/green/yellow surfaces */
+.toolkit-card,.skill-card,.glass-card,.project-card,#projects article,#experience article,#education article,
+#skills article,#projects .project-card,#experience .glass-card,#education .glass-card{
+ background:linear-gradient(145deg,rgba(5,16,29,.96),rgba(8,8,23,.97))!important;
+ border:1px solid rgba(32,230,237,.22)!important;
+ border-radius:20px!important;
+ color:#effcff!important;
+ box-shadow:0 16px 42px rgba(0,0,0,.30),inset 0 1px 0 rgba(255,255,255,.025)!important;
+ backdrop-filter:blur(16px)!important;-webkit-backdrop-filter:blur(16px)!important
+}
+.toolkit-card:before{background:linear-gradient(90deg,#20e6ed,#b65cff)!important}
+.toolkit-card:hover,.skill-card:hover,.glass-card:hover,.project-card:hover,#projects article:hover{
+ border-color:rgba(182,92,255,.58)!important;
+ box-shadow:0 20px 48px rgba(0,0,0,.4),0 0 25px rgba(32,230,237,.10),0 0 24px rgba(182,92,255,.12)!important
+}
+/* Make section headings and supporting text follow the reference palette */
+#skills h2,#experience h2,#projects h2,#education h2{color:#f3fdff!important}
+#skills h3,#experience h3,#projects h3,#education h3{color:#effcff!important}
+#skills p,#experience p,#projects p,#education p{color:#b8cbd8!important}
+#skills .text-accentCyan,#experience .text-accentCyan,#projects .text-accentCyan,#education .text-accentCyan{color:#68edf0!important}
+#skills .text-slate-400,#experience .text-slate-400,#projects .text-slate-400,#education .text-slate-400{color:#a8bdcc!important}
+#skills .toolkit-count{color:#a7c5d0!important}
+#skills .toolkit-description{color:#b7cbd8!important}
+/* Skill pills and category filters */
+.skill-pill{background:rgba(32,230,237,.07)!important;border-color:rgba(32,230,237,.24)!important;color:#e9fcff!important}
+.filter-btn,.project-filter-btn{background:rgba(4,13,25,.84)!important;border:1px solid rgba(32,230,237,.25)!important;color:#c9eaf0!important}
+.filter-btn.active,.project-filter-btn.active,.project-filter-btn[aria-pressed="true"]{background:linear-gradient(105deg,rgba(32,230,237,.18),rgba(182,92,255,.18))!important;border-color:rgba(32,230,237,.62)!important;color:#f4ffff!important}
+/* Every project preview / demo surface */
+#projects .project-window,#projects .project-preview,#projects .dashboard-preview{
+ background:linear-gradient(145deg,rgba(5,22,35,.98),rgba(10,8,25,.98))!important;
+ border-color:rgba(32,230,237,.25)!important
+}
+#projects .project-window-top{background:rgba(32,230,237,.09)!important;border-bottom-color:rgba(32,230,237,.18)!important}
+#projects .project-slide-caption b{color:#f1fdff!important}
+#projects .project-slide-caption span{color:#a9c2d0!important}
+/* Header/footer and CTA surfaces */
+nav{background:rgba(2,7,15,.94)!important;border-bottom:1px solid rgba(32,230,237,.22)!important;backdrop-filter:blur(20px)!important}
+#contact{background:linear-gradient(115deg,rgba(2,10,19,.9),rgba(8,7,21,.92))!important;border-top:1px solid rgba(32,230,237,.16)!important}
+#contact .glass-card,#contact form{background:linear-gradient(145deg,rgba(5,16,29,.97),rgba(9,7,24,.98))!important;border:1px solid rgba(32,230,237,.24)!important}
+footer{background:rgba(1,5,12,.94)!important;border-top:1px solid rgba(32,230,237,.2)!important}
+/* Replace legacy warm accent leftovers inside all sections */
+#skills [style*="246,200,95"],#skills [style*="246, 200, 95"]{--tool-accent:#20e6ed!important;--tool-glow:rgba(32,230,237,.18)!important;--tool-border:rgba(32,230,237,.28)!important;--tool-icon-bg:rgba(32,230,237,.1)!important}
+#skills [style*="246,200,95"] .toolkit-icon{color:#73f5f6!important;border-color:rgba(32,230,237,.35)!important;background:rgba(32,230,237,.1)!important}
+#skills [style*="246,200,95"] .skill-pill{color:#e9fcff!important}
+@media(max-width:768px){body{background-attachment:scroll,scroll,scroll,scroll!important;background-position:center top!important}#skills,#experience,#projects,#education{background:linear-gradient(115deg,rgba(2,10,19,.94),rgba(7,7,19,.94))!important}}
+</style>
+
 </body>
 </html>
