@@ -1724,7 +1724,6 @@ html body .project-showcase-controls #heroProjectCount{font-variant-numeric:tabu
 
 
 /* FINAL HERO CTA FIX — keep primary and contact actions visually distinct */
-html body .text-center.lg\\:text-left .hero-primary-btn,
 html body .hero-primary-btn{
   width:auto!important;
   min-width:164px!important;
@@ -1779,7 +1778,6 @@ html body header nav a[href="#contact"]:hover{
   color:#fff!important;
 }
 @media(max-width:640px){
-  html body .text-center.lg\\:text-left .hero-primary-btn,
   html body .hero-primary-btn,
   html body .hero-outline-btn{min-width:0!important;padding:12px 16px!important}
 }
