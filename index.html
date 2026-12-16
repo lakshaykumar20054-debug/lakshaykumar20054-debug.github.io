@@ -2276,6 +2276,53 @@ body *:not(svg):not(path):not(img):not(video):not(canvas){color:#111!important;t
 body button,body button *,body [role="button"],body [role="button"] *,body input[type="submit"],body input[type="submit"] *,body .hero-primary-btn,body .hero-primary-btn *{color:#fff!important}
 body a,body a *{color:#222!important}
 body .gradient-text,body .hero-cyan-title,body .text-accentCyan,body .text-accentBlue{background:none!important;background-image:none!important;-webkit-text-fill-color:#111!important;color:#111!important}
+
+/* Readability + finish pass: white surfaces, dark readable typography, neutral accents */
+html body,html body main,html body section,html body footer{background:#fff!important;background-image:none!important;color:#171717!important}
+html body *:not(svg):not(path):not(img):not(video):not(canvas):not(i){text-shadow:none!important}
+html body h1,html body h2,html body h3,html body h4,html body h5,html body h6,
+html body p,html body span,html body li,html body label,html body strong,html body b,html body small,html body em,
+html body .text-white,html body [class*="text-slate-"],html body [class*="text-gray-"],html body [class*="text-zinc-"],
+html body [class*="text-neutral-"],html body [class*="text-accent"]{
+ color:#171717!important;-webkit-text-fill-color:#171717!important
+}
+html body .text-slate-400,html body .text-slate-300,html body .text-gray-400,html body .text-gray-500,
+html body [class*="text-muted"]{color:#555!important;-webkit-text-fill-color:#555!important}
+html body .gradient-text,html body .hero-cyan-title{background:none!important;background-image:none!important;color:#111!important;-webkit-text-fill-color:#111!important}
+html body .toolkit-card{--tool-accent:#333!important;--tool-glow:rgba(0,0,0,.05)!important;--tool-icon-bg:#f2f2f2!important;--tool-border:#dedede!important;--tool-shadow:rgba(0,0,0,.04)!important}
+html body .skill-pill{--pill-accent:#555!important;background:#f5f5f5!important;border-color:#dedede!important;color:#222!important}
+html body .toolkit-card:before,html body .toolkit-card:after,html body .skill-pill:before,
+html body .toolkit-heading-line,html body .project-category-panel:before{
+ background:#d5d5d5!important;background-image:none!important;box-shadow:none!important
+}
+html body .project-category-panel,html body .project-card,html body .project-filter,
+html body .filter-btn,html body .category-btn,html body .glass-card,html body .stat-card,
+html body .timeline-card,html body .contact-card{
+ background:#fff!important;background-image:none!important;border-color:#dedede!important;color:#171717!important;
+ box-shadow:0 8px 28px rgba(0,0,0,.055)!important
+}
+html body .project-category-panel *,html body .project-card *,html body .filter-btn *,html body .category-btn *{
+ color:#171717!important;-webkit-text-fill-color:#171717!important
+}
+html body button,html body [role="button"],html body input[type="submit"],
+html body .btn,html body .hero-primary-btn,html body .hero-outline-btn{
+ background:#171717!important;background-image:none!important;color:#fff!important;-webkit-text-fill-color:#fff!important;
+ border:1px solid #171717!important;box-shadow:none!important
+}
+html body button *,html body [role="button"] *,html body .btn *,html body .hero-primary-btn *,html body .hero-outline-btn *{
+ color:#fff!important;-webkit-text-fill-color:#fff!important
+}
+html body a:not(.btn):not(.hero-primary-btn):not(.hero-outline-btn):not([role="button"]){
+ color:#222!important;-webkit-text-fill-color:#222!important
+}
+html body header,html body nav,html body .navbar{
+ background:rgba(255,255,255,.98)!important;background-image:none!important;border-color:#e5e5e5!important;color:#171717!important
+}
+html body svg{color:#444!important}
+html body svg [fill]:not([fill="none"]){fill:#555!important}
+html body svg [stroke]:not([stroke="none"]){stroke:#555!important}
+html body input,html body textarea,html body select{background:#fff!important;color:#171717!important;border:1px solid #ccc!important}
+html body input::placeholder,html body textarea::placeholder{color:#777!important}
 </style>
 </body>
 </html>
