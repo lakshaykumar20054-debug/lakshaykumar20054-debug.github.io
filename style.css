@@ -2095,3 +2095,11 @@ html body .hero-project-stage .project-slide-caption{
 @media(max-width:1023px){.hero-profile-scene{max-width:280px;min-height:unset}.hero-glass-profile{min-height:280px}}
 @media(max-width:640px){.hero-profile-scene{max-width:270px}.hero-glass-profile{padding:18px 17px 15px}}
 @media(prefers-reduced-motion:reduce){.hero-glass-profile{animation:none}}
+
+/* Clean line graph inside the hero profile card */
+.hero-profile-graph{position:relative;height:66px;width:100%;padding:0 1px}
+.hero-profile-graph svg{display:block;width:100%;height:100%;overflow:visible}
+.profile-graph-grid{fill:none;stroke:rgba(137,174,221,.15);stroke-width:1;stroke-dasharray:3 5}
+.profile-graph-area{fill:url(#profileGraphFill)}
+.profile-graph-line{fill:none;stroke:#83bdff;stroke-width:2.5;stroke-linecap:round;stroke-linejoin:round;filter:drop-shadow(0 0 4px rgba(104,174,255,.55))}
+.profile-graph-point{fill:#d9ecff;stroke:#6baeff;stroke-width:1.5}
