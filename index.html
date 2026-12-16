@@ -917,7 +917,7 @@
           }, 1700);
           count.textContent = String(active + 1).padStart(2,'0') + ' / ' + String(slides.length).padStart(2,'0');
         };
-        const restart = () => { clearInterval(timer); timer = setInterval(() => show(active + 1, 1), 7600); };
+        const restart = () => { clearInterval(timer); timer = setInterval(() => show(active + 1, 1), 3600); };
         next?.addEventListener('click', () => { show(active + 1, 1); restart(); });
         prev?.addEventListener('click', () => { show(active - 1, -1); restart(); });
         showcase.addEventListener('mouseenter', () => clearInterval(timer));
