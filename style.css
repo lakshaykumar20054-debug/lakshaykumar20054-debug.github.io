@@ -1980,3 +1980,88 @@ html body .project-showcase-controls button:hover{
   html body .hero-project-stage .hero-project-window{height:265px!important}
   html body .hero-project-stage .hero-showcase-image{height:180px!important}
 }
+
+
+/* HERO SHOWCASE — cinematic vertical playback, no literal filmstrip decoration */
+html body .hero-project-stage .project-flip-shell{
+  height:390px!important;
+  min-height:390px!important;
+  overflow:hidden!important;
+  border-radius:22px!important;
+  border:1px solid rgba(120,173,244,.2)!important;
+  background:linear-gradient(160deg,rgba(12,31,53,.42),rgba(4,14,27,.78))!important;
+  box-shadow:0 22px 55px rgba(0,0,0,.28)!important;
+}
+html body .hero-project-stage .project-flip-shell:before,
+html body .hero-project-stage .project-flip-shell:after{
+  content:none!important;
+  display:none!important;
+}
+html body .hero-project-stage .project-slide{
+  inset:0!important;
+  opacity:0!important;
+  visibility:hidden!important;
+  transform:translate3d(0,0,0)!important;
+  transition:none!important;
+  will-change:transform,opacity!important;
+}
+html body .hero-project-stage .project-slide.is-active{
+  opacity:1!important;
+  visibility:visible!important;
+  z-index:2!important;
+}
+html body .hero-project-stage .project-slide.is-active.is-entering-up{
+  animation:heroFilmEnterUp 1.65s cubic-bezier(.22,.68,.18,1) both!important;
+}
+html body .hero-project-stage .project-slide.is-active.is-entering-down{
+  animation:heroFilmEnterDown 1.65s cubic-bezier(.22,.68,.18,1) both!important;
+}
+html body .hero-project-stage .project-slide.is-exiting-up,
+html body .hero-project-stage .project-slide.is-exiting-down{
+  opacity:1!important;
+  visibility:visible!important;
+  z-index:3!important;
+  pointer-events:none!important;
+}
+html body .hero-project-stage .project-slide.is-exiting-up{
+  animation:heroFilmExitUp 1.65s cubic-bezier(.22,.68,.18,1) both!important;
+}
+html body .hero-project-stage .project-slide.is-exiting-down{
+  animation:heroFilmExitDown 1.65s cubic-bezier(.22,.68,.18,1) both!important;
+}
+@keyframes heroFilmEnterUp{
+  0%{transform:translate3d(0,72px,0) scale(.985);opacity:0}
+  22%{opacity:1}
+  100%{transform:translate3d(0,0,0) scale(1);opacity:1}
+}
+@keyframes heroFilmExitUp{
+  0%{transform:translate3d(0,0,0) scale(1);opacity:1}
+  100%{transform:translate3d(0,-72px,0) scale(.985);opacity:0}
+}
+@keyframes heroFilmEnterDown{
+  0%{transform:translate3d(0,-72px,0) scale(.985);opacity:0}
+  22%{opacity:1}
+  100%{transform:translate3d(0,0,0) scale(1);opacity:1}
+}
+@keyframes heroFilmExitDown{
+  0%{transform:translate3d(0,0,0) scale(1);opacity:1}
+  100%{transform:translate3d(0,72px,0) scale(.985);opacity:0}
+}
+html body .hero-project-stage .hero-project-window{
+  height:300px!important;
+  border-radius:15px!important;
+}
+html body .hero-project-stage .project-slide-caption{
+  padding-top:10px!important;
+}
+@media(max-width:640px){
+  html body .hero-project-stage .project-flip-shell{
+    height:350px!important;min-height:350px!important
+  }
+}
+@media(prefers-reduced-motion:reduce){
+  html body .hero-project-stage .project-slide.is-active.is-entering-up,
+  html body .hero-project-stage .project-slide.is-active.is-entering-down,
+  html body .hero-project-stage .project-slide.is-exiting-up,
+  html body .hero-project-stage .project-slide.is-exiting-down{animation-duration:.01ms!important}
+}
