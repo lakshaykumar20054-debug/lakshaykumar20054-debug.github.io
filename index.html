@@ -897,15 +897,27 @@
         });
 
         let active = 0, timer;
-        const show = (index) => {
-          projectCards.length && showcase.querySelectorAll('.project-slide')[active]?.classList.remove('is-active');
-          active = (index + projectCards.length) % projectCards.length;
-          showcase.querySelectorAll('.project-slide')[active]?.classList.add('is-active');
-          count.textContent = String(active + 1).padStart(2,'0') + ' / ' + String(projectCards.length).padStart(2,'0');
+        const slides = Array.from(showcase.querySelectorAll('.project-slide'));
+        const show = (index, direction = 1) => {
+          if (!slides.length) return;
+          const previous = slides[active];
+          const nextIndex = (index + slides.length) % slides.length;
+          if (nextIndex === active) return;
+          previous?.classList.remove('is-active', 'is-exiting-up', 'is-exiting-down');
+          previous?.classList.add(direction >= 0 ? 'is-exiting-up' : 'is-exiting-down');
+          active = nextIndex;
+          slides[active].classList.remove('is-exiting-up', 'is-exiting-down');
+          slides[active].classList.add(direction >= 0 ? 'is-entering-up' : 'is-entering-down');
+          requestAnimationFrame(() => {
+            slides[active].classList.add('is-active');
+            slides[active].classList.remove('is-entering-up', 'is-entering-down');
+          });
+          window.setTimeout(() => previous?.classList.remove('is-exiting-up', 'is-exiting-down'), 1700);
+          count.textContent = String(active + 1).padStart(2,'0') + ' / ' + String(slides.length).padStart(2,'0');
         };
-        const restart = () => { clearInterval(timer); timer = setInterval(() => show(active + 1), 4800); };
-        next?.addEventListener('click', () => { show(active + 1); restart(); });
-        prev?.addEventListener('click', () => { show(active - 1); restart(); });
+        const restart = () => { clearInterval(timer); timer = setInterval(() => show(active + 1, 1), 7600); };
+        next?.addEventListener('click', () => { show(active + 1, 1); restart(); });
+        prev?.addEventListener('click', () => { show(active - 1, -1); restart(); });
         showcase.addEventListener('mouseenter', () => clearInterval(timer));
         showcase.addEventListener('mouseleave', restart);
         restart();
