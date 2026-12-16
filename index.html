@@ -848,16 +848,21 @@
           @media(prefers-reduced-motion:reduce){[data-auto-carousel] .project-image-slide,.banking-screen-slide{transition:none}}
         </style>
         <div class="project-category-panel mb-7 rounded-2xl p-4 sm:p-5">
-            <div class="relative mb-4 flex flex-wrap items-center justify-between gap-2"><div><p class="text-[10px] font-bold uppercase tracking-[0.2em] text-cyan-100/75">Explore by category</p><p class="mt-1 text-[10px] text-slate-500">Find projects by skill area</p></div><p id="project-filter-status" class="rounded-lg border border-white/10 bg-white/[0.03] px-3 py-1.5 text-[10px] font-semibold text-slate-400" aria-live="polite">Showing all 4 projects</p></div>
+            <div class="relative mb-4 flex flex-wrap items-center justify-between gap-2"><div><p class="text-[10px] font-bold uppercase tracking-[0.2em] text-cyan-100/75">Explore by category</p><p class="mt-1 text-[10px] text-slate-500">Find projects by skill area</p></div><p id="project-filter-status" class="rounded-lg border border-white/10 bg-white/[0.03] px-3 py-1.5 text-[10px] font-semibold text-slate-400" aria-live="polite">Showing all 14 projects</p></div>
             <div class="relative flex flex-wrap gap-2.5" role="group" aria-label="Filter projects by category">
-                <button type="button" class="project-filter-btn" data-filter="all" aria-pressed="true">All Projects <span class="filter-count">04</span></button>
+                <button type="button" class="project-filter-btn" data-filter="all" aria-pressed="true">All Projects <span class="filter-count">14</span></button>
                 <button type="button" class="project-filter-btn" data-filter="python" aria-pressed="false">Python &amp; Applications <span class="filter-count">03</span></button>
                 <button type="button" class="project-filter-btn" data-filter="analytics" aria-pressed="false">Data Analytics <span class="filter-count">01</span></button>
+                <button type="button" class="project-filter-btn" data-filter="excel" aria-pressed="false">Excel <span class="filter-count">02</span></button>
+                <button type="button" class="project-filter-btn" data-filter="powerbi" aria-pressed="false">Power BI <span class="filter-count">03</span></button>
+                <button type="button" class="project-filter-btn" data-filter="sql" aria-pressed="false">MySQL <span class="filter-count">02</span></button>
+                <button type="button" class="project-filter-btn" data-filter="pandas" aria-pressed="false">Pandas <span class="filter-count">02</span></button>
+                <button type="button" class="project-filter-btn" data-filter="numpy" aria-pressed="false">NumPy <span class="filter-count">01</span></button>
             </div>
         </div>
         <div id="project-cards-grid" class="grid grid-cols-1 lg:grid-cols-2 items-stretch gap-7">
 
-<article data-project-category="python" class="project-card group flex h-full min-h-[500px] flex-col overflow-hidden rounded-3xl border border-teal-300/20 bg-slate-900/85 shadow-[0_18px_55px_rgba(2,20,34,0.32)] transition-all duration-300 hover:-translate-y-1.5 hover:border-teal-300/45 hover:shadow-[0_24px_65px_rgba(13,148,136,0.13)]">
+            <article data-project-category="python" class="project-card group flex h-full min-h-[500px] flex-col overflow-hidden rounded-3xl border border-teal-300/20 bg-slate-900/85 shadow-[0_18px_55px_rgba(2,20,34,0.32)] transition-all duration-300 hover:-translate-y-1.5 hover:border-teal-300/45 hover:shadow-[0_24px_65px_rgba(13,148,136,0.13)]">
                 <div class="banking-card-carousel relative aspect-video w-full shrink-0 overflow-hidden border-b border-teal-200/15 bg-[#071522]" aria-label="Banking Management System screenshots">
                     <img src="https://raw.githubusercontent.com/lakshaykumar20054-debug/Banking-Management-System/main/screenshots/main-menu.png" alt="Banking Management System main menu screenshot" loading="eager" class="banking-card-slide is-active absolute inset-0 h-full w-full object-contain object-center">
                     <img src="https://raw.githubusercontent.com/lakshaykumar20054-debug/Banking-Management-System/main/screenshots/login-screen.png" alt="Banking Management System login screen screenshot" loading="lazy" class="banking-card-slide absolute inset-0 h-full w-full object-contain object-center">
@@ -955,6 +960,246 @@
                     <div class="mt-auto grid grid-cols-2 gap-3 border-t border-white/10 pt-5">
                         <a href="https://lakshaykumar20054-debug.github.io/sales-demo.html" target="_blank" rel="noopener noreferrer" class="inline-flex min-h-[44px] items-center justify-center gap-2 rounded-xl bg-gradient-to-r from-teal-300 to-cyan-300 px-3 py-3 text-center text-xs font-extrabold text-slate-950 shadow-lg shadow-teal-950/25 transition hover:brightness-110">Live Demo <span aria-hidden="true">↗</span></a>
                         <a href="https://github.com/lakshaykumar20054-debug/sales-Performance-Analysis" target="_blank" rel="noopener noreferrer" class="inline-flex min-h-[44px] items-center justify-center gap-2 rounded-xl border border-teal-300/30 bg-teal-300/[0.08] px-3 py-3 text-center text-xs font-bold text-teal-100 transition hover:bg-teal-300/15">View GitHub <span aria-hidden="true">↗</span></a>
+                    </div>
+                </div>
+            </article>
+
+            <article data-project-category="excel" class="project-card group flex h-full min-h-[500px] flex-col overflow-hidden rounded-3xl border border-teal-300/20 bg-slate-900/85 shadow-[0_18px_55px_rgba(2,20,34,0.32)] transition-all duration-300 hover:-translate-y-1.5 hover:border-teal-300/45 hover:shadow-[0_24px_65px_rgba(13,148,136,0.13)]">
+                <div class="relative aspect-video w-full shrink-0 overflow-hidden border-b border-teal-200/15 bg-[#071522]">
+                    <img src="https://raw.githubusercontent.com/lakshaykumar20054-debug/Excel-Business-Sales-Financial-Dashboard/main/assets/preview.svg" alt="Business Sales & Financial Performance Dashboard project dashboard preview" loading="lazy" class="h-full w-full object-cover object-center">
+                    <div class="pointer-events-none absolute bottom-3 right-3 rounded-full border border-teal-200/20 bg-[#071522]/85 px-2.5 py-1 text-[9px] font-semibold tracking-wider text-teal-100">PROJECT PREVIEW</div>
+                </div>
+                <div class="flex flex-1 flex-col p-6 sm:p-7">
+                    <div class="mb-3 flex items-center justify-between gap-3">
+                        <span class="text-[10px] font-bold uppercase tracking-[0.18em] text-teal-200">EXCEL DASHBOARD</span>
+                        <span class="rounded-full border border-white/10 bg-white/[0.03] px-3 py-1 text-[10px] font-medium text-slate-400">Excel</span>
+                    </div>
+                    <h3 class="mb-3 min-h-[28px] text-lg font-bold leading-7 tracking-tight text-white">Business Sales & Financial Performance Dashboard</h3>
+                    <p class="min-h-[72px] text-sm leading-6 text-slate-300">Analyze revenue, cost, gross profit, margins, regional performance and monthly sales trends.</p>
+                    <div class="mt-4 flex flex-wrap gap-2">
+                        <span class="rounded-md border border-teal-300/20 bg-teal-300/[0.06] px-2.5 py-1.5 text-[10px] font-medium text-teal-100">PivotTables</span>
+                        <span class="rounded-md border border-teal-300/20 bg-teal-300/[0.06] px-2.5 py-1.5 text-[10px] font-medium text-teal-100">KPIs</span>
+                        <span class="rounded-md border border-teal-300/20 bg-teal-300/[0.06] px-2.5 py-1.5 text-[10px] font-medium text-teal-100">Profit Margin</span>
+                    </div>
+                    <div class="mt-auto grid grid-cols-2 gap-3 border-t border-white/10 pt-5">
+                        <a href="https://lakshaykumar20054-debug.github.io/project-demos/Excel-Business-Sales-Financial-Dashboard/" target="_blank" rel="noopener noreferrer" class="inline-flex min-h-[44px] items-center justify-center gap-2 rounded-xl bg-gradient-to-r from-teal-300 to-cyan-300 px-3 py-3 text-center text-xs font-extrabold text-slate-950 shadow-lg shadow-teal-950/25 transition hover:brightness-110">Live Demo <span aria-hidden="true">↗</span></a>
+                        <a href="https://github.com/lakshaykumar20054-debug/Excel-Business-Sales-Financial-Dashboard" target="_blank" rel="noopener noreferrer" class="inline-flex min-h-[44px] items-center justify-center gap-2 rounded-xl border border-teal-300/30 bg-teal-300/[0.08] px-3 py-3 text-center text-xs font-bold text-teal-100 transition hover:bg-teal-300/15">View GitHub <span aria-hidden="true">↗</span></a>
+                    </div>
+                </div>
+            </article>
+
+            <article data-project-category="excel" class="project-card group flex h-full min-h-[500px] flex-col overflow-hidden rounded-3xl border border-teal-300/20 bg-slate-900/85 shadow-[0_18px_55px_rgba(2,20,34,0.32)] transition-all duration-300 hover:-translate-y-1.5 hover:border-teal-300/45 hover:shadow-[0_24px_65px_rgba(13,148,136,0.13)]">
+                <div class="relative aspect-video w-full shrink-0 overflow-hidden border-b border-teal-200/15 bg-[#071522]">
+                    <img src="https://raw.githubusercontent.com/lakshaykumar20054-debug/Excel-Inventory-Stock-Management/main/assets/preview.svg" alt="Inventory & Stock Management Dashboard project dashboard preview" loading="lazy" class="h-full w-full object-cover object-center">
+                    <div class="pointer-events-none absolute bottom-3 right-3 rounded-full border border-teal-200/20 bg-[#071522]/85 px-2.5 py-1 text-[9px] font-semibold tracking-wider text-teal-100">PROJECT PREVIEW</div>
+                </div>
+                <div class="flex flex-1 flex-col p-6 sm:p-7">
+                    <div class="mb-3 flex items-center justify-between gap-3">
+                        <span class="text-[10px] font-bold uppercase tracking-[0.18em] text-teal-200">EXCEL DASHBOARD</span>
+                        <span class="rounded-full border border-white/10 bg-white/[0.03] px-3 py-1 text-[10px] font-medium text-slate-400">Excel</span>
+                    </div>
+                    <h3 class="mb-3 min-h-[28px] text-lg font-bold leading-7 tracking-tight text-white">Inventory & Stock Management Dashboard</h3>
+                    <p class="min-h-[72px] text-sm leading-6 text-slate-300">Track stock on hand, reorder levels, inventory value, supplier lead times and low-stock products.</p>
+                    <div class="mt-4 flex flex-wrap gap-2">
+                        <span class="rounded-md border border-teal-300/20 bg-teal-300/[0.06] px-2.5 py-1.5 text-[10px] font-medium text-teal-100">Inventory</span>
+                        <span class="rounded-md border border-teal-300/20 bg-teal-300/[0.06] px-2.5 py-1.5 text-[10px] font-medium text-teal-100">Reorder Alerts</span>
+                        <span class="rounded-md border border-teal-300/20 bg-teal-300/[0.06] px-2.5 py-1.5 text-[10px] font-medium text-teal-100">Stock Value</span>
+                    </div>
+                    <div class="mt-auto grid grid-cols-2 gap-3 border-t border-white/10 pt-5">
+                        <a href="https://lakshaykumar20054-debug.github.io/project-demos/Excel-Inventory-Stock-Management/" target="_blank" rel="noopener noreferrer" class="inline-flex min-h-[44px] items-center justify-center gap-2 rounded-xl bg-gradient-to-r from-teal-300 to-cyan-300 px-3 py-3 text-center text-xs font-extrabold text-slate-950 shadow-lg shadow-teal-950/25 transition hover:brightness-110">Live Demo <span aria-hidden="true">↗</span></a>
+                        <a href="https://github.com/lakshaykumar20054-debug/Excel-Inventory-Stock-Management" target="_blank" rel="noopener noreferrer" class="inline-flex min-h-[44px] items-center justify-center gap-2 rounded-xl border border-teal-300/30 bg-teal-300/[0.08] px-3 py-3 text-center text-xs font-bold text-teal-100 transition hover:bg-teal-300/15">View GitHub <span aria-hidden="true">↗</span></a>
+                    </div>
+                </div>
+            </article>
+
+            <article data-project-category="powerbi" class="project-card group flex h-full min-h-[500px] flex-col overflow-hidden rounded-3xl border border-teal-300/20 bg-slate-900/85 shadow-[0_18px_55px_rgba(2,20,34,0.32)] transition-all duration-300 hover:-translate-y-1.5 hover:border-teal-300/45 hover:shadow-[0_24px_65px_rgba(13,148,136,0.13)]">
+                <div class="relative aspect-video w-full shrink-0 overflow-hidden border-b border-teal-200/15 bg-[#071522]">
+                    <img src="https://raw.githubusercontent.com/lakshaykumar20054-debug/Power-BI-HR-Analytics-Attrition/main/assets/preview.svg" alt="HR Analytics & Employee Attrition project dashboard preview" loading="lazy" class="h-full w-full object-cover object-center">
+                    <div class="pointer-events-none absolute bottom-3 right-3 rounded-full border border-teal-200/20 bg-[#071522]/85 px-2.5 py-1 text-[9px] font-semibold tracking-wider text-teal-100">PROJECT PREVIEW</div>
+                </div>
+                <div class="flex flex-1 flex-col p-6 sm:p-7">
+                    <div class="mb-3 flex items-center justify-between gap-3">
+                        <span class="text-[10px] font-bold uppercase tracking-[0.18em] text-teal-200">POWER BI DASHBOARD</span>
+                        <span class="rounded-full border border-white/10 bg-white/[0.03] px-3 py-1 text-[10px] font-medium text-slate-400">Power BI</span>
+                    </div>
+                    <h3 class="mb-3 min-h-[28px] text-lg font-bold leading-7 tracking-tight text-white">HR Analytics & Employee Attrition</h3>
+                    <p class="min-h-[72px] text-sm leading-6 text-slate-300">Explore workforce size, attrition rate, department trends, tenure and employee satisfaction.</p>
+                    <div class="mt-4 flex flex-wrap gap-2">
+                        <span class="rounded-md border border-teal-300/20 bg-teal-300/[0.06] px-2.5 py-1.5 text-[10px] font-medium text-teal-100">HR Metrics</span>
+                        <span class="rounded-md border border-teal-300/20 bg-teal-300/[0.06] px-2.5 py-1.5 text-[10px] font-medium text-teal-100">Attrition</span>
+                        <span class="rounded-md border border-teal-300/20 bg-teal-300/[0.06] px-2.5 py-1.5 text-[10px] font-medium text-teal-100">DAX</span>
+                    </div>
+                    <div class="mt-auto grid grid-cols-2 gap-3 border-t border-white/10 pt-5">
+                        <a href="https://lakshaykumar20054-debug.github.io/project-demos/Power-BI-HR-Analytics-Attrition/" target="_blank" rel="noopener noreferrer" class="inline-flex min-h-[44px] items-center justify-center gap-2 rounded-xl bg-gradient-to-r from-teal-300 to-cyan-300 px-3 py-3 text-center text-xs font-extrabold text-slate-950 shadow-lg shadow-teal-950/25 transition hover:brightness-110">Live Demo <span aria-hidden="true">↗</span></a>
+                        <a href="https://github.com/lakshaykumar20054-debug/Power-BI-HR-Analytics-Attrition" target="_blank" rel="noopener noreferrer" class="inline-flex min-h-[44px] items-center justify-center gap-2 rounded-xl border border-teal-300/30 bg-teal-300/[0.08] px-3 py-3 text-center text-xs font-bold text-teal-100 transition hover:bg-teal-300/15">View GitHub <span aria-hidden="true">↗</span></a>
+                    </div>
+                </div>
+            </article>
+
+            <article data-project-category="powerbi" class="project-card group flex h-full min-h-[500px] flex-col overflow-hidden rounded-3xl border border-teal-300/20 bg-slate-900/85 shadow-[0_18px_55px_rgba(2,20,34,0.32)] transition-all duration-300 hover:-translate-y-1.5 hover:border-teal-300/45 hover:shadow-[0_24px_65px_rgba(13,148,136,0.13)]">
+                <div class="relative aspect-video w-full shrink-0 overflow-hidden border-b border-teal-200/15 bg-[#071522]">
+                    <img src="https://raw.githubusercontent.com/lakshaykumar20054-debug/Power-BI-Ecommerce-Customer-Analytics/main/assets/preview.svg" alt="E-Commerce Customer Analytics project dashboard preview" loading="lazy" class="h-full w-full object-cover object-center">
+                    <div class="pointer-events-none absolute bottom-3 right-3 rounded-full border border-teal-200/20 bg-[#071522]/85 px-2.5 py-1 text-[9px] font-semibold tracking-wider text-teal-100">PROJECT PREVIEW</div>
+                </div>
+                <div class="flex flex-1 flex-col p-6 sm:p-7">
+                    <div class="mb-3 flex items-center justify-between gap-3">
+                        <span class="text-[10px] font-bold uppercase tracking-[0.18em] text-teal-200">POWER BI DASHBOARD</span>
+                        <span class="rounded-full border border-white/10 bg-white/[0.03] px-3 py-1 text-[10px] font-medium text-slate-400">Power BI</span>
+                    </div>
+                    <h3 class="mb-3 min-h-[28px] text-lg font-bold leading-7 tracking-tight text-white">E-Commerce Customer Analytics</h3>
+                    <p class="min-h-[72px] text-sm leading-6 text-slate-300">Understand customer segments, order value, repeat purchases, payment methods and category performance.</p>
+                    <div class="mt-4 flex flex-wrap gap-2">
+                        <span class="rounded-md border border-teal-300/20 bg-teal-300/[0.06] px-2.5 py-1.5 text-[10px] font-medium text-teal-100">Customer Segments</span>
+                        <span class="rounded-md border border-teal-300/20 bg-teal-300/[0.06] px-2.5 py-1.5 text-[10px] font-medium text-teal-100">Revenue</span>
+                        <span class="rounded-md border border-teal-300/20 bg-teal-300/[0.06] px-2.5 py-1.5 text-[10px] font-medium text-teal-100">DAX</span>
+                    </div>
+                    <div class="mt-auto grid grid-cols-2 gap-3 border-t border-white/10 pt-5">
+                        <a href="https://lakshaykumar20054-debug.github.io/project-demos/Power-BI-Ecommerce-Customer-Analytics/" target="_blank" rel="noopener noreferrer" class="inline-flex min-h-[44px] items-center justify-center gap-2 rounded-xl bg-gradient-to-r from-teal-300 to-cyan-300 px-3 py-3 text-center text-xs font-extrabold text-slate-950 shadow-lg shadow-teal-950/25 transition hover:brightness-110">Live Demo <span aria-hidden="true">↗</span></a>
+                        <a href="https://github.com/lakshaykumar20054-debug/Power-BI-Ecommerce-Customer-Analytics" target="_blank" rel="noopener noreferrer" class="inline-flex min-h-[44px] items-center justify-center gap-2 rounded-xl border border-teal-300/30 bg-teal-300/[0.08] px-3 py-3 text-center text-xs font-bold text-teal-100 transition hover:bg-teal-300/15">View GitHub <span aria-hidden="true">↗</span></a>
+                    </div>
+                </div>
+            </article>
+
+            <article data-project-category="powerbi" class="project-card group flex h-full min-h-[500px] flex-col overflow-hidden rounded-3xl border border-teal-300/20 bg-slate-900/85 shadow-[0_18px_55px_rgba(2,20,34,0.32)] transition-all duration-300 hover:-translate-y-1.5 hover:border-teal-300/45 hover:shadow-[0_24px_65px_rgba(13,148,136,0.13)]">
+                <div class="relative aspect-video w-full shrink-0 overflow-hidden border-b border-teal-200/15 bg-[#071522]">
+                    <img src="https://raw.githubusercontent.com/lakshaykumar20054-debug/Power-BI-Healthcare-Data-Analysis/main/assets/preview.svg" alt="Healthcare Data Analysis project dashboard preview" loading="lazy" class="h-full w-full object-cover object-center">
+                    <div class="pointer-events-none absolute bottom-3 right-3 rounded-full border border-teal-200/20 bg-[#071522]/85 px-2.5 py-1 text-[9px] font-semibold tracking-wider text-teal-100">PROJECT PREVIEW</div>
+                </div>
+                <div class="flex flex-1 flex-col p-6 sm:p-7">
+                    <div class="mb-3 flex items-center justify-between gap-3">
+                        <span class="text-[10px] font-bold uppercase tracking-[0.18em] text-teal-200">POWER BI DASHBOARD</span>
+                        <span class="rounded-full border border-white/10 bg-white/[0.03] px-3 py-1 text-[10px] font-medium text-slate-400">Power BI</span>
+                    </div>
+                    <h3 class="mb-3 min-h-[28px] text-lg font-bold leading-7 tracking-tight text-white">Healthcare Data Analysis</h3>
+                    <p class="min-h-[72px] text-sm leading-6 text-slate-300">Analyze patient visits, department workload, admission patterns, length of stay and billing trends.</p>
+                    <div class="mt-4 flex flex-wrap gap-2">
+                        <span class="rounded-md border border-teal-300/20 bg-teal-300/[0.06] px-2.5 py-1.5 text-[10px] font-medium text-teal-100">Patient Visits</span>
+                        <span class="rounded-md border border-teal-300/20 bg-teal-300/[0.06] px-2.5 py-1.5 text-[10px] font-medium text-teal-100">Departments</span>
+                        <span class="rounded-md border border-teal-300/20 bg-teal-300/[0.06] px-2.5 py-1.5 text-[10px] font-medium text-teal-100">DAX</span>
+                    </div>
+                    <div class="mt-auto grid grid-cols-2 gap-3 border-t border-white/10 pt-5">
+                        <a href="https://lakshaykumar20054-debug.github.io/project-demos/Power-BI-Healthcare-Data-Analysis/" target="_blank" rel="noopener noreferrer" class="inline-flex min-h-[44px] items-center justify-center gap-2 rounded-xl bg-gradient-to-r from-teal-300 to-cyan-300 px-3 py-3 text-center text-xs font-extrabold text-slate-950 shadow-lg shadow-teal-950/25 transition hover:brightness-110">Live Demo <span aria-hidden="true">↗</span></a>
+                        <a href="https://github.com/lakshaykumar20054-debug/Power-BI-Healthcare-Data-Analysis" target="_blank" rel="noopener noreferrer" class="inline-flex min-h-[44px] items-center justify-center gap-2 rounded-xl border border-teal-300/30 bg-teal-300/[0.08] px-3 py-3 text-center text-xs font-bold text-teal-100 transition hover:bg-teal-300/15">View GitHub <span aria-hidden="true">↗</span></a>
+                    </div>
+                </div>
+            </article>
+
+            <article data-project-category="sql" class="project-card group flex h-full min-h-[500px] flex-col overflow-hidden rounded-3xl border border-teal-300/20 bg-slate-900/85 shadow-[0_18px_55px_rgba(2,20,34,0.32)] transition-all duration-300 hover:-translate-y-1.5 hover:border-teal-300/45 hover:shadow-[0_24px_65px_rgba(13,148,136,0.13)]">
+                <div class="relative aspect-video w-full shrink-0 overflow-hidden border-b border-teal-200/15 bg-[#071522]">
+                    <img src="https://raw.githubusercontent.com/lakshaykumar20054-debug/MySQL-Retail-Sales-Analysis/main/assets/preview.svg" alt="Retail Sales Database & Business Analysis project dashboard preview" loading="lazy" class="h-full w-full object-cover object-center">
+                    <div class="pointer-events-none absolute bottom-3 right-3 rounded-full border border-teal-200/20 bg-[#071522]/85 px-2.5 py-1 text-[9px] font-semibold tracking-wider text-teal-100">PROJECT PREVIEW</div>
+                </div>
+                <div class="flex flex-1 flex-col p-6 sm:p-7">
+                    <div class="mb-3 flex items-center justify-between gap-3">
+                        <span class="text-[10px] font-bold uppercase tracking-[0.18em] text-teal-200">MYSQL PROJECT</span>
+                        <span class="rounded-full border border-white/10 bg-white/[0.03] px-3 py-1 text-[10px] font-medium text-slate-400">MySQL</span>
+                    </div>
+                    <h3 class="mb-3 min-h-[28px] text-lg font-bold leading-7 tracking-tight text-white">Retail Sales Database & Business Analysis</h3>
+                    <p class="min-h-[72px] text-sm leading-6 text-slate-300">Build a retail sales database and analyze revenue, categories, monthly trends and top customers using SQL.</p>
+                    <div class="mt-4 flex flex-wrap gap-2">
+                        <span class="rounded-md border border-teal-300/20 bg-teal-300/[0.06] px-2.5 py-1.5 text-[10px] font-medium text-teal-100">Joins</span>
+                        <span class="rounded-md border border-teal-300/20 bg-teal-300/[0.06] px-2.5 py-1.5 text-[10px] font-medium text-teal-100">CTEs</span>
+                        <span class="rounded-md border border-teal-300/20 bg-teal-300/[0.06] px-2.5 py-1.5 text-[10px] font-medium text-teal-100">Window Functions</span>
+                    </div>
+                    <div class="mt-auto grid grid-cols-2 gap-3 border-t border-white/10 pt-5">
+                        <a href="https://lakshaykumar20054-debug.github.io/project-demos/MySQL-Retail-Sales-Analysis/" target="_blank" rel="noopener noreferrer" class="inline-flex min-h-[44px] items-center justify-center gap-2 rounded-xl bg-gradient-to-r from-teal-300 to-cyan-300 px-3 py-3 text-center text-xs font-extrabold text-slate-950 shadow-lg shadow-teal-950/25 transition hover:brightness-110">Live Demo <span aria-hidden="true">↗</span></a>
+                        <a href="https://github.com/lakshaykumar20054-debug/MySQL-Retail-Sales-Analysis" target="_blank" rel="noopener noreferrer" class="inline-flex min-h-[44px] items-center justify-center gap-2 rounded-xl border border-teal-300/30 bg-teal-300/[0.08] px-3 py-3 text-center text-xs font-bold text-teal-100 transition hover:bg-teal-300/15">View GitHub <span aria-hidden="true">↗</span></a>
+                    </div>
+                </div>
+            </article>
+
+            <article data-project-category="sql" class="project-card group flex h-full min-h-[500px] flex-col overflow-hidden rounded-3xl border border-teal-300/20 bg-slate-900/85 shadow-[0_18px_55px_rgba(2,20,34,0.32)] transition-all duration-300 hover:-translate-y-1.5 hover:border-teal-300/45 hover:shadow-[0_24px_65px_rgba(13,148,136,0.13)]">
+                <div class="relative aspect-video w-full shrink-0 overflow-hidden border-b border-teal-200/15 bg-[#071522]">
+                    <img src="https://raw.githubusercontent.com/lakshaykumar20054-debug/MySQL-Employee-HR-Analysis/main/assets/preview.svg" alt="Employee Management & HR Database Analysis project dashboard preview" loading="lazy" class="h-full w-full object-cover object-center">
+                    <div class="pointer-events-none absolute bottom-3 right-3 rounded-full border border-teal-200/20 bg-[#071522]/85 px-2.5 py-1 text-[9px] font-semibold tracking-wider text-teal-100">PROJECT PREVIEW</div>
+                </div>
+                <div class="flex flex-1 flex-col p-6 sm:p-7">
+                    <div class="mb-3 flex items-center justify-between gap-3">
+                        <span class="text-[10px] font-bold uppercase tracking-[0.18em] text-teal-200">MYSQL PROJECT</span>
+                        <span class="rounded-full border border-white/10 bg-white/[0.03] px-3 py-1 text-[10px] font-medium text-slate-400">MySQL</span>
+                    </div>
+                    <h3 class="mb-3 min-h-[28px] text-lg font-bold leading-7 tracking-tight text-white">Employee Management & HR Database Analysis</h3>
+                    <p class="min-h-[72px] text-sm leading-6 text-slate-300">Manage employee records and analyze headcount, salary distribution, department metrics and hiring trends.</p>
+                    <div class="mt-4 flex flex-wrap gap-2">
+                        <span class="rounded-md border border-teal-300/20 bg-teal-300/[0.06] px-2.5 py-1.5 text-[10px] font-medium text-teal-100">Database Design</span>
+                        <span class="rounded-md border border-teal-300/20 bg-teal-300/[0.06] px-2.5 py-1.5 text-[10px] font-medium text-teal-100">Aggregations</span>
+                        <span class="rounded-md border border-teal-300/20 bg-teal-300/[0.06] px-2.5 py-1.5 text-[10px] font-medium text-teal-100">Window Functions</span>
+                    </div>
+                    <div class="mt-auto grid grid-cols-2 gap-3 border-t border-white/10 pt-5">
+                        <a href="https://lakshaykumar20054-debug.github.io/project-demos/MySQL-Employee-HR-Analysis/" target="_blank" rel="noopener noreferrer" class="inline-flex min-h-[44px] items-center justify-center gap-2 rounded-xl bg-gradient-to-r from-teal-300 to-cyan-300 px-3 py-3 text-center text-xs font-extrabold text-slate-950 shadow-lg shadow-teal-950/25 transition hover:brightness-110">Live Demo <span aria-hidden="true">↗</span></a>
+                        <a href="https://github.com/lakshaykumar20054-debug/MySQL-Employee-HR-Analysis" target="_blank" rel="noopener noreferrer" class="inline-flex min-h-[44px] items-center justify-center gap-2 rounded-xl border border-teal-300/30 bg-teal-300/[0.08] px-3 py-3 text-center text-xs font-bold text-teal-100 transition hover:bg-teal-300/15">View GitHub <span aria-hidden="true">↗</span></a>
+                    </div>
+                </div>
+            </article>
+
+            <article data-project-category="pandas" class="project-card group flex h-full min-h-[500px] flex-col overflow-hidden rounded-3xl border border-teal-300/20 bg-slate-900/85 shadow-[0_18px_55px_rgba(2,20,34,0.32)] transition-all duration-300 hover:-translate-y-1.5 hover:border-teal-300/45 hover:shadow-[0_24px_65px_rgba(13,148,136,0.13)]">
+                <div class="relative aspect-video w-full shrink-0 overflow-hidden border-b border-teal-200/15 bg-[#071522]">
+                    <img src="https://raw.githubusercontent.com/lakshaykumar20054-debug/Pandas-Customer-Shopping-Analysis/main/assets/preview.svg" alt="Customer Shopping Behaviour Analysis project dashboard preview" loading="lazy" class="h-full w-full object-cover object-center">
+                    <div class="pointer-events-none absolute bottom-3 right-3 rounded-full border border-teal-200/20 bg-[#071522]/85 px-2.5 py-1 text-[9px] font-semibold tracking-wider text-teal-100">PROJECT PREVIEW</div>
+                </div>
+                <div class="flex flex-1 flex-col p-6 sm:p-7">
+                    <div class="mb-3 flex items-center justify-between gap-3">
+                        <span class="text-[10px] font-bold uppercase tracking-[0.18em] text-teal-200">PANDAS ANALYSIS</span>
+                        <span class="rounded-full border border-white/10 bg-white/[0.03] px-3 py-1 text-[10px] font-medium text-slate-400">Pandas</span>
+                    </div>
+                    <h3 class="mb-3 min-h-[28px] text-lg font-bold leading-7 tracking-tight text-white">Customer Shopping Behaviour Analysis</h3>
+                    <p class="min-h-[72px] text-sm leading-6 text-slate-300">Clean customer transaction data and explore purchase frequency, customer segments, spending and category preferences.</p>
+                    <div class="mt-4 flex flex-wrap gap-2">
+                        <span class="rounded-md border border-teal-300/20 bg-teal-300/[0.06] px-2.5 py-1.5 text-[10px] font-medium text-teal-100">Data Cleaning</span>
+                        <span class="rounded-md border border-teal-300/20 bg-teal-300/[0.06] px-2.5 py-1.5 text-[10px] font-medium text-teal-100">GroupBy</span>
+                        <span class="rounded-md border border-teal-300/20 bg-teal-300/[0.06] px-2.5 py-1.5 text-[10px] font-medium text-teal-100">Statistics</span>
+                    </div>
+                    <div class="mt-auto grid grid-cols-2 gap-3 border-t border-white/10 pt-5">
+                        <a href="https://lakshaykumar20054-debug.github.io/project-demos/Pandas-Customer-Shopping-Analysis/" target="_blank" rel="noopener noreferrer" class="inline-flex min-h-[44px] items-center justify-center gap-2 rounded-xl bg-gradient-to-r from-teal-300 to-cyan-300 px-3 py-3 text-center text-xs font-extrabold text-slate-950 shadow-lg shadow-teal-950/25 transition hover:brightness-110">Live Demo <span aria-hidden="true">↗</span></a>
+                        <a href="https://github.com/lakshaykumar20054-debug/Pandas-Customer-Shopping-Analysis" target="_blank" rel="noopener noreferrer" class="inline-flex min-h-[44px] items-center justify-center gap-2 rounded-xl border border-teal-300/30 bg-teal-300/[0.08] px-3 py-3 text-center text-xs font-bold text-teal-100 transition hover:bg-teal-300/15">View GitHub <span aria-hidden="true">↗</span></a>
+                    </div>
+                </div>
+            </article>
+
+            <article data-project-category="pandas" class="project-card group flex h-full min-h-[500px] flex-col overflow-hidden rounded-3xl border border-teal-300/20 bg-slate-900/85 shadow-[0_18px_55px_rgba(2,20,34,0.32)] transition-all duration-300 hover:-translate-y-1.5 hover:border-teal-300/45 hover:shadow-[0_24px_65px_rgba(13,148,136,0.13)]">
+                <div class="relative aspect-video w-full shrink-0 overflow-hidden border-b border-teal-200/15 bg-[#071522]">
+                    <img src="https://raw.githubusercontent.com/lakshaykumar20054-debug/Pandas-Retail-Store-Analysis/main/assets/preview.svg" alt="Retail Store Data Analysis project dashboard preview" loading="lazy" class="h-full w-full object-cover object-center">
+                    <div class="pointer-events-none absolute bottom-3 right-3 rounded-full border border-teal-200/20 bg-[#071522]/85 px-2.5 py-1 text-[9px] font-semibold tracking-wider text-teal-100">PROJECT PREVIEW</div>
+                </div>
+                <div class="flex flex-1 flex-col p-6 sm:p-7">
+                    <div class="mb-3 flex items-center justify-between gap-3">
+                        <span class="text-[10px] font-bold uppercase tracking-[0.18em] text-teal-200">PANDAS ANALYSIS</span>
+                        <span class="rounded-full border border-white/10 bg-white/[0.03] px-3 py-1 text-[10px] font-medium text-slate-400">Pandas</span>
+                    </div>
+                    <h3 class="mb-3 min-h-[28px] text-lg font-bold leading-7 tracking-tight text-white">Retail Store Data Analysis</h3>
+                    <p class="min-h-[72px] text-sm leading-6 text-slate-300">Clean and summarize retail transactions to identify monthly sales, product and regional patterns.</p>
+                    <div class="mt-4 flex flex-wrap gap-2">
+                        <span class="rounded-md border border-teal-300/20 bg-teal-300/[0.06] px-2.5 py-1.5 text-[10px] font-medium text-teal-100">Data Wrangling</span>
+                        <span class="rounded-md border border-teal-300/20 bg-teal-300/[0.06] px-2.5 py-1.5 text-[10px] font-medium text-teal-100">GroupBy</span>
+                        <span class="rounded-md border border-teal-300/20 bg-teal-300/[0.06] px-2.5 py-1.5 text-[10px] font-medium text-teal-100">Exploration</span>
+                    </div>
+                    <div class="mt-auto grid grid-cols-2 gap-3 border-t border-white/10 pt-5">
+                        <a href="https://lakshaykumar20054-debug.github.io/project-demos/Pandas-Retail-Store-Analysis/" target="_blank" rel="noopener noreferrer" class="inline-flex min-h-[44px] items-center justify-center gap-2 rounded-xl bg-gradient-to-r from-teal-300 to-cyan-300 px-3 py-3 text-center text-xs font-extrabold text-slate-950 shadow-lg shadow-teal-950/25 transition hover:brightness-110">Live Demo <span aria-hidden="true">↗</span></a>
+                        <a href="https://github.com/lakshaykumar20054-debug/Pandas-Retail-Store-Analysis" target="_blank" rel="noopener noreferrer" class="inline-flex min-h-[44px] items-center justify-center gap-2 rounded-xl border border-teal-300/30 bg-teal-300/[0.08] px-3 py-3 text-center text-xs font-bold text-teal-100 transition hover:bg-teal-300/15">View GitHub <span aria-hidden="true">↗</span></a>
+                    </div>
+                </div>
+            </article>
+
+            <article data-project-category="numpy" class="project-card group flex h-full min-h-[500px] flex-col overflow-hidden rounded-3xl border border-teal-300/20 bg-slate-900/85 shadow-[0_18px_55px_rgba(2,20,34,0.32)] transition-all duration-300 hover:-translate-y-1.5 hover:border-teal-300/45 hover:shadow-[0_24px_65px_rgba(13,148,136,0.13)]">
+                <div class="relative aspect-video w-full shrink-0 overflow-hidden border-b border-teal-200/15 bg-[#071522]">
+                    <img src="https://raw.githubusercontent.com/lakshaykumar20054-debug/NumPy-Data-Analysis-Statistical-Computing/main/assets/preview.svg" alt="Data Analysis & Statistical Computing Using NumPy project dashboard preview" loading="lazy" class="h-full w-full object-cover object-center">
+                    <div class="pointer-events-none absolute bottom-3 right-3 rounded-full border border-teal-200/20 bg-[#071522]/85 px-2.5 py-1 text-[9px] font-semibold tracking-wider text-teal-100">PROJECT PREVIEW</div>
+                </div>
+                <div class="flex flex-1 flex-col p-6 sm:p-7">
+                    <div class="mb-3 flex items-center justify-between gap-3">
+                        <span class="text-[10px] font-bold uppercase tracking-[0.18em] text-teal-200">NUMPY ANALYSIS</span>
+                        <span class="rounded-full border border-white/10 bg-white/[0.03] px-3 py-1 text-[10px] font-medium text-slate-400">NumPy</span>
+                    </div>
+                    <h3 class="mb-3 min-h-[28px] text-lg font-bold leading-7 tracking-tight text-white">Data Analysis & Statistical Computing Using NumPy</h3>
+                    <p class="min-h-[72px] text-sm leading-6 text-slate-300">Practice arrays, vectorized operations, descriptive statistics, normalization and correlation.</p>
+                    <div class="mt-4 flex flex-wrap gap-2">
+                        <span class="rounded-md border border-teal-300/20 bg-teal-300/[0.06] px-2.5 py-1.5 text-[10px] font-medium text-teal-100">Arrays</span>
+                        <span class="rounded-md border border-teal-300/20 bg-teal-300/[0.06] px-2.5 py-1.5 text-[10px] font-medium text-teal-100">Statistics</span>
+                        <span class="rounded-md border border-teal-300/20 bg-teal-300/[0.06] px-2.5 py-1.5 text-[10px] font-medium text-teal-100">Vectorization</span>
+                    </div>
+                    <div class="mt-auto grid grid-cols-2 gap-3 border-t border-white/10 pt-5">
+                        <a href="https://lakshaykumar20054-debug.github.io/project-demos/NumPy-Data-Analysis-Statistical-Computing/" target="_blank" rel="noopener noreferrer" class="inline-flex min-h-[44px] items-center justify-center gap-2 rounded-xl bg-gradient-to-r from-teal-300 to-cyan-300 px-3 py-3 text-center text-xs font-extrabold text-slate-950 shadow-lg shadow-teal-950/25 transition hover:brightness-110">Live Demo <span aria-hidden="true">↗</span></a>
+                        <a href="https://github.com/lakshaykumar20054-debug/NumPy-Data-Analysis-Statistical-Computing" target="_blank" rel="noopener noreferrer" class="inline-flex min-h-[44px] items-center justify-center gap-2 rounded-xl border border-teal-300/30 bg-teal-300/[0.08] px-3 py-3 text-center text-xs font-bold text-teal-100 transition hover:bg-teal-300/15">View GitHub <span aria-hidden="true">↗</span></a>
                     </div>
                 </div>
             </article>
