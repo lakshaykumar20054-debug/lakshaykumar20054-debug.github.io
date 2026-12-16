@@ -1,0 +1,23 @@
+employee_id,employee_name,department,job_title,hire_date,annual_salary,employment_status
+1001,Aarav Mehta,Engineering,Software Engineer,2021-03-15,92000,Active
+1002,Diya Sharma,Human Resources,HR Generalist,2022-07-04,61000,Active
+1003,Kabir Verma,Finance,Financial Analyst,2020-11-18,78000,Active
+1004,Ananya Rao,Marketing,Marketing Manager,2019-05-20,88000,Active
+1005,Ishaan Gupta,Engineering,Data Engineer,2023-01-09,96000,Active
+1006,Meera Iyer,Sales,Account Executive,2022-02-14,67000,Active
+1007,Rohan Singh,Operations,Operations Analyst,2021-09-27,64000,Active
+1008,Sara Khan,Engineering,QA Engineer,2024-04-08,72000,Active
+1009,Arjun Nair,Finance,Accountant,2023-06-12,59000,Active
+1010,Aisha Patel,Human Resources,Talent Partner,2020-08-03,69000,Active
+1011,Vihaan Das,Sales,Sales Lead,2018-10-22,91000,Active
+1012,Myra Joshi,Marketing,Content Strategist,2023-02-06,57000,Active
+1013,Aditya Rao,Operations,Logistics Coordinator,2022-12-01,52000,On Leave
+1014,Tara Menon,Engineering,Product Designer,2021-06-17,84000,Active
+1015,Reyansh Kapoor,Finance,Finance Manager,2017-04-11,112000,Active
+1016,Nisha Bhat,Sales,Sales Associate,2024-01-15,48000,Active
+1017,Dev Malhotra,Operations,Operations Manager,2019-12-09,89000,Active
+1018,Ira Chawla,Marketing,SEO Specialist,2022-05-30,62000,Exited
+1019,Yash Kulkarni,Engineering,Backend Developer,2020-02-24,105000,Active
+1020,Sana Ali,Human Resources,HR Manager,2018-09-10,98000,Active
+1021,Neil Thomas,Sales,Business Development Rep,2023-10-02,54000,On Leave
+1022,Pihu Sethi,Operations,Process Analyst,2024-06-03,56000,Active
