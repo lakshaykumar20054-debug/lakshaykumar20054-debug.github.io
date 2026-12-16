@@ -96,43 +96,8 @@
                     <div class="flex flex-wrap justify-center lg:justify-start gap-3 pt-1"><a href="#projects" class="hero-primary-btn">View My Projects <span>→</span></a><a href="#contact" class="hero-outline-btn">Contact Me</a></div>
                 </div>
                 <div class="hero-project-stage" aria-label="Rotating previews of portfolio projects">
-                    <div class="project-flip-shell" id="heroProjectShowcase">
-                        <article class="project-slide is-active" data-project-slide="0">
-                            <div class="project-window">
-                                <div class="project-window-top"><span></span><span></span><span></span><small>EXCEL DASHBOARD</small></div>
-                                <div class="project-kpis"><div><small>REVENUE</small><b>₹29.06L</b></div><div><small>PROFIT</small><b>₹12.45L</b></div></div>
-                                <div class="mini-chart excel-chart"><i style="height:38%"></i><i style="height:56%"></i><i style="height:43%"></i><i style="height:76%"></i><i style="height:61%"></i><i style="height:92%"></i><i style="height:72%"></i></div>
-                                <div class="project-window-foot">MONTHLY SALES PERFORMANCE</div>
-                            </div>
-                            <div class="project-slide-caption"><b>Sales Performance Analysis</b><span>Excel · KPIs · Interactive Dashboard</span></div>
-                        </article>
-                        <article class="project-slide" data-project-slide="1">
-                            <div class="project-window">
-                                <div class="project-window-top"><span></span><span></span><span></span><small>PYTHON BANKING SYSTEM</small></div>
-                                <div class="bank-card-visual"><div class="bank-chip"></div><div class="bank-card-line"></div><div class="bank-card-line short"></div><strong>SECURE BANKING</strong></div>
-                                <div class="bank-stats"><span>•••• 2048</span><span>PIN AUTH</span><span>JSON DATA</span></div>
-                                <div class="project-window-foot">ACCOUNT &amp; TRANSACTION MANAGEMENT</div>
-                            </div>
-                            <div class="project-slide-caption"><b>Banking Management System</b><span>Python · OOP · JSON · File Handling</span></div>
-                        </article>
-                        <article class="project-slide" data-project-slide="2">
-                            <div class="project-window">
-                                <div class="project-window-top"><span></span><span></span><span></span><small>STUDENT RECORDS</small></div>
-                                <div class="database-visual"><div class="db-cylinder"><span></span><span></span><span></span></div><div class="db-lines"><i></i><i></i><i></i><i></i></div></div>
-                                <div class="project-window-foot">OBJECT-ORIENTED DATA MANAGEMENT</div>
-                            </div>
-                            <div class="project-slide-caption"><b>Student Management System</b><span>Python · Classes · Encapsulation</span></div>
-                        </article>
-                        <article class="project-slide" data-project-slide="3">
-                            <div class="project-window">
-                                <div class="project-window-top"><span></span><span></span><span></span><small>LOGIN INTERFACE</small></div>
-                                <div class="login-visual"><div class="login-avatar">LK</div><i>USERNAME  ━━━━━━━━━</i><i>PASSWORD  ━━━━━━━━━</i><b>SECURE LOGIN</b></div>
-                                <div class="project-window-foot">PYTHON TKINTER GUI APPLICATION</div>
-                            </div>
-                            <div class="project-slide-caption"><b>Interactive Login System</b><span>Python · Tkinter · GUI · Validation</span></div>
-                        </article>
-                    </div>
-                    <div class="project-showcase-controls"><span class="project-showcase-label"><i></i><b id="heroProjectCount">01 / 04</b> PROJECT SHOWCASE</span><div><button type="button" id="heroProjectPrev" aria-label="Previous project">←</button><button type="button" id="heroProjectNext" aria-label="Next project">→</button></div></div>
+                    <div class="project-flip-shell" id="heroProjectShowcase" aria-live="polite" aria-label="All 14 portfolio projects"></div>
+                    <div class="project-showcase-controls"><span class="project-showcase-label"><i></i><b id="heroProjectCount">01 / 14</b> PROJECT SHOWCASE</span><div><button type="button" id="heroProjectPrev" aria-label="Previous project">←</button><button type="button" id="heroProjectNext" aria-label="Next project">→</button></div></div>
                 </div>
             </div>
             <div class="hero-tools-strip"><span><b class="tool-excel">▦</b>Excel</span><span><b class="tool-sql">▤</b>SQL</span><span><b class="tool-python">⌘</b>Python</span><span><b class="tool-powerbi">▥</b>Power BI</span><span><b class="tool-tableau">✣</b>Tableau</span><span><b class="tool-stats">∑</b>Statistics</span></div>
@@ -872,23 +837,77 @@
 
     <script>
       (() => {
-        const slides = Array.from(document.querySelectorAll('[data-project-slide]'));
+        const showcase = document.getElementById('heroProjectShowcase');
+        const projectCards = Array.from(document.querySelectorAll('#project-cards-grid .project-card'));
         const count = document.getElementById('heroProjectCount');
         const next = document.getElementById('heroProjectNext');
         const prev = document.getElementById('heroProjectPrev');
-        if (!slides.length || !count) return;
+        if (!showcase || !projectCards.length || !count) return;
+
+        // Build the hero carousel directly from the Projects section so both always stay in sync.
+        projectCards.forEach((card, index) => {
+          const title = card.querySelector('h3')?.textContent.trim() || 'Portfolio Project';
+          const image = card.querySelector('img');
+          const category = card.querySelector('.mb-3 span')?.textContent.trim()
+            || card.querySelector('[class*="uppercase"]')?.textContent.trim()
+            || 'DATA ANALYTICS PROJECT';
+          const tech = Array.from(card.querySelectorAll('.mb-3 span, .mt-4 span'))
+            .map(el => el.textContent.trim()).filter(Boolean).slice(1, 4).join(' · ');
+          const slide = document.createElement('article');
+          slide.className = 'project-slide' + (index === 0 ? ' is-active' : '');
+          slide.dataset.projectSlide = String(index);
+
+          const windowPanel = document.createElement('div');
+          windowPanel.className = 'project-window hero-project-window';
+          const top = document.createElement('div');
+          top.className = 'project-window-top';
+          top.innerHTML = '<span></span><span></span><span></span>';
+          const label = document.createElement('small');
+          label.textContent = category;
+          top.appendChild(label);
+          windowPanel.appendChild(top);
+
+          if (image?.src) {
+            const preview = document.createElement('img');
+            preview.className = 'hero-showcase-image';
+            preview.src = image.src;
+            preview.alt = title + ' project preview';
+            preview.loading = index < 2 ? 'eager' : 'lazy';
+            windowPanel.appendChild(preview);
+          } else {
+            const fallback = document.createElement('div');
+            fallback.className = 'hero-showcase-fallback';
+            fallback.textContent = title;
+            windowPanel.appendChild(fallback);
+          }
+
+          const foot = document.createElement('div');
+          foot.className = 'project-window-foot';
+          foot.textContent = category;
+          windowPanel.appendChild(foot);
+          const caption = document.createElement('div');
+          caption.className = 'project-slide-caption';
+          const heading = document.createElement('b');
+          heading.textContent = title;
+          const detail = document.createElement('span');
+          detail.textContent = tech || category;
+          caption.append(heading, detail);
+          slide.append(windowPanel, caption);
+          showcase.appendChild(slide);
+        });
+
         let active = 0, timer;
         const show = (index) => {
-          slides[active].classList.remove('is-active');
-          active = (index + slides.length) % slides.length;
-          slides[active].classList.add('is-active');
-          count.textContent = String(active + 1).padStart(2,'0') + ' / ' + String(slides.length).padStart(2,'0');
+          projectCards.length && showcase.querySelectorAll('.project-slide')[active]?.classList.remove('is-active');
+          active = (index + projectCards.length) % projectCards.length;
+          showcase.querySelectorAll('.project-slide')[active]?.classList.add('is-active');
+          count.textContent = String(active + 1).padStart(2,'0') + ' / ' + String(projectCards.length).padStart(2,'0');
         };
         const restart = () => { clearInterval(timer); timer = setInterval(() => show(active + 1), 4800); };
         next?.addEventListener('click', () => { show(active + 1); restart(); });
         prev?.addEventListener('click', () => { show(active - 1); restart(); });
-        document.getElementById('heroProjectShowcase')?.addEventListener('mouseenter', () => clearInterval(timer));
-        document.getElementById('heroProjectShowcase')?.addEventListener('mouseleave', restart);
+        showcase.addEventListener('mouseenter', () => clearInterval(timer));
+        showcase.addEventListener('mouseleave', restart);
         restart();
       })();
     </script>
