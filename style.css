@@ -1831,3 +1831,44 @@ html body #projects .project-card a[target="_blank"]:hover{
   border-color:rgba(120,173,244,.78)!important;
   transform:translateY(-2px)!important;
 }
+
+
+/* CONTACT SECTION ACTION BUTTONS — dark navy with readable white text */
+html body #contact a[href^="mailto:"],
+html body #contact a[href^="tel:"],
+html body #contact a[href*="github.com"],
+html body #contact a[href*="linkedin.com"],
+html body #contact button,
+html body #contact input[type="submit"],
+html body #contact input[type="button"]{
+  background:#0b1b30!important;
+  background-image:none!important;
+  color:#ffffff!important;
+  -webkit-text-fill-color:#ffffff!important;
+  border:1px solid rgba(120,173,244,.48)!important;
+  box-shadow:0 8px 20px rgba(0,0,0,.22),inset 0 1px 0 rgba(255,255,255,.045)!important;
+}
+html body #contact a[href^="mailto:"] *,
+html body #contact a[href^="tel:"] *,
+html body #contact a[href*="github.com"] *,
+html body #contact a[href*="linkedin.com"] *,
+html body #contact button *,
+html body #contact input[type="submit"] *,
+html body #contact input[type="button"] *{
+  color:#ffffff!important;
+  -webkit-text-fill-color:#ffffff!important;
+}
+html body #contact a[href^="mailto:"]:hover,
+html body #contact a[href^="tel:"]:hover,
+html body #contact a[href*="github.com"]:hover,
+html body #contact a[href*="linkedin.com"]:hover,
+html body #contact button:hover,
+html body #contact input[type="submit"]:hover,
+html body #contact input[type="button"]:hover{
+  background:#102541!important;
+  background-image:none!important;
+  color:#ffffff!important;
+  -webkit-text-fill-color:#ffffff!important;
+  border-color:rgba(120,173,244,.78)!important;
+  transform:translateY(-2px)!important;
+}
