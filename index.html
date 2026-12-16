@@ -1901,5 +1901,147 @@ footer{background:rgba(2,7,16,.96)!important;border-top:1px solid rgba(91,189,20
 @media(prefers-reduced-motion:reduce){.hero-analytics-art,.hero-flip-card{animation:none!important}*,*::before,*::after{scroll-behavior:auto!important;transition-duration:.01ms!important}}
 </style>
 
+
+<style id="lakshay-standard-portfolio-system">
+/* Lakshay Kumar — cohesive, recruiter-focused midnight analytics design */
+:root{
+ --page:#050b16;--page2:#071326;--surface:#0a1729;--surface2:#0c1d33;
+ --line:rgba(72,166,218,.22);--line-strong:rgba(47,199,239,.48);
+ --blue:#38bdf8;--cyan:#22d3ee;--ice:#bcefff;--text:#edf6ff;--muted:#a8bbcf;
+ --violet:#8b7cf6;--shadow:0 18px 48px rgba(0,0,0,.32)
+}
+html{background:var(--page)!important;scroll-behavior:smooth;scroll-padding-top:88px}
+body{
+ color:var(--text)!important;background-color:var(--page)!important;
+ background-image:
+ radial-gradient(ellipse 55% 32% at 5% 0%,rgba(0,137,210,.18),transparent 72%),
+ radial-gradient(ellipse 48% 32% at 100% 18%,rgba(49,103,209,.14),transparent 72%),
+ linear-gradient(180deg,#050b16 0%,#071326 42%,#050b16 100%)!important;
+ background-attachment:fixed!important;overflow-x:hidden
+}
+::selection{background:rgba(34,211,238,.28);color:#fff}
+a,button{ -webkit-tap-highlight-color:transparent }
+a:focus-visible,button:focus-visible,input:focus-visible,textarea:focus-visible{outline:2px solid var(--cyan)!important;outline-offset:3px}
+nav{
+ background:rgba(4,11,22,.88)!important;border-bottom:1px solid rgba(74,177,225,.22)!important;
+ box-shadow:0 10px 32px rgba(0,0,0,.2)!important;backdrop-filter:blur(22px) saturate(145%)!important
+}
+nav a{transition:color .2s ease,border-color .2s ease,background .2s ease}
+nav a:hover{color:#67dcff!important}
+nav a[href="#contact"]{border-color:rgba(56,189,248,.5)!important;background:rgba(56,189,248,.10)!important;color:#d9f5ff!important}
+nav a[href="#contact"]:hover{background:#38bdf8!important;color:#04101e!important}
+/* Hero: full-width cinematic midnight-blue canvas with a clear content hierarchy */
+.hero-stage{
+ position:relative!important;isolation:isolate!important;overflow:hidden!important;
+ min-height:min(790px,calc(100svh - 62px))!important;
+ background:
+ radial-gradient(ellipse at 12% 48%,rgba(0,163,224,.17),transparent 36%),
+ radial-gradient(ellipse at 88% 28%,rgba(35,104,208,.17),transparent 38%),
+ linear-gradient(115deg,#061322 0%,#071a30 48%,#050d1c 100%)!important;
+ border-bottom:1px solid rgba(56,189,248,.18)!important
+}
+.hero-stage:before{
+ content:"";position:absolute;inset:0;z-index:-1;pointer-events:none;opacity:.42;
+ background-image:linear-gradient(rgba(91,172,220,.045) 1px,transparent 1px),linear-gradient(90deg,rgba(91,172,220,.045) 1px,transparent 1px);
+ background-size:64px 64px;mask-image:linear-gradient(90deg,black,transparent 70%)
+}
+.hero-stage:after{content:"";position:absolute;inset:auto 0 0;height:180px;z-index:-1;pointer-events:none;background:linear-gradient(transparent,rgba(2,8,18,.55))}
+.hero-stage>.relative.z-10{width:100%;min-height:inherit!important;display:flex!important;flex-direction:column;justify-content:center;padding-top:clamp(34px,6vh,72px)!important;padding-bottom:clamp(28px,5vh,58px)!important}
+.hero-stage .grid{align-items:center!important;gap:clamp(28px,4vw,64px)!important}
+.hero-stage h1{font-size:clamp(2.8rem,5vw,5.25rem)!important;line-height:1.02!important;letter-spacing:-.06em!important;text-wrap:balance}
+.hero-cyan-title{color:#40d5ff!important;text-shadow:0 0 28px rgba(56,189,248,.22)!important}
+.hero-stage p{color:#b7c9dc!important;line-height:1.85!important}
+.hero-stage .font-display.text-lg{color:#e5f2ff!important}
+.hero-glow-left{background:#078ac7!important;opacity:.32!important}
+.hero-glow-right{background:#315fcb!important;opacity:.28!important}
+.hero-orbit{border-color:rgba(63,173,232,.16)!important}
+.hero-avatar{background:radial-gradient(circle at 50% 30%,#174568,#071629 72%)!important;border-color:#45c9f5!important;color:#d9f7ff!important;box-shadow:0 0 0 8px rgba(56,189,248,.07),0 0 38px rgba(22,157,220,.24),inset 0 0 30px rgba(56,189,248,.1)!important}
+.avatar-orbit-dot{background:#5ad7ff!important;box-shadow:0 0 18px #38bdf8!important}
+.avatar-caption{background:rgba(5,19,36,.94)!important;border-color:rgba(56,189,248,.38)!important;color:#d6f4ff!important}
+.hero-primary-btn{background:linear-gradient(110deg,#38bdf8,#22d3ee)!important;color:#04111e!important;box-shadow:0 10px 28px rgba(14,165,233,.2)!important}
+.hero-outline-btn{background:rgba(7,22,40,.72)!important;border-color:rgba(93,190,235,.42)!important;color:#e3f5ff!important}
+.hero-primary-btn:hover,.hero-outline-btn:hover{transform:translateY(-3px)!important;box-shadow:0 14px 32px rgba(14,165,233,.2)!important}
+.hero-project-stage{max-width:440px!important;filter:drop-shadow(0 24px 42px rgba(0,0,0,.38))}
+.project-window{background:linear-gradient(145deg,rgba(9,29,49,.98),rgba(5,14,29,.99))!important;border:1px solid rgba(72,180,226,.3)!important;border-radius:20px!important;box-shadow:0 20px 54px rgba(0,0,0,.38),inset 0 1px rgba(255,255,255,.05)!important}
+.project-window-top{background:rgba(39,145,197,.11)!important;border-bottom-color:rgba(72,180,226,.2)!important}
+.project-slide-caption b{color:#f0f8ff!important}.project-slide-caption span{color:#a9c2d8!important}
+.hero-tools-strip{border-top-color:rgba(79,166,217,.2)!important}
+.hero-tools-strip span{color:#b4c9dc!important}
+/* Content sections remain aligned to the same full-bleed page canvas */
+#skills,#experience,#projects,#education{
+ position:relative!important;isolation:isolate!important;background:transparent!important;
+ border:0!important;box-shadow:none!important;padding-top:clamp(58px,7vw,92px)!important;padding-bottom:clamp(58px,7vw,92px)!important
+}
+#skills:before,#experience:before,#projects:before,#education:before{
+ content:"";position:absolute;z-index:-1;pointer-events:none;top:0;bottom:0;left:50%;width:100vw;transform:translateX(-50%);
+ background:linear-gradient(110deg,rgba(7,20,37,.97),rgba(5,13,27,.97) 52%,rgba(7,17,34,.97));
+ border-top:1px solid rgba(63,151,207,.12);border-bottom:1px solid rgba(63,151,207,.10)
+}
+#experience:before,#education:before{background:linear-gradient(110deg,rgba(5,15,29,.98),rgba(7,18,34,.98) 52%,rgba(5,13,27,.98))}
+#skills h2,#experience h2,#projects h2,#education h2,#contact h2{color:#f1f7ff!important;letter-spacing:-.035em}
+#skills h3,#experience h3,#projects h3,#education h3{color:#edf6ff!important}
+#skills p,#experience p,#projects p,#education p{color:#afc0d2!important}
+#skills .text-accentCyan,#experience .text-accentCyan,#projects .text-accentCyan,#education .text-accentCyan{color:#63d8ff!important}
+#skills .text-accentPurple,#experience .text-accentPurple,#projects .text-accentPurple,#education .text-accentPurple{color:#a9a5ff!important}
+#skills .text-accentPink,#projects .text-accentPink{color:#79caff!important}
+#skills .text-accentAmber,#education .text-accentAmber{color:#8bcfff!important}
+/* Shared premium card language: blue-tinted glass, soft borders, calm hover lift */
+.glass-card,.toolkit-card,.skill-card,.project-card,#projects article,#skills article,#experience article,#education article{
+ color:var(--text)!important;background:linear-gradient(145deg,rgba(11,29,49,.94),rgba(6,17,32,.97))!important;
+ border:1px solid rgba(91,169,211,.22)!important;border-radius:20px!important;
+ box-shadow:0 16px 42px rgba(0,0,0,.25),inset 0 1px 0 rgba(255,255,255,.035)!important;
+ backdrop-filter:blur(16px)!important;-webkit-backdrop-filter:blur(16px)!important;
+ transition:transform .25s ease,border-color .25s ease,box-shadow .25s ease!important
+}
+.glass-card:hover,.toolkit-card:hover,.skill-card:hover,.project-card:hover,#projects article:hover{
+ transform:translateY(-4px);border-color:rgba(69,192,245,.48)!important;
+ box-shadow:0 22px 48px rgba(0,0,0,.34),0 0 24px rgba(34,170,235,.09)!important
+}
+.toolkit-card:before{background:linear-gradient(90deg,#38bdf8,#647cf6)!important}
+.toolkit-icon{background:rgba(56,189,248,.11)!important;border-color:rgba(56,189,248,.28)!important;color:#83ddff!important}
+.toolkit-count{color:#8daec7!important}
+.toolkit-description{color:#b0c4d7!important}
+.skill-pill{background:rgba(56,189,248,.075)!important;border:1px solid rgba(87,175,220,.2)!important;color:#d9efff!important}
+.skill-pill[style]{border-color:rgba(87,175,220,.22)!important}
+.filter-btn,.project-filter-btn{background:rgba(8,23,41,.86)!important;border:1px solid rgba(91,169,211,.24)!important;color:#c6d9e9!important}
+.filter-btn:hover,.project-filter-btn:hover{border-color:rgba(56,189,248,.55)!important;color:#effaff!important;background:rgba(31,112,163,.16)!important}
+.filter-btn.active,.project-filter-btn[aria-pressed="true"]{background:linear-gradient(110deg,rgba(56,189,248,.19),rgba(99,102,241,.16))!important;border-color:rgba(56,189,248,.58)!important;color:#f1fbff!important;box-shadow:0 7px 22px rgba(14,165,233,.1)!important}
+.project-category-panel{background:linear-gradient(135deg,rgba(9,27,47,.96),rgba(6,17,33,.96))!important;border-color:rgba(91,169,211,.23)!important}
+.project-category-panel:before{background:linear-gradient(180deg,#38bdf8,#647cf6,transparent)!important}
+#projects .project-window,#projects .project-preview,#projects .dashboard-preview{background:linear-gradient(145deg,#0b2036,#071326)!important;border-color:rgba(72,180,226,.26)!important}
+#projects .project-window-top{background:rgba(56,189,248,.10)!important;border-bottom-color:rgba(72,180,226,.2)!important}
+#projects .project-slide-caption b{color:#f0f8ff!important}#projects .project-slide-caption span{color:#a9c2d8!important}
+/* Replace leftover green, yellow, pink accents with one controlled blue family */
+[class*="text-accentAmber"],[class*="text-accentPink"],[class*="text-emerald-"],[class*="text-teal-"],[class*="text-green-"]{color:#79cfff!important}
+[class*="bg-accentAmber"],[class*="bg-accentPink"],[class*="bg-emerald-"],[class*="bg-teal-"],[class*="bg-green-"]{background-color:rgba(56,189,248,.11)!important}
+[class*="border-accentAmber"],[class*="border-accentPink"],[class*="border-emerald-"],[class*="border-teal-"],[class*="border-green-"]{border-color:rgba(83,173,222,.28)!important}
+#contact{position:relative!important;isolation:isolate!important;background:transparent!important;border:0!important;padding-top:52px!important;padding-bottom:70px!important}
+#contact:before{content:"";position:absolute;z-index:-1;inset:0 auto 0 50%;width:100vw;transform:translateX(-50%);background:linear-gradient(110deg,#061326,#07172c 50%,#050e1d);border-top:1px solid rgba(63,151,207,.15)}
+#contact .glass-card{background:linear-gradient(145deg,rgba(10,30,51,.97),rgba(5,16,31,.98))!important;border:1px solid rgba(74,174,225,.3)!important;box-shadow:0 22px 60px rgba(0,0,0,.34)!important}
+#contact a.bg-accentCyan{background:linear-gradient(110deg,#38bdf8,#22d3ee)!important;color:#04111e!important}
+#contact input,#contact textarea,#contact select{background:#071629!important;border:1px solid rgba(91,169,211,.28)!important;color:#edf7ff!important;border-radius:12px!important}
+#contact input:focus,#contact textarea:focus{border-color:#38bdf8!important;box-shadow:0 0 0 3px rgba(56,189,248,.11)!important}
+footer{background:#040a14!important;border-top:1px solid rgba(74,174,225,.18)!important;color:#a9bfd2!important}
+/* Responsive rhythm and reduced-motion support */
+@media(max-width:1023px){
+ .hero-stage{min-height:unset!important}
+ .hero-stage>.relative.z-10{min-height:unset!important;padding:48px 22px 42px!important}
+ .hero-stage .grid{grid-template-columns:1fr!important;gap:28px!important}
+ .hero-project-stage{max-width:400px!important;margin:0 auto!important}
+ .hero-avatar-wrap{margin:0 auto!important}
+}
+@media(max-width:640px){
+ nav{backdrop-filter:blur(16px)!important}
+ .hero-stage>.relative.z-10{padding:34px 18px!important}
+ .hero-stage h1{font-size:clamp(2.5rem,12vw,3.55rem)!important}
+ .hero-project-stage{max-width:100%!important}
+ .project-window{height:238px!important}
+ #skills,#experience,#projects,#education{padding-top:52px!important;padding-bottom:52px!important}
+ #skills>.max-w-6xl,#experience>.max-w-6xl,#projects>.max-w-6xl,#education>.max-w-6xl{padding-left:18px!important;padding-right:18px!important}
+ .glass-card,.toolkit-card,.project-card{border-radius:17px!important}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto!important}*,*::before,*::after{animation-duration:.01ms!important;transition-duration:.01ms!important}}
+</style>
+
 </body>
 </html>
