@@ -24,8 +24,6 @@ const employees=[
 ];
 const money=n=>new Intl.NumberFormat("en-IN",{style:"currency",currency:"INR",maximumFractionDigits:0}).format(n);
 const departments=[...new Set(employees.map(e=>e.department))];
-const active=employees.filter(e=>e.status==="Active");
-const avg=Math.round(active.reduce((s,e)=>s+e.salary,0)/active.length);
 function bars(target,data,formatter=x=>x,max=Math.max(1,...data.map(x=>x[1]))){document.getElementById(target).innerHTML=data.map(([label,value])=>'<div class="bar-row"><span>'+label+'</span><div class="track"><div class="fill" style="width:'+Math.max(0,value/max*100)+'%"></div></div><b>'+formatter(value)+'</b></div>').join("")}
 function renderSummary(rows){
  const activeRows=rows.filter(e=>e.status==="Active");
