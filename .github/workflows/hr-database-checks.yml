@@ -1,0 +1,44 @@
+name: HR database quality checks
+on:
+  push:
+    paths:
+      - 'project-demos/MySQL-Employee-HR-Analysis/**'
+      - '.github/workflows/hr-database-checks.yml'
+  pull_request:
+    paths:
+      - 'project-demos/MySQL-Employee-HR-Analysis/**'
+      - '.github/workflows/hr-database-checks.yml'
+  workflow_dispatch:
+
+jobs:
+  mysql-validation:
+    runs-on: ubuntu-latest
+    services:
+      mysql:
+        image: mysql:8.0
+        env:
+          MYSQL_ROOT_PASSWORD: root
+          MYSQL_DATABASE: hr_analytics
+        ports:
+          - 3306:3306
+        options: >-
+          --health-cmd="mysqladmin ping -h 127.0.0.1 -proot"
+          --health-interval=10s
+          --health-timeout=5s
+          --health-retries=10
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install MySQL client
+        run: sudo apt-get update && sudo apt-get install -y mysql-client
+      - name: Create schema
+        run: mysql -h127.0.0.1 -uroot -proot < project-demos/MySQL-Employee-HR-Analysis/schema.sql
+      - name: Import synthetic CSV
+        run: >-
+          mysql --local-infile=1 -h127.0.0.1 -uroot -proot hr_analytics
+          -e "LOAD DATA LOCAL INFILE 'project-demos/MySQL-Employee-HR-Analysis/employees.csv'
+          INTO TABLE employees FIELDS TERMINATED BY ',' ENCLOSED BY '\"'
+          LINES TERMINATED BY '\n' IGNORE 1 LINES;"
+      - name: Run analytical SQL
+        run: mysql -h127.0.0.1 -uroot -proot hr_analytics < project-demos/MySQL-Employee-HR-Analysis/analysis_queries.sql
+      - name: Assert sample data quality
+        run: mysql -h127.0.0.1 -uroot -proot hr_analytics < project-demos/MySQL-Employee-HR-Analysis/tests.sql
