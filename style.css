@@ -1809,3 +1809,25 @@ html body .hero-outline-btn:hover{
   border-color:rgba(120,173,244,.78)!important;
   transform:translateY(-2px)!important;
 }
+
+
+/* PROJECT CARD ACTIONS — Live Demo and View GitHub */
+html body #projects article a[target="_blank"],
+html body #projects .project-card a[target="_blank"]{
+  background:#0b1b30!important;background-image:none!important;
+  color:#fff!important;-webkit-text-fill-color:#fff!important;
+  border:1px solid rgba(120,173,244,.48)!important;
+  box-shadow:0 8px 20px rgba(0,0,0,.22),inset 0 1px 0 rgba(255,255,255,.045)!important;
+  font-weight:750!important;
+}
+html body #projects article a[target="_blank"] *,
+html body #projects .project-card a[target="_blank"] *{
+  color:#fff!important;-webkit-text-fill-color:#fff!important;
+}
+html body #projects article a[target="_blank"]:hover,
+html body #projects .project-card a[target="_blank"]:hover{
+  background:#102541!important;background-image:none!important;
+  color:#fff!important;-webkit-text-fill-color:#fff!important;
+  border-color:rgba(120,173,244,.78)!important;
+  transform:translateY(-2px)!important;
+}
