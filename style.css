@@ -1596,3 +1596,91 @@ html body header a[href="#contact"]:hover{
   box-shadow:0 12px 28px rgba(37,99,235,.25)!important;
 }
 /* Carousel arrows and filter chips retain their own functional control states. */
+
+
+/* MATCH PROJECTS THROUGH RECRUITER CTA TO THE TECHNICAL TOOLKIT NAVY + BLUE THEME */
+html body #projects,
+html body #experience,
+html body #education,
+html body #contact{
+  background:linear-gradient(135deg,#06101d 0%,#09182a 52%,#071426 100%)!important;
+  color:#f4f7fc!important;
+  border-top:1px solid rgba(120,173,244,.12)!important;
+}
+html body #projects:before,
+html body #experience:before,
+html body #education:before,
+html body #contact:before{
+  background:
+    radial-gradient(ellipse at 12% 8%,rgba(59,130,246,.13),transparent 42%),
+    radial-gradient(ellipse at 88% 82%,rgba(34,211,238,.07),transparent 38%),
+    linear-gradient(135deg,#06101d 0%,#09182a 52%,#071426 100%)!important;
+  opacity:1!important;
+}
+html body #projects article,
+html body #projects .project-card,
+html body #experience article,
+html body #experience .glass-card,
+html body #education article,
+html body #education .glass-card,
+html body #contact .glass-card,
+html body #contact form{
+  background:linear-gradient(145deg,#0d1b2d 0%,#10243a 100%)!important;
+  border:1px solid rgba(120,173,244,.22)!important;
+  box-shadow:0 14px 36px rgba(0,0,0,.22)!important;
+}
+html body #projects article:hover,
+html body #projects .project-card:hover,
+html body #experience article:hover,
+html body #experience .glass-card:hover,
+html body #education article:hover,
+html body #education .glass-card:hover,
+html body #contact .glass-card:hover{
+  border-color:rgba(120,173,244,.48)!important;
+  box-shadow:0 18px 42px rgba(37,99,235,.13)!important;
+}
+html body #projects h2,
+html body #experience h2,
+html body #education h2,
+html body #contact h2,
+html body #projects h3,
+html body #experience h3,
+html body #education h3,
+html body #contact h3{
+  color:#f4f7fc!important;
+}
+html body #projects p,
+html body #experience p,
+html body #education p,
+html body #contact p{
+  color:#b8c6d8!important;
+}
+html body #projects .text-accentCyan,
+html body #experience .text-accentCyan,
+html body #education .text-accentCyan,
+html body #contact .text-accentCyan,
+html body #projects .text-cyan-300,
+html body #experience .text-cyan-300,
+html body #education .text-cyan-300,
+html body #contact .text-cyan-300{
+  color:#78adf4!important;
+}
+html body #projects .project-window,
+html body #projects .project-preview,
+html body #projects .dashboard-preview{
+  background:linear-gradient(145deg,#102943,#09182a)!important;
+  border-color:rgba(120,173,244,.25)!important;
+}
+html body #contact input,
+html body #contact textarea,
+html body #contact select{
+  background:#071629!important;
+  border:1px solid rgba(120,173,244,.3)!important;
+  color:#f4f7fc!important;
+}
+html body #contact input:focus,
+html body #contact textarea:focus,
+html body #contact select:focus{
+  border-color:#78adf4!important;
+  box-shadow:0 0 0 3px rgba(120,173,244,.12)!important;
+}
