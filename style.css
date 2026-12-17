@@ -2933,3 +2933,10 @@ html body .nav-logo-back{
 @media(max-width:760px){.contact-zone{margin-top:35px;padding:55px 19px 22px}.contact-grid{grid-template-columns:1fr;gap:32px;padding:28px 0 40px}.contact-orbit{right:0;top:-18px;width:120px;height:120px}.contact-orbit-core{width:63px;height:63px;border-radius:19px}.contact-orbit-core b{font-size:20px}.contact-message h2{font-size:clamp(36px,9vw,53px)}.contact-description{max-width:560px}.contact-console{max-width:560px;width:100%;margin:auto}}
 @media(max-width:440px){.contact-zone{padding-left:15px;padding-right:15px}.contact-topline{align-items:flex-start}.contact-index{max-width:125px;text-align:right;line-height:1.6}.contact-orbit{opacity:.48;right:-13px;top:-2px}.contact-eyebrow{font-size:7px;letter-spacing:.12em}.contact-message h2{font-size:37px}.contact-description{font-size:12px}.contact-console{padding-left:13px;padding-right:13px}.channel-copy strong{font-size:10px}.contact-footer-line{font-size:7px;letter-spacing:.06em}}
 @media(prefers-reduced-motion:reduce){.contact-orbit-ring{animation:none!important}.contact-channel,.contact-primary-cta,.channel-arrow{transition:none!important}}
+
+/* Contact logo placement: keep the LK hologram beside the headline, never above it */
+.contact-message .contact-orbit{top:76px;right:0;width:132px;height:132px;opacity:.58;z-index:0}
+.contact-message .contact-eyebrow,.contact-message h2,.contact-message .contact-description,.contact-message .contact-primary-cta,.contact-message .contact-signal{position:relative;z-index:1}
+.contact-message h2{max-width:470px}
+@media(max-width:760px){.contact-message .contact-orbit{top:72px;right:0;width:104px;height:104px;opacity:.28}.contact-message h2{max-width:100%;padding-right:0}}
+@media(max-width:440px){.contact-message .contact-orbit{top:82px;right:-8px;width:86px;height:86px;opacity:.20}}
