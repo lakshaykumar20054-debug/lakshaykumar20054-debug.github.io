@@ -2103,3 +2103,36 @@ html body .hero-project-stage .project-slide-caption{
 .profile-graph-area{fill:url(#profileGraphFill)}
 .profile-graph-line{fill:none;stroke:#83bdff;stroke-width:2.5;stroke-linecap:round;stroke-linejoin:round;filter:drop-shadow(0 0 4px rgba(104,174,255,.55))}
 .profile-graph-point{fill:#d9ecff;stroke:#6baeff;stroke-width:1.5}
+
+/* Premium hero resume CTA */
+html body .hero-stage .hero-cta-group{align-items:center;gap:14px!important;margin-top:5px}
+html body .hero-stage .resume-download-btn{
+  position:relative;display:inline-flex;align-items:center;justify-content:center;gap:11px;
+  min-height:54px;padding:0 23px;border-radius:15px;overflow:hidden;
+  color:#041426!important;-webkit-text-fill-color:#041426!important;
+  background:linear-gradient(115deg,#8be9ff 0%,#38bdf8 48%,#5eead4 100%)!important;
+  border:1px solid rgba(190,244,255,.85);
+  box-shadow:0 10px 28px rgba(14,165,233,.28),inset 0 1px 0 rgba(255,255,255,.55);
+  font-size:13px;font-weight:850;letter-spacing:.015em;text-decoration:none!important;
+  transition:transform .25s ease,box-shadow .25s ease,filter .25s ease
+}
+html body .hero-stage .resume-download-btn:before{
+  content:"";position:absolute;inset:0;transform:translateX(-120%);
+  background:linear-gradient(105deg,transparent 25%,rgba(255,255,255,.38) 50%,transparent 75%);
+  transition:transform .65s ease
+}
+html body .hero-stage .resume-download-btn:hover:before{transform:translateX(120%)}
+html body .hero-stage .resume-download-btn:hover{
+  transform:translateY(-4px);filter:brightness(1.06);
+  box-shadow:0 15px 36px rgba(14,165,233,.38),0 0 22px rgba(94,234,212,.18)
+}
+html body .hero-stage .resume-download-btn svg{width:19px;height:19px;flex:none;fill:none;stroke:#041426;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+html body .hero-stage .resume-download-btn span{position:relative;z-index:1}
+html body .hero-stage .resume-download-btn b{
+  position:relative;z-index:1;padding:4px 7px;border-radius:6px;
+  background:rgba(3,25,46,.13);font-size:9px;letter-spacing:.1em
+}
+@media(max-width:639px){
+ html body .hero-stage .hero-cta-group{gap:10px!important}
+ html body .hero-stage .resume-download-btn{width:100%;min-height:52px}
+}
