@@ -2663,3 +2663,84 @@ html body .hero-project-stage .project-showcase-controls button:hover{
  html body .hero-project-stage .hero-showcase-image{animation:none!important}
  html body .hero-project-stage .project-slide{transition:none!important}
 }
+
+
+/* HOLOGRAPHIC FLOATING PROFILE — hero identity card only */
+html body .hero-profile-scene{
+  position:relative!important;
+  transform-style:preserve-3d!important;
+  perspective:1100px!important;
+  isolation:isolate!important;
+}
+html body .hero-profile-scene:before{
+  content:""!important;
+  position:absolute!important;
+  z-index:-2!important;
+  width:112%!important;height:34px!important;
+  left:-6%!important;bottom:-17px!important;
+  border:1px solid rgba(91,190,255,.48)!important;
+  border-radius:50%!important;
+  background:radial-gradient(ellipse,rgba(47,155,255,.28),rgba(34,211,238,.08) 48%,transparent 72%)!important;
+  box-shadow:0 0 24px rgba(57,166,255,.25),inset 0 0 18px rgba(75,190,255,.16)!important;
+  filter:blur(.3px)!important;
+  animation:holoPlatformPulse 4.8s ease-in-out infinite!important;
+}
+html body .hero-profile-scene:after{
+  content:""!important;
+  position:absolute!important;z-index:-1!important;
+  width:86%!important;height:72%!important;left:7%!important;top:13%!important;
+  border:1px solid rgba(93,190,255,.18)!important;border-radius:30px!important;
+  transform:translateZ(-24px) rotateY(-8deg)!important;
+  box-shadow:0 0 34px rgba(48,143,255,.16),inset 0 0 26px rgba(55,180,255,.06)!important;
+  pointer-events:none!important;
+}
+html body .hero-profile-scene .hero-glass-profile{
+  transform-style:preserve-3d!important;
+  will-change:transform,filter!important;
+  border-color:rgba(119,207,255,.58)!important;
+  background:
+    linear-gradient(145deg,rgba(20,54,88,.88),rgba(5,19,39,.96) 58%,rgba(8,35,61,.92))!important;
+  box-shadow:
+    0 28px 58px rgba(0,0,0,.43),
+    0 0 28px rgba(52,169,255,.22),
+    0 0 68px rgba(34,211,238,.10),
+    inset 0 1px 0 rgba(225,247,255,.22),
+    inset 0 0 28px rgba(74,173,255,.07)!important;
+  animation:holoProfileLevitate 6.4s cubic-bezier(.45,0,.55,1) infinite!important;
+}
+html body .hero-profile-scene .hero-glass-profile:after{
+  content:""!important;position:absolute!important;z-index:5!important;
+  inset:-45% -30%!important;pointer-events:none!important;
+  background:linear-gradient(112deg,transparent 38%,rgba(154,230,255,.035) 45%,rgba(171,237,255,.19) 50%,rgba(93,188,255,.045) 55%,transparent 63%)!important;
+  transform:translateX(-65%) rotate(8deg)!important;
+  animation:holoLightSweep 7.5s ease-in-out infinite!important;
+}
+html body .hero-profile-scene .hero-profile-status{
+  background:#75f0ff!important;
+  box-shadow:0 0 8px #75f0ff,0 0 18px rgba(67,211,255,.8)!important;
+}
+html body .hero-profile-scene .hero-profile-graph{
+  filter:drop-shadow(0 0 7px rgba(84,190,255,.23))!important;
+}
+@keyframes holoProfileLevitate{
+  0%,100%{transform:translate3d(0,0,24px) rotateX(2deg) rotateY(-3deg)}
+  50%{transform:translate3d(0,-17px,38px) rotateX(-1deg) rotateY(3deg)}
+}
+@keyframes holoPlatformPulse{
+  0%,100%{transform:scaleX(.88) translateY(0);opacity:.55}
+  50%{transform:scaleX(1.04) translateY(3px);opacity:1}
+}
+@keyframes holoLightSweep{
+  0%,35%{transform:translateX(-65%) rotate(8deg);opacity:0}
+  48%{opacity:1}
+  72%,100%{transform:translateX(65%) rotate(8deg);opacity:0}
+}
+@media(max-width:1023px){
+  html body .hero-profile-scene:before{bottom:-12px}
+  html body .hero-profile-scene .hero-glass-profile{animation-duration:7s!important}
+}
+@media(prefers-reduced-motion:reduce){
+  html body .hero-profile-scene:before,
+  html body .hero-profile-scene .hero-glass-profile,
+  html body .hero-profile-scene .hero-glass-profile:after{animation:none!important}
+}
