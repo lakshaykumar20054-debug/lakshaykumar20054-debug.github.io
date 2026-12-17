@@ -859,9 +859,6 @@
         projectCards.forEach((card, index) => {
           const title = card.querySelector('h3')?.textContent.trim() || 'Portfolio Project';
           const image = card.querySelector('img');
-          const category = card.querySelector('.mb-3 span')?.textContent.trim()
-            || card.querySelector('[class*="uppercase"]')?.textContent.trim()
-            || 'DATA ANALYTICS PROJECT';
           const tech = Array.from(card.querySelectorAll('.mb-3 span, .mt-4 span'))
             .map(el => el.textContent.trim()).filter(Boolean).slice(1, 4).join(' · ');
           const slide = document.createElement('article');
@@ -874,7 +871,7 @@
           top.className = 'project-window-top';
           top.innerHTML = '<span></span><span></span><span></span>';
           const label = document.createElement('small');
-          label.textContent = category;
+          label.textContent = 'SELECTED WORK  /  PROJECT PREVIEW';
           top.appendChild(label);
           windowPanel.appendChild(top);
 
@@ -899,7 +896,7 @@
           const heading = document.createElement('b');
           heading.textContent = title;
           const detail = document.createElement('span');
-          detail.textContent = tech || category;
+          detail.textContent = tech || 'DATA ANALYTICS  •  PROJECT PORTFOLIO';
           caption.append(heading, detail);
           slide.append(windowPanel, caption);
           showcase.appendChild(slide);
@@ -926,7 +923,7 @@
           }, 1700);
           count.textContent = String(active + 1).padStart(2,'0') + ' / ' + String(slides.length).padStart(2,'0');
         };
-        const restart = () => { clearInterval(timer); timer = setInterval(() => show(active + 1, 1), 3600); };
+        const restart = () => { clearInterval(timer); timer = setInterval(() => show(active + 1, 1), 5200); };
         next?.addEventListener('click', () => { show(active + 1, 1); restart(); });
         prev?.addEventListener('click', () => { show(active - 1, -1); restart(); });
         showcase.addEventListener('mouseenter', () => clearInterval(timer));
