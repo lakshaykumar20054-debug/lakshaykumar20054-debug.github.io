@@ -2744,3 +2744,33 @@ html body .hero-profile-scene .hero-profile-graph{
   html body .hero-profile-scene .hero-glass-profile,
   html body .hero-profile-scene .hero-glass-profile:after{animation:none!important}
 }
+
+
+/* NAVBAR MONOGRAM — TWO-SIDED 360 DEGREE ROTATION */
+html body .nav-logo-3d{
+  position:relative;display:inline-block;flex:0 0 40px;width:40px;height:40px;
+  perspective:700px;transform-style:preserve-3d;
+  animation:navLogoRotate360 7s linear infinite;
+  will-change:transform;
+}
+html body .nav-logo-face{
+  position:absolute;inset:0;display:flex;align-items:center;justify-content:center;
+  border:1px solid rgba(125,211,252,.72);border-radius:50%;
+  background:linear-gradient(145deg,rgba(22,66,105,.98),rgba(5,24,44,.98));
+  color:#bfeaff;font-size:14px;font-weight:900;letter-spacing:-.06em;
+  box-shadow:0 0 16px rgba(56,189,248,.2),inset 0 1px 0 rgba(255,255,255,.16);
+  -webkit-backface-visibility:hidden;backface-visibility:hidden;
+}
+html body .nav-logo-front{transform:rotateY(0deg) translateZ(1px)}
+html body .nav-logo-back{
+  transform:rotateY(180deg) translateZ(1px);
+  background:linear-gradient(145deg,rgba(29,79,125,.98),rgba(7,30,54,.98));
+  border-color:rgba(96,165,250,.8);color:#e4f5ff;
+}
+@keyframes navLogoRotate360{
+  from{transform:rotateY(0deg)}
+  to{transform:rotateY(360deg)}
+}
+@media(prefers-reduced-motion:reduce){
+  html body .nav-logo-3d{animation:none!important}
+}
