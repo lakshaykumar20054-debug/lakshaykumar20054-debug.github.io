@@ -2955,3 +2955,13 @@ html body .hero-profile-monogram{
 @media (prefers-reduced-motion:reduce){
   html body .hero-profile-monogram{animation:none;will-change:auto}
 }
+
+
+/* Education LK badge: four fast-moving academic orbit satellites */
+.education-mark-ring{animation:educationOrbit 5s linear infinite}
+.education-orbit-badge{position:absolute;display:grid;place-items:center;min-width:27px;height:19px;padding:0 5px;border:1px solid rgba(112,218,255,.55);border-radius:999px;background:linear-gradient(135deg,rgba(9,35,61,.98),rgba(13,68,94,.94));color:#bff5ff;font-size:6px;font-weight:900;letter-spacing:.07em;line-height:1;box-shadow:0 0 12px rgba(34,211,238,.28),inset 0 1px rgba(255,255,255,.12);white-space:nowrap}
+.education-orbit-badge-top{top:-9px;left:50%;transform:translateX(-50%)}
+.education-orbit-badge-right{right:-17px;top:50%;transform:translateY(-50%)}
+.education-orbit-badge-bottom{bottom:-9px;left:50%;transform:translateX(-50%)}
+.education-orbit-badge-left{left:-24px;top:50%;transform:translateY(-50%)}
+@media(prefers-reduced-motion:reduce){.education-mark-ring{animation:none}}
