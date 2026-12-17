@@ -2940,3 +2940,18 @@ html body .nav-logo-back{
 .contact-message h2{max-width:470px}
 @media(max-width:760px){.contact-message .contact-orbit{top:72px;right:0;width:104px;height:104px;opacity:.28}.contact-message h2{max-width:100%;padding-right:0}}
 @media(max-width:440px){.contact-message .contact-orbit{top:82px;right:-8px;width:86px;height:86px;opacity:.20}}
+
+
+/* Hero LK identity logo: slow, continuous 360-degree rotation */
+html body .hero-profile-monogram{
+  transform-origin:center;
+  animation:heroLogoSlowSpin 24s linear infinite;
+  will-change:transform;
+}
+@keyframes heroLogoSlowSpin{
+  from{transform:rotate(0deg)}
+  to{transform:rotate(360deg)}
+}
+@media (prefers-reduced-motion:reduce){
+  html body .hero-profile-monogram{animation:none;will-change:auto}
+}
