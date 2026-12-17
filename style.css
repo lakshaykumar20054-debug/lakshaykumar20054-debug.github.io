@@ -451,59 +451,7 @@ body {
   }
   @media(prefers-reduced-motion:reduce){.banking-card-slide{transition:none}}
 
-        /* Midnight Plum + Electric Violet theme refresh */
-        :root {
-            --border-soft: rgba(196, 181, 253, .16);
-            --border-highlight: rgba(167, 139, 250, .48);
-            --border-glow: rgba(167, 139, 250, .14);
-        }
-        body { background: #15111f !important; color: #f5f0ff !important; }
-        .blob { background: #9b7cff !important; opacity: .20 !important; }
-        .hero-stage {
-            background:
-              radial-gradient(ellipse at 12% 50%, rgba(167,139,250,.19), transparent 35%),
-              radial-gradient(ellipse at 88% 40%, rgba(216,180,254,.13), transparent 32%),
-              linear-gradient(115deg,#171020 0%,#241832 52%,#120e1b 100%) !important;
-        }
-        .hero-glow-left { background:#a78bfa !important; }
-        .hero-glow-right { background:#c084fc !important; }
-        .hero-orbit { border-color:rgba(196,181,253,.18) !important; }
-        .hero-avatar {
-            background:radial-gradient(circle at 50% 35%,#493265,#20162f 68%) !important;
-            border-color:#c4b5fd !important;
-            box-shadow:0 0 0 8px rgba(167,139,250,.08),0 0 38px rgba(167,139,250,.28),inset 0 0 30px rgba(196,181,253,.12) !important;
-            color:#e9ddff !important;
-        }
-        .avatar-orbit-dot { background:#d8b4fe !important; box-shadow:0 0 18px #d8b4fe !important; }
-        .avatar-caption { border-color:rgba(196,181,253,.32) !important; background:#21172f !important; color:#e9ddff !important; }
-        .hero-cyan-title { color:#c4b5fd !important; text-shadow:0 0 24px rgba(167,139,250,.24) !important; }
-        .gradient-text { background-image:linear-gradient(110deg,#e9d5ff 0%,#a78bfa 52%,#d8b4fe 100%) !important; }
-        .hero-primary-btn { background:linear-gradient(100deg,#c4b5fd,#a78bfa) !important; color:#1b1228 !important; box-shadow:0 0 24px rgba(167,139,250,.24) !important; }
-        .hero-primary-btn:hover { box-shadow:0 8px 30px rgba(167,139,250,.34) !important; }
-        .hero-outline-btn { border-color:rgba(196,181,253,.58) !important; color:#f5f0ff !important; background:rgba(39,26,55,.55) !important; }
-        .hero-outline-btn:hover { background:rgba(167,139,250,.14) !important; }
-        .hero-tools-strip { border-top-color:rgba(196,181,253,.18) !important; }
-        .hero-tools-strip span { color:#d8c9ef !important; }
-        .hero-tools-strip .tool-excel,.hero-tools-strip .tool-sql,.hero-tools-strip .tool-python,.hero-tools-strip .tool-powerbi,.hero-tools-strip .tool-tableau,.hero-tools-strip .tool-stats { color:#c4b5fd !important; }
-        .glass-card { background:linear-gradient(145deg,rgba(38,27,53,.94),rgba(27,19,39,.97)) !important; border-color:rgba(196,181,253,.17) !important; }
-        .glass-card:hover { border-color:rgba(196,181,253,.52) !important; box-shadow:0 14px 34px rgba(0,0,0,.26),0 0 25px rgba(167,139,250,.13) !important; }
-        .toolkit-card { background:linear-gradient(145deg,rgba(45,32,62,.97),rgba(27,20,41,.96)) !important; --tool-accent:#c4b5fd; --tool-border:rgba(196,181,253,.4); --tool-shadow:rgba(167,139,250,.18); --tool-glow:rgba(167,139,250,.24); --tool-icon-bg:rgba(167,139,250,.12); }
-        .toolkit-card::before { background:#c4b5fd !important; }
-        .toolkit-icon { color:#d8b4fe !important; border-color:rgba(196,181,253,.4) !important; background:rgba(167,139,250,.12) !important; }
-        .skill-pill { border-color:rgba(196,181,253,.18) !important; background:rgba(196,181,253,.07) !important; color:#eee7fa !important; }
-        .skill-pill::before { background:var(--pill-accent,#c4b5fd) !important; box-shadow:0 0 9px var(--pill-accent,#c4b5fd) !important; }
-        .filter-btn:hover { border-color:rgba(196,181,253,.55) !important; }
-        .filter-btn.active { background:rgba(167,139,250,.17) !important; color:#e9ddff !important; border-color:rgba(196,181,253,.52) !important; box-shadow:0 0 18px rgba(167,139,250,.12) !important; }
-        a:focus-visible,button:focus-visible { outline-color:rgba(196,181,253,.85) !important; }
-        #contact .glass-card { background:linear-gradient(135deg,rgba(43,30,60,.98),rgba(25,18,38,.98)) !important; border-color:rgba(196,181,253,.38) !important; }
-        [class*="text-green-"],[class*="text-emerald-"],[class*="text-lime-"],
-        [class~="text-accentAmber"],[class~="text-accentPurple"],[class~="text-accentPink"],[class~="text-accentBlue"],[class~="text-accentCyan"] { color:#c4b5fd !important; }
-        [class*="bg-green-"],[class*="bg-emerald-"],[class*="bg-lime-"],
-        [class~="bg-accentAmber/15"],[class~="bg-accentPurple/15"],[class~="bg-accentPink/15"],[class~="bg-accentBlue/15"],[class~="bg-accentCyan/15"] { background-color:rgba(167,139,250,.13) !important; }
-        [class*="border-green-"],[class*="border-emerald-"],[class*="border-lime-"] { border-color:rgba(196,181,253,.34) !important; }
-        #projects article { background-color:rgba(31,22,45,.97) !important; }
-
-.hero-stage{overflow:hidden;isolation:isolate}
+        .hero-stage{overflow:hidden;isolation:isolate}
       .hero-avatar-wrap{width:250px!important;height:280px!important;animation:heroFloat 6s ease-in-out infinite}
       .hero-flip-scene{width:250px!important;height:270px!important;transform-style:preserve-3d}
       .hero-flip-card{will-change:transform;transform-style:preserve-3d}
