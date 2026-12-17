@@ -892,10 +892,8 @@
             windowPanel.appendChild(fallback);
           }
 
-          const foot = document.createElement('div');
-          foot.className = 'project-window-foot';
-          foot.textContent = category;
-          windowPanel.appendChild(foot);
+          // Keep one clean cinematic project title below the preview.
+          // The category is already shown in the window header, so do not repeat it in the footer.
           const caption = document.createElement('div');
           caption.className = 'project-slide-caption';
           const heading = document.createElement('b');
