@@ -2766,8 +2766,8 @@ html body .nav-logo-3d{
   transform-style:preserve-3d!important;
   -webkit-transform-style:preserve-3d!important;
   transform-origin:center center!important;
-  animation:navLogoRotate360 7s linear infinite!important;
-  -webkit-animation:navLogoRotate360 7s linear infinite!important;
+  animation:navLogoRotate360 2s linear infinite!important;
+  -webkit-animation:navLogoRotate360 2s linear infinite!important;
   will-change:transform!important;
 }
 html body .nav-logo-face{
