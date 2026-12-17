@@ -2103,3 +2103,168 @@ html body .hero-project-stage .project-slide-caption{
 .profile-graph-area{fill:url(#profileGraphFill)}
 .profile-graph-line{fill:none;stroke:#83bdff;stroke-width:2.5;stroke-linecap:round;stroke-linejoin:round;filter:drop-shadow(0 0 4px rgba(104,174,255,.55))}
 .profile-graph-point{fill:#d9ecff;stroke:#6baeff;stroke-width:1.5}
+
+
+/* =========================================================
+   OBSIDIAN & EMERALD — unified portfolio design system
+   Preserves existing structure, responsive layout and scripts.
+   ========================================================= */
+:root{
+  color-scheme:dark;
+  --obsidian:#080b0a;
+  --charcoal:#101714;
+  --charcoal-soft:#141d18;
+  --emerald:#00c878;
+  --emerald-deep:#00a86b;
+  --emerald-soft:rgba(0,200,120,.12);
+  --emerald-line:rgba(0,200,120,.28);
+  --text-main:#f2f7f4;
+  --text-muted:#a5b5ac;
+  --border-soft:rgba(164,190,174,.14);
+  --border-strong:rgba(0,200,120,.32);
+}
+html{scroll-behavior:smooth;scroll-padding-top:88px}
+body{
+  background:
+    radial-gradient(ellipse at 12% 5%,rgba(0,168,107,.075),transparent 34%),
+    radial-gradient(ellipse at 88% 48%,rgba(0,200,120,.045),transparent 30%),
+    var(--obsidian)!important;
+  color:var(--text-main)!important;
+}
+body .blob{display:none!important}
+nav{
+  background:rgba(8,11,10,.92)!important;
+  border-bottom:1px solid var(--border-soft)!important;
+  box-shadow:0 8px 30px rgba(0,0,0,.24)!important;
+}
+nav a,nav span{transition:color .22s ease,border-color .22s ease,background .22s ease}
+nav a:hover{color:var(--emerald)!important}
+nav a[href="#contact"]{
+  border-color:var(--border-strong)!important;
+  background:var(--emerald-soft)!important;
+  color:#8af0bf!important;
+}
+nav a[href="#contact"]:hover{background:var(--emerald)!important;color:#04120b!important}
+.hero-stage{
+  background:
+    radial-gradient(ellipse at 12% 42%,rgba(0,200,120,.11),transparent 38%),
+    radial-gradient(ellipse at 88% 18%,rgba(0,168,107,.08),transparent 34%),
+    linear-gradient(180deg,#0a100d 0%,#080b0a 100%)!important;
+  border-color:var(--border-soft)!important;
+}
+.hero-stage:after{background:linear-gradient(90deg,transparent,rgba(0,200,120,.22),transparent)!important}
+.hero-cyan-title,.hero-profile-identity div span,.hero-profile-status{color:var(--emerald)!important}
+.hero-profile-status{background:var(--emerald)!important;box-shadow:0 0 12px rgba(0,200,120,.7)!important}
+.hero-glass-profile{
+  background:linear-gradient(145deg,rgba(19,35,27,.97),rgba(8,17,12,.98) 65%,rgba(11,29,20,.96))!important;
+  border-color:rgba(0,200,120,.34)!important;
+  box-shadow:0 24px 65px rgba(0,0,0,.38),0 0 34px rgba(0,200,120,.09),inset 0 1px 0 rgba(255,255,255,.06)!important;
+}
+.hero-profile-mark,.hero-profile-monogram{
+  border-color:rgba(0,200,120,.4)!important;
+  background:rgba(0,200,120,.12)!important;
+  color:#baf5d5!important;
+}
+.hero-profile-identity strong,.hero-profile-foot b{color:#f2f7f4!important}
+.hero-profile-chart-head,.hero-profile-foot{color:#a5b5ac!important}
+.profile-graph-line{stroke:#00c878!important;filter:drop-shadow(0 0 4px rgba(0,200,120,.5))!important}
+.profile-graph-point{fill:#d9ffea!important;stroke:#00c878!important}
+.hero-profile-skills span{border-color:rgba(0,200,120,.2)!important;background:rgba(0,200,120,.08)!important;color:#bcebd1!important}
+.hero-project-stage .project-flip-shell{
+  background:linear-gradient(160deg,rgba(16,30,22,.82),rgba(6,13,9,.96))!important;
+  border-color:rgba(0,200,120,.25)!important;
+  box-shadow:0 22px 55px rgba(0,0,0,.32),inset 0 0 24px rgba(0,200,120,.035)!important;
+}
+.project-showcase-controls button{
+  background:#101b14!important;border-color:rgba(0,200,120,.35)!important;color:#e8fff1!important
+}
+.project-showcase-controls button:hover{background:#153b28!important}
+.hero-primary-btn{
+  background:linear-gradient(135deg,#00c878,#00a86b)!important;
+  color:#04120b!important;border:1px solid rgba(0,200,120,.65)!important;
+  box-shadow:0 10px 28px rgba(0,200,120,.16)!important;
+}
+.hero-outline-btn{border-color:rgba(0,200,120,.4)!important;color:#b9f2d2!important;background:rgba(0,200,120,.045)!important}
+.hero-outline-btn:hover{background:rgba(0,200,120,.13)!important;border-color:var(--emerald)!important}
+.hero-tools-strip{border-color:var(--border-soft)!important;background:rgba(16,23,20,.58)!important}
+.hero-tools-strip span b{color:var(--emerald)!important}
+section[id],footer[id]{position:relative}
+section[id]{padding-top:clamp(3.25rem,6vw,5rem)!important;padding-bottom:clamp(3.25rem,6vw,5rem)!important}
+#contact{padding-top:2.5rem!important;padding-bottom:4rem!important}
+section[id] h2,footer[id] h2{color:var(--text-main)!important;letter-spacing:-.025em}
+section[id] p,footer[id] p{color:var(--text-muted)}
+section[id] [class*="text-accent"],footer[id] [class*="text-accent"]{color:var(--emerald)!important}
+.glass-card,.toolkit-card,.project-category-panel,.project-card{
+  background:linear-gradient(145deg,rgba(17,27,21,.96),rgba(12,19,15,.97))!important;
+  border-color:var(--border-soft)!important;
+  box-shadow:0 14px 38px rgba(0,0,0,.2),inset 0 1px 0 rgba(255,255,255,.025)!important;
+}
+.glass-card:hover,.toolkit-card:hover,.project-card:hover{
+  border-color:rgba(0,200,120,.42)!important;
+  box-shadow:0 18px 42px rgba(0,0,0,.28),0 0 25px rgba(0,200,120,.075)!important;
+}
+.toolkit-card:before{background:linear-gradient(90deg,#00a86b,#00d98a)!important}
+.toolkit-card:after{background:#00c878!important;opacity:.13!important}
+.toolkit-icon{
+  color:#69e5a6!important;background:rgba(0,200,120,.1)!important;
+  border-color:rgba(0,200,120,.28)!important
+}
+.toolkit-count{color:#9db5a7!important;background:rgba(0,200,120,.06)!important;border-color:var(--border-soft)!important}
+.skill-pill{
+  color:#dcebe2!important;background:rgba(0,200,120,.055)!important;
+  border-color:rgba(0,200,120,.18)!important
+}
+.skill-pill [class*="text-"]{color:#8ce7b5!important}
+.skill-card,[style*="--tool-accent"],[style*="--pill-accent"]{
+  --tool-accent:#00c878!important;
+  --tool-glow:#00a86b!important;
+  --tool-icon-bg:rgba(0,200,120,.10)!important;
+  --tool-border:rgba(0,200,120,.28)!important;
+  --tool-shadow:rgba(0,200,120,.10)!important;
+  --pill-accent:#00c878!important;
+}
+.filter-btn,.project-filter-btn{
+  color:#c6d7cc!important;background:rgba(255,255,255,.035)!important;
+  border:1px solid var(--border-soft)!important;border-radius:999px!important;
+  transition:all .22s ease!important
+}
+.filter-btn.active,.filter-btn:hover,.project-filter-btn[aria-pressed="true"],.project-filter-btn:hover{
+  color:#04120b!important;background:var(--emerald)!important;
+  border-color:var(--emerald)!important
+}
+#projects .project-card{
+  background:linear-gradient(155deg,#121d16,#0d1510)!important;
+  border-color:rgba(0,200,120,.18)!important;
+}
+#projects .project-card:hover{border-color:rgba(0,200,120,.48)!important}
+#projects .project-card [class*="bg-[#071522]"]{background:#0b1510!important}
+#projects .project-window,.hero-project-window{
+  background:linear-gradient(145deg,#17251b,#0c1510)!important;
+  border-color:rgba(0,200,120,.22)!important
+}
+#projects .project-card a,#projects .project-card button{transition:all .2s ease}
+#education .glass-card{background:linear-gradient(145deg,#121d16,#0d1510)!important}
+#contact .glass-card{
+  background:
+    radial-gradient(ellipse at 50% 0%,rgba(0,200,120,.12),transparent 58%),
+    linear-gradient(145deg,#121d16,#0c130f)!important;
+  border-color:rgba(0,200,120,.3)!important;
+}
+#contact .glass-card>div:first-child{background:linear-gradient(90deg,rgba(0,200,120,.08),rgba(0,168,107,.04))!important}
+#contact a{transition:transform .2s ease,background .2s ease,border-color .2s ease!important}
+#contact a:hover{transform:translateY(-2px)}
+#contact a[href^="mailto:"]{background:var(--emerald)!important;color:#04120b!important}
+#contact a[href^="tel:"],#contact a[href*="github.com"]{
+  background:rgba(0,200,120,.07)!important;color:#c6f5d9!important;border-color:rgba(0,200,120,.28)!important
+}
+a:focus-visible,button:focus-visible{outline:2px solid rgba(0,200,120,.8)!important;outline-offset:3px}
+::selection{background:rgba(0,200,120,.32);color:#f4fff8}
+@media(max-width:640px){
+  section[id]{padding-top:3rem!important;padding-bottom:3rem!important}
+  #contact{padding-top:1.5rem!important;padding-bottom:3rem!important}
+  .hero-stage .relative.z-10{padding-top:2.5rem!important;padding-bottom:2rem!important}
+}
+@media(prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  *,*:before,*:after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}
+}
