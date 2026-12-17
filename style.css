@@ -2803,3 +2803,98 @@ html body .nav-logo-back{
   from{-webkit-transform:rotateY(0deg)}
   to{-webkit-transform:rotateY(360deg)}
 }
+
+
+/* EDUCATION SHOWCASE — cinematic academic timeline */
+.education-showcase{position:relative;isolation:isolate;overflow:hidden}
+.education-showcase:before{content:"";position:absolute;z-index:-1;top:4%;left:-12%;width:420px;height:420px;border-radius:50%;background:radial-gradient(circle,rgba(40,137,220,.13),transparent 68%);pointer-events:none}
+.education-showcase:after{content:"";position:absolute;z-index:-1;right:-12%;bottom:0;width:420px;height:420px;border-radius:50%;background:radial-gradient(circle,rgba(34,211,238,.09),transparent 70%);pointer-events:none}
+.education-heading{display:flex;align-items:center;justify-content:space-between;gap:28px;margin-bottom:32px}
+.education-eyebrow,.education-kicker{display:flex;align-items:center;gap:10px;color:#78c9f5;font-size:10px;font-weight:800;letter-spacing:.22em}
+.education-eyebrow-line{display:inline-block;width:28px;height:1px;background:linear-gradient(90deg,#38bdf8,#22d3ee);box-shadow:0 0 10px #38bdf8}
+.education-main-title{margin-top:14px;color:#f4f8ff;font-family:'Space Grotesk',sans-serif;font-size:clamp(2.2rem,5vw,3.65rem);font-weight:700;line-height:1.06;letter-spacing:-.055em}
+.education-main-title span{background:linear-gradient(100deg,#8bc9ff 0%,#48d9e9 55%,#a5c8ff 100%);-webkit-background-clip:text;background-clip:text;color:transparent}
+.education-intro{margin-top:15px;max-width:560px;color:#9aacc2;font-size:14px;line-height:1.8}
+.education-heading-mark{position:relative;display:flex;flex-direction:column;align-items:center;justify-content:center;flex:0 0 146px;height:146px;border:1px solid rgba(112,190,242,.22);border-radius:50%;background:radial-gradient(circle,rgba(30,95,145,.28),rgba(7,21,40,.12) 66%,transparent 68%)}
+.education-mark-ring{position:absolute;inset:9px;border:1px dashed rgba(113,201,247,.42);border-radius:50%;animation:educationOrbit 24s linear infinite}
+.education-mark-ring:before{content:"";position:absolute;top:10px;left:23px;width:6px;height:6px;border-radius:50%;background:#67e8f9;box-shadow:0 0 12px #67e8f9}
+.education-mark-core{display:grid;place-items:center;width:62px;height:62px;border:1px solid rgba(127,202,255,.55);border-radius:18px;background:linear-gradient(145deg,#163b5e,#07172b);color:#e4f6ff;font-size:23px;font-weight:800;letter-spacing:-.08em;box-shadow:0 0 28px rgba(56,189,248,.18),inset 0 1px rgba(255,255,255,.15)}
+.education-mark-caption{margin-top:10px;color:#7895b2;font-size:7px;font-weight:800;letter-spacing:.2em}
+.education-overview{display:flex;align-items:center;gap:clamp(16px,4vw,42px);padding:18px 24px;margin-bottom:38px;border:1px solid rgba(119,183,230,.17);border-radius:16px;background:linear-gradient(105deg,rgba(15,39,65,.78),rgba(8,22,41,.65));box-shadow:inset 0 1px rgba(255,255,255,.035),0 16px 36px rgba(0,0,0,.13)}
+.education-overview-item{display:flex;align-items:center;gap:12px;min-width:0}
+.education-overview-item strong{color:#8edaff;font-family:'Space Grotesk',sans-serif;font-size:23px;line-height:1;font-weight:700}
+.education-overview-item span{max-width:110px;color:#9aacc2;font-size:10px;line-height:1.4;letter-spacing:.04em}
+.education-overview-divider{width:1px;height:30px;background:rgba(148,190,225,.2)}
+.education-layout{display:grid;grid-template-columns:minmax(0,1.12fr) minmax(0,.88fr);gap:26px;align-items:start}
+.education-section-heading{display:flex;align-items:center;justify-content:space-between;margin-bottom:19px}
+.education-kicker{font-size:9px;letter-spacing:.18em;color:#72c9ef}
+.education-section-heading h3{margin-top:7px;color:#f0f6ff;font-family:'Space Grotesk',sans-serif;font-size:25px;font-weight:700;letter-spacing:-.035em}
+.education-section-symbol{display:grid;place-items:center;width:35px;height:35px;border:1px solid rgba(104,188,238,.25);border-radius:11px;color:#8dd9ff;background:rgba(26,74,111,.22);font-size:19px}
+.education-timeline{position:relative;padding-left:21px}
+.education-timeline:before{content:"";position:absolute;left:6px;top:14px;bottom:22px;width:1px;background:linear-gradient(180deg,rgba(78,190,242,.8),rgba(71,141,201,.28) 72%,transparent)}
+.education-entry{position:relative;margin-bottom:14px}
+.education-timeline-node{position:absolute;left:-21px;top:24px;display:grid;place-items:center;width:13px;height:13px;border:1px solid rgba(111,205,247,.7);border-radius:50%;background:#07172a;box-shadow:0 0 0 4px rgba(58,150,207,.08)}
+.education-timeline-node span{width:4px;height:4px;border-radius:50%;background:#83d8ff}
+.education-entry-current .education-timeline-node{border-color:#5de2ed;box-shadow:0 0 0 5px rgba(45,208,225,.1),0 0 18px rgba(45,208,225,.38)}
+.education-entry-current .education-timeline-node span{background:#5de2ed;box-shadow:0 0 8px #5de2ed}
+.education-entry-card{position:relative;overflow:hidden;padding:18px 19px 14px;border:1px solid rgba(107,177,225,.19);border-radius:15px;background:linear-gradient(130deg,rgba(16,43,70,.88),rgba(7,22,41,.94));box-shadow:0 12px 28px rgba(0,0,0,.13),inset 0 1px rgba(255,255,255,.035);transition:transform .28s ease,border-color .28s ease,box-shadow .28s ease}
+.education-entry-card:before{content:"";position:absolute;inset:0 auto 0 0;width:2px;background:linear-gradient(180deg,#62d7f5,#397bc2);opacity:.65}
+.education-entry-card:hover{transform:translateY(-4px);border-color:rgba(104,202,246,.48);box-shadow:0 18px 36px rgba(0,0,0,.22),0 0 24px rgba(49,157,220,.09)}
+.education-entry-current .education-entry-card{border-color:rgba(76,204,222,.38);background:linear-gradient(120deg,rgba(14,55,78,.96),rgba(7,24,44,.97) 76%);box-shadow:0 16px 38px rgba(0,0,0,.2),0 0 30px rgba(34,211,238,.08),inset 0 1px rgba(255,255,255,.07)}
+.education-entry-top,.education-entry-main,.education-entry-foot{display:flex;align-items:center;justify-content:space-between;gap:12px}
+.education-entry-type{color:#7da9ca;font-size:8px;font-weight:800;letter-spacing:.17em}
+.education-status{display:inline-flex;align-items:center;gap:6px;padding:5px 8px;border:1px solid rgba(63,218,204,.24);border-radius:30px;background:rgba(28,179,165,.09);color:#6ce5d7;font-size:8px;font-weight:800;letter-spacing:.08em}
+.education-status i{width:5px;height:5px;border-radius:50%;background:#65e8d8;box-shadow:0 0 8px #65e8d8}
+.education-entry-main{align-items:flex-start;margin-top:13px}
+.education-entry-main h4{color:#f0f6ff;font-size:16px;font-weight:750;letter-spacing:-.02em}
+.education-degree{margin-top:5px;color:#9eb1c6;font-size:11px}
+.education-year{flex-shrink:0;color:#91d7ff;font-family:'Space Grotesk',sans-serif;font-size:15px;font-weight:700;white-space:nowrap}
+.education-year small{color:#7c9ab8;font-size:11px}
+.education-entry-foot{margin-top:14px;padding-top:10px;border-top:1px solid rgba(145,181,211,.12);color:#7894af;font-size:9px;letter-spacing:.04em}
+.education-entry-arrow{color:#78d7f5;font-size:15px}
+.education-result{padding:5px 8px;border:1px solid rgba(104,190,239,.2);border-radius:7px;background:rgba(44,126,179,.1);color:#86b8d8;font-size:8px;font-weight:800;letter-spacing:.1em}
+.education-result strong{margin-left:4px;color:#c8edff;font-size:11px}
+.education-entry-school .education-entry-main{margin-top:10px}
+.education-entry-school .education-entry-card{padding-top:15px;padding-bottom:15px}
+.education-side-column{display:grid;gap:22px}
+.education-credentials-panel,.education-highlights-panel{padding:21px;border:1px solid rgba(107,177,225,.17);border-radius:17px;background:linear-gradient(145deg,rgba(12,34,57,.85),rgba(6,19,36,.92));box-shadow:0 15px 34px rgba(0,0,0,.15),inset 0 1px rgba(255,255,255,.035)}
+.education-cert-list{display:grid;gap:9px}
+.education-cert-item{display:flex;align-items:center;gap:11px;padding:11px 10px;border:1px solid rgba(126,177,213,.12);border-radius:11px;background:rgba(15,39,62,.48);transition:background .25s ease,border-color .25s ease,transform .25s ease}
+.education-cert-item:hover{transform:translateX(3px);border-color:rgba(105,196,239,.35);background:rgba(22,57,84,.65)}
+.education-cert-icon{display:grid;place-items:center;flex:0 0 35px;width:35px;height:35px;border:1px solid rgba(103,192,235,.25);border-radius:10px;background:linear-gradient(145deg,rgba(38,111,157,.35),rgba(12,37,62,.55));color:#9cddfa;font-size:10px;font-weight:900;letter-spacing:-.04em}
+.education-cert-item h4{color:#e7f1fc;font-size:11px;font-weight:700;line-height:1.4}
+.education-cert-item p{margin-top:3px;color:#8da5bd;font-size:9px}
+.education-cert-year{margin-left:auto;color:#7dc9ee;font-size:8px;font-weight:800;letter-spacing:.1em;white-space:nowrap}
+.education-highlights-panel{background:linear-gradient(145deg,rgba(12,37,61,.82),rgba(7,20,38,.94))}
+.education-highlight-item{display:flex;align-items:flex-start;gap:12px;padding:12px 0}
+.education-highlight-item+.education-highlight-item{border-top:1px solid rgba(140,180,211,.13)}
+.education-highlight-icon{display:grid;place-items:center;flex:0 0 29px;width:29px;height:29px;border:1px solid rgba(103,190,235,.25);border-radius:9px;color:#8edbfa;font-size:9px;font-weight:800}
+.education-highlight-item h4{color:#e6f1fc;font-size:11px;font-weight:700;line-height:1.5}
+.education-highlight-item p{margin-top:5px;color:#91a8bf;font-size:10px;line-height:1.65}
+@keyframes educationOrbit{to{transform:rotate(360deg)}}
+@media(max-width:760px){
+ .education-heading{align-items:flex-start}
+ .education-heading-mark{flex-basis:94px;height:94px;margin-top:12px}
+ .education-mark-core{width:46px;height:46px;border-radius:14px;font-size:18px}
+ .education-mark-caption{font-size:6px}
+ .education-overview{gap:12px;padding:15px 13px;justify-content:space-between}
+ .education-overview-item{display:grid;gap:5px}
+ .education-overview-item strong{font-size:19px}
+ .education-overview-item span{font-size:8px}
+ .education-layout{grid-template-columns:1fr;gap:24px}
+}
+@media(max-width:440px){
+ .education-heading-mark{flex-basis:72px;height:72px}
+ .education-mark-core{width:37px;height:37px;font-size:15px}
+ .education-mark-caption{display:none}
+ .education-overview-divider{height:26px}
+ .education-entry-card{padding:15px 13px 12px}
+ .education-entry-main h4{font-size:14px}
+ .education-year{font-size:13px}
+ .education-status{font-size:7px}
+ .education-credentials-panel,.education-highlights-panel{padding:16px}
+}
+@media(prefers-reduced-motion:reduce){
+ .education-mark-ring{animation:none!important}
+ .education-entry-card,.education-cert-item{transition:none!important}
+}
