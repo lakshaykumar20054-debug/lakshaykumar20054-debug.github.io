@@ -2746,31 +2746,60 @@ html body .hero-profile-scene .hero-profile-graph{
 }
 
 
-/* NAVBAR MONOGRAM — TWO-SIDED 360 DEGREE ROTATION */
+/* NAVBAR MONOGRAM — FIXED PERSPECTIVE + RELIABLE 360 DEGREE ROTATION */
+html body .nav-logo-stage{
+  display:inline-block!important;
+  position:relative!important;
+  flex:0 0 40px!important;
+  width:40px!important;
+  height:40px!important;
+  perspective:900px!important;
+  -webkit-perspective:900px!important;
+  transform-style:preserve-3d!important;
+}
 html body .nav-logo-3d{
-  position:relative;display:inline-block;flex:0 0 40px;width:40px;height:40px;
-  perspective:700px;transform-style:preserve-3d;
-  animation:navLogoRotate360 7s linear infinite;
-  will-change:transform;
+  position:absolute!important;
+  inset:0!important;
+  display:block!important;
+  width:40px!important;
+  height:40px!important;
+  transform-style:preserve-3d!important;
+  -webkit-transform-style:preserve-3d!important;
+  transform-origin:center center!important;
+  animation:navLogoRotate360 7s linear infinite!important;
+  -webkit-animation:navLogoRotate360 7s linear infinite!important;
+  will-change:transform!important;
 }
 html body .nav-logo-face{
-  position:absolute;inset:0;display:flex;align-items:center;justify-content:center;
-  border:1px solid rgba(125,211,252,.72);border-radius:50%;
-  background:linear-gradient(145deg,rgba(22,66,105,.98),rgba(5,24,44,.98));
-  color:#bfeaff;font-size:14px;font-weight:900;letter-spacing:-.06em;
-  box-shadow:0 0 16px rgba(56,189,248,.2),inset 0 1px 0 rgba(255,255,255,.16);
-  -webkit-backface-visibility:hidden;backface-visibility:hidden;
+  position:absolute!important;
+  inset:0!important;
+  display:flex!important;
+  align-items:center!important;
+  justify-content:center!important;
+  box-sizing:border-box!important;
+  border:1px solid rgba(125,211,252,.78)!important;
+  border-radius:50%!important;
+  background:linear-gradient(145deg,#164269,#05182c)!important;
+  color:#d9f3ff!important;
+  font-size:14px!important;
+  font-weight:900!important;
+  letter-spacing:-.06em!important;
+  box-shadow:0 0 16px rgba(56,189,248,.24),inset 0 1px 0 rgba(255,255,255,.18)!important;
+  -webkit-backface-visibility:hidden!important;
+  backface-visibility:hidden!important;
 }
-html body .nav-logo-front{transform:rotateY(0deg) translateZ(1px)}
+html body .nav-logo-front{transform:rotateY(0deg) translateZ(1px)!important}
 html body .nav-logo-back{
-  transform:rotateY(180deg) translateZ(1px);
-  background:linear-gradient(145deg,rgba(29,79,125,.98),rgba(7,30,54,.98));
-  border-color:rgba(96,165,250,.8);color:#e4f5ff;
+  transform:rotateY(180deg) translateZ(1px)!important;
+  background:linear-gradient(145deg,#1d4f7d,#071e36)!important;
+  border-color:rgba(96,165,250,.88)!important;
+  color:#e4f5ff!important;
 }
 @keyframes navLogoRotate360{
   from{transform:rotateY(0deg)}
   to{transform:rotateY(360deg)}
 }
-@media(prefers-reduced-motion:reduce){
-  html body .nav-logo-3d{animation:none!important}
+@-webkit-keyframes navLogoRotate360{
+  from{-webkit-transform:rotateY(0deg)}
+  to{-webkit-transform:rotateY(360deg)}
 }
