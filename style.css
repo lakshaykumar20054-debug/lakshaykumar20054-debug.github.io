@@ -2945,10 +2945,10 @@ html body .nav-logo-back{
 /* Hero LK identity logo: slow, continuous 360-degree rotation */
 html body .hero-profile-monogram{
   transform-origin:center;
-  animation:heroLogoSlowSpin 24s linear infinite;
+  animation:heroLogoFastSpin 3s linear infinite;
   will-change:transform;
 }
-@keyframes heroLogoSlowSpin{
+@keyframes heroLogoFastSpin{
   from{transform:rotate(0deg)}
   to{transform:rotate(360deg)}
 }
