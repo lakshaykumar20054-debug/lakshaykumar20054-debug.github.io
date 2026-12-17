@@ -2864,6 +2864,10 @@ html body .nav-logo-back{
 .education-cert-icon{display:grid;place-items:center;flex:0 0 35px;width:35px;height:35px;border:1px solid rgba(103,192,235,.25);border-radius:10px;background:linear-gradient(145deg,rgba(38,111,157,.35),rgba(12,37,62,.55));color:#9cddfa;font-size:10px;font-weight:900;letter-spacing:-.04em}
 .education-cert-item h4{color:#e7f1fc;font-size:11px;font-weight:700;line-height:1.4}
 .education-cert-item p{margin-top:3px;color:#8da5bd;font-size:9px}
+.education-provider-link{color:#8fdcff;text-decoration:none;border-bottom:1px solid rgba(143,220,255,.32);transition:color .2s ease,border-color .2s ease}
+.education-provider-link:hover{color:#d8f5ff;border-color:#d8f5ff}
+.education-provider-link span{display:inline-block;margin-left:2px;font-size:10px}
+
 .education-cert-year{margin-left:auto;color:#7dc9ee;font-size:8px;font-weight:800;letter-spacing:.1em;white-space:nowrap}
 .education-highlights-panel{background:linear-gradient(145deg,rgba(12,37,61,.82),rgba(7,20,38,.94))}
 .education-highlight-item{display:flex;align-items:flex-start;gap:12px;padding:12px 0}
