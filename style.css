@@ -3682,12 +3682,12 @@ html body .hero-cinematic{
 }
 
 
-/* Slightly raise the four technology badges around the LK hologram */
+/* Raise the four technology badges a little further around the LK hologram */
 .hero-lk-skill-orbit{
-  inset:4% 9% 14%!important;
+  inset:1% 9% 17%!important;
 }
 @media(max-width:700px){
-  .hero-lk-skill-orbit{inset:5% 10% 15%!important}
+  .hero-lk-skill-orbit{inset:2% 10% 18%!important}
 }
 
 
