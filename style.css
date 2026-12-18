@@ -3102,3 +3102,11 @@ html body .hero-cinematic{min-height:690px;background:radial-gradient(ellipse at
 .hero-lk-excel{top:50%;left:0;transform:translate(-50%,-50%)}
 .hero-lk-powerbi{top:100%;left:50%;transform:translate(-50%,-50%)}
 @media(max-width:700px){.hero-lk-skill-orbit{inset:16%}.hero-lk-skill-orbit .hero-lk-skill{width:48px;height:48px;font-size:13px}}
+
+/* Tighten the full badge orbit around the LK core so nothing drifts outward */
+.hero-lk-skill-orbit{inset:27%!important}
+.hero-lk-skill-orbit .hero-lk-skill{width:58px;height:58px}
+@media(max-width:700px){
+  .hero-lk-skill-orbit{inset:25%!important}
+  .hero-lk-skill-orbit .hero-lk-skill{width:46px;height:46px;font-size:12px}
+}
