@@ -3680,3 +3680,12 @@ html body .hero-cinematic{
  .hero-cinematic-role{justify-content:center;font-size:16px!important;letter-spacing:.24em!important}
  .hero-cinematic-name:after{left:50%;transform:translateX(-50%);width:36%}
 }
+
+
+/* Slightly raise the four technology badges around the LK hologram */
+.hero-lk-skill-orbit{
+  inset:4% 9% 14%!important;
+}
+@media(max-width:700px){
+  .hero-lk-skill-orbit{inset:5% 10% 15%!important}
+}
