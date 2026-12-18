@@ -3154,3 +3154,35 @@ html body .hero-cinematic{min-height:690px;background:radial-gradient(ellipse at
 .experience-card .rounded-full:hover,.experience-card .rounded-md:hover{transform:translateY(-2px);border-color:rgba(64,220,232,.55)}
 @media(max-width:700px){.experience-section{padding-top:52px!important;padding-bottom:52px!important}.experience-heading{align-items:flex-start;margin-bottom:25px}.experience-heading-mark{min-width:78px;padding:10px}.experience-heading-mark strong{font-size:29px}.experience-heading-mark span{font-size:6px}.experience-lead{font-size:13px}.experience-card{padding:20px!important;border-radius:17px!important}.experience-card ul{grid-template-columns:1fr}.experience-card .inline-flex.items-center.gap-2.px-3.py-1{white-space:normal;line-height:1.5}}
 @media(prefers-reduced-motion:reduce){.experience-card,.experience-card ul li{transition:none!important}}
+
+/* === Premium interactive button system: smooth, crisp and accessible === */
+:root{--btn-cyan:#55e7f2;--btn-teal:#55f0d0;--btn-ink:#041522}
+header nav a{position:relative;isolation:isolate;padding:10px 13px;border-radius:12px;color:#b7cce0;font-weight:700;transition:color .28s ease,background .28s ease,transform .28s cubic-bezier(.2,.8,.2,1),box-shadow .28s ease}
+header nav a:before{content:"";position:absolute;inset:auto 14px 4px;height:2px;border-radius:9px;background:linear-gradient(90deg,var(--btn-cyan),var(--btn-teal));transform:scaleX(0);transform-origin:left;transition:transform .3s ease;box-shadow:0 0 12px rgba(65,225,235,.7)}
+header nav a:hover{color:#f2fdff;background:rgba(48,207,224,.075);transform:translateY(-2px)}
+header nav a:hover:before{transform:scaleX(1)}
+header nav a:focus-visible,header a:focus-visible,.hero-primary-btn:focus-visible,.resume-download-btn:focus-visible,.project-filter-btn:focus-visible,.filter-btn:focus-visible,.project-card a:focus-visible,.contact-primary-cta:focus-visible,.contact-channel:focus-visible{outline:2px solid #70f0f4;outline-offset:4px}
+header a.rounded-full{position:relative;overflow:hidden;isolation:isolate;border:1px solid rgba(83,221,235,.42)!important;background:linear-gradient(135deg,rgba(24,77,99,.52),rgba(9,35,55,.88))!important;color:#d8faff!important;box-shadow:inset 0 1px rgba(255,255,255,.12),0 5px 18px rgba(0,0,0,.16);transition:transform .3s cubic-bezier(.2,.8,.2,1),box-shadow .3s ease,border-color .3s ease,background .3s ease}
+header a.rounded-full:before,.hero-primary-btn:before,.resume-download-btn:before,.contact-primary-cta:before{content:"";position:absolute;inset:0;pointer-events:none;background:linear-gradient(110deg,transparent 20%,rgba(255,255,255,.22) 48%,transparent 72%);transform:translateX(-130%);transition:transform .7s cubic-bezier(.2,.8,.2,1)}
+header a.rounded-full:hover,.hero-primary-btn:hover,.resume-download-btn:hover,.contact-primary-cta:hover{transform:translateY(-3px);border-color:rgba(101,246,246,.9)!important;box-shadow:0 12px 32px rgba(0,205,224,.2),inset 0 1px rgba(255,255,255,.22)}
+header a.rounded-full:hover:before,.hero-primary-btn:hover:before,.resume-download-btn:hover:before,.contact-primary-cta:hover:before{transform:translateX(130%)}
+header a.rounded-full:active,.hero-primary-btn:active,.resume-download-btn:active,.contact-primary-cta:active,.project-card a:active{transform:translateY(0) scale(.975)}
+.hero-primary-btn,.resume-download-btn,.contact-primary-cta{position:relative;overflow:hidden;isolation:isolate;transition:transform .3s cubic-bezier(.2,.8,.2,1),box-shadow .3s ease,border-color .3s ease,filter .3s ease}
+.hero-primary-btn{border:1px solid rgba(96,222,242,.48);box-shadow:0 8px 24px rgba(0,0,0,.2),inset 0 1px rgba(255,255,255,.1)}
+.resume-download-btn{box-shadow:0 8px 28px rgba(39,209,222,.18),inset 0 1px rgba(255,255,255,.4)}
+.resume-download-btn:hover{filter:saturate(1.12) brightness(1.06)}
+.resume-download-btn svg,.hero-primary-btn span,.contact-primary-cta b{transition:transform .3s cubic-bezier(.2,.8,.2,1)}
+.resume-download-btn:hover svg{transform:translateY(3px)}
+.hero-primary-btn:hover span,.contact-primary-cta:hover b{transform:translate(4px,-3px)}
+.project-filter-btn,.filter-btn{position:relative;overflow:hidden;isolation:isolate;border:1px solid rgba(105,160,190,.22);background:rgba(12,34,54,.72);color:#a9c3d8;transition:color .25s ease,background .25s ease,border-color .25s ease,transform .25s ease,box-shadow .25s ease}
+.project-filter-btn:hover,.filter-btn:hover{transform:translateY(-2px);color:#eaffff;border-color:rgba(75,222,235,.62);background:rgba(24,95,112,.35);box-shadow:0 7px 20px rgba(0,190,215,.1)}
+.project-filter-btn.active,.project-filter-btn[aria-pressed="true"],.filter-btn.active{color:#041722!important;border-color:transparent!important;background:linear-gradient(110deg,#65e9ef,#64f0d2)!important;box-shadow:0 5px 22px rgba(53,222,220,.2),inset 0 1px rgba(255,255,255,.5)}
+.project-card a{position:relative;overflow:hidden;transition:transform .28s cubic-bezier(.2,.8,.2,1),box-shadow .28s ease,border-color .28s ease,filter .28s ease}
+.project-card a:hover{transform:translateY(-3px);filter:brightness(1.1);box-shadow:0 9px 23px rgba(22,205,208,.16)}
+.contact-channel{transition:transform .3s cubic-bezier(.2,.8,.2,1),border-color .3s ease,background .3s ease,box-shadow .3s ease}
+.contact-channel:hover{transform:translateX(5px);border-color:rgba(80,228,237,.58)!important;background:rgba(20,112,129,.16)!important;box-shadow:0 8px 24px rgba(0,190,210,.1)}
+.contact-channel .channel-arrow{transition:transform .3s ease}
+.contact-channel:hover .channel-arrow{transform:translate(3px,-3px);color:#70f3f1}
+button:disabled,a[aria-disabled="true"]{cursor:not-allowed;opacity:.55;transform:none!important;filter:none!important}
+@media(hover:none){header nav a:hover,.project-filter-btn:hover,.filter-btn:hover,.project-card a:hover,.contact-channel:hover{transform:none;box-shadow:none}}
+@media(prefers-reduced-motion:reduce){header nav a,header a.rounded-full,.hero-primary-btn,.resume-download-btn,.project-filter-btn,.filter-btn,.project-card a,.contact-primary-cta,.contact-channel{transition:none!important}header nav a:before,header a.rounded-full:before,.hero-primary-btn:before,.resume-download-btn:before,.contact-primary-cta:before{display:none}}
