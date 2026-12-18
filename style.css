@@ -3081,3 +3081,16 @@ html body .hero-cinematic{min-height:690px;background:radial-gradient(ellipse at
 @keyframes heroLkSpin{to{transform:rotateX(68deg) rotate(338deg)}}@keyframes heroLkSpinReverse{to{transform:rotateY(67deg) rotate(-332deg)}}@keyframes heroSkillBob{0%,100%{translate:0 0}50%{translate:0 -9px}}@keyframes heroGlobePulse{0%,100%{scale:.96;opacity:.7}50%{scale:1.04;opacity:1}}
 @media(max-width:700px){.hero-lk-emblem{max-width:390px;margin:auto}.hero-lk-skill{width:52px;height:52px;font-size:14px}.hero-lk-core span{font-size:72px}}
 @media(prefers-reduced-motion:reduce){.hero-lk-ring,.hero-lk-skill,.hero-lk-globe{animation:none!important}}
+
+/* Rotate all four skill badges together around the LK hologram */
+.hero-lk-skill-orbit{position:absolute;z-index:5;inset:7%;border-radius:50%;pointer-events:none;animation:heroSkillOrbit 16s linear infinite}
+.hero-lk-skill-orbit .hero-lk-skill{animation:heroSkillCounterOrbit 16s linear infinite}
+.hero-lk-python{top:0;left:50%;transform:translate(-50%,-50%)}
+.hero-lk-sql{top:50%;right:0;transform:translate(50%,-50%)}
+.hero-lk-excel{top:50%;left:0;transform:translate(-50%,-50%)}
+.hero-lk-powerbi{top:100%;left:50%;transform:translate(-50%,-50%)}
+@keyframes heroSkillOrbit{from{transform:rotate(0deg)}to{transform:rotate(360deg)}}
+@keyframes heroSkillCounterOrbit{from{rotate:0deg}to{rotate:-360deg}}
+.hero-lk-skill-orbit:hover,.hero-lk-skill-orbit:hover .hero-lk-skill{animation-play-state:paused}
+@media(max-width:700px){.hero-lk-skill-orbit{inset:8%}.hero-lk-skill-orbit .hero-lk-skill{width:52px;height:52px;font-size:14px}}
+@media(prefers-reduced-motion:reduce){.hero-lk-skill-orbit,.hero-lk-skill-orbit .hero-lk-skill{animation:none!important}}
