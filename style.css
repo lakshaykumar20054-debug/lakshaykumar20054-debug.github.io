@@ -3633,3 +3633,50 @@ html body .hero-cinematic{
  .hero-cinematic-role small{padding-left:9px;font-size:8px}
  .hero-cinematic-intro{text-align:center;border-left:0;border-top:1px solid rgba(55,222,220,.25);padding:12px 0 0}
 }
+
+
+/* Signature typography: Lakshay Kumar / Data Analyst */
+.hero-cinematic-name{
+  position:relative;
+  display:inline-block;
+  margin:25px 0 8px!important;
+  font-family:'Space Grotesk',sans-serif!important;
+  font-size:clamp(48px,5.8vw,84px)!important;
+  font-weight:900!important;
+  line-height:.96!important;
+  letter-spacing:-.085em!important;
+  text-transform:uppercase;
+  color:#f4fbff!important;
+  text-shadow:0 5px 0 rgba(0,0,0,.20),0 12px 34px rgba(0,0,0,.32),0 0 28px rgba(73,218,236,.12)!important;
+}
+.hero-cinematic-name span{
+  display:inline-block;
+  padding-right:.07em;
+  background:linear-gradient(110deg,#d9ffff 0%,#65f2e9 28%,#21c9e7 62%,#9dcfff 100%)!important;
+  -webkit-background-clip:text!important;background-clip:text!important;
+  -webkit-text-fill-color:transparent!important;
+  filter:drop-shadow(0 5px 12px rgba(0,204,226,.20));
+}
+.hero-cinematic-name:after{
+  content:"";position:absolute;left:2px;bottom:-12px;width:42%;height:3px;border-radius:9px;
+  background:linear-gradient(90deg,#35f0df,rgba(39,196,232,.42),transparent);
+  box-shadow:0 0 14px rgba(38,224,224,.48);
+}
+.hero-cinematic-role{
+  position:relative;display:flex;align-items:center;gap:13px;
+  margin:25px 0 19px!important;padding-left:2px;
+  font-family:'Space Grotesk',sans-serif!important;
+  font-size:clamp(17px,1.8vw,23px)!important;
+  font-weight:800!important;letter-spacing:.31em!important;
+  color:#d8faff!important;text-shadow:0 0 18px rgba(50,218,235,.23);
+}
+.hero-cinematic-role:before{
+  content:"";display:block;flex:0 0 23px;width:23px;height:2px;
+  background:linear-gradient(90deg,#38f4df,#20bde8);
+  box-shadow:0 0 13px rgba(40,229,222,.75);
+}
+@media(max-width:700px){
+ .hero-cinematic-name{font-size:clamp(43px,12vw,66px)!important;letter-spacing:-.075em!important}
+ .hero-cinematic-role{justify-content:center;font-size:16px!important;letter-spacing:.24em!important}
+ .hero-cinematic-name:after{left:50%;transform:translateX(-50%);width:36%}
+}
