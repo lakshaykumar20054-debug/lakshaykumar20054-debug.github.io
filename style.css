@@ -3028,3 +3028,38 @@ html body .hero-holo-scene .hero-glass-profile{
 @media(prefers-reduced-motion:reduce){
   .hero-holo-ring,.hero-holo-badge,html body .hero-holo-scene .hero-glass-profile{animation:none!important}
 }
+
+/* === Cinematic holographic hero redesign === */
+html body .hero-cinematic{min-height:690px;background:radial-gradient(ellipse at 18% 44%,rgba(0,135,190,.19),transparent 38%),radial-gradient(ellipse at 84% 48%,rgba(0,204,211,.10),transparent 42%),linear-gradient(115deg,#03101e 0%,#061a2b 52%,#03101d 100%)!important;overflow:hidden}
+.hero-cinematic:before{content:"";position:absolute;inset:0;pointer-events:none;opacity:.2;background-image:linear-gradient(rgba(36,191,226,.10) 1px,transparent 1px),linear-gradient(90deg,rgba(36,191,226,.10) 1px,transparent 1px);background-size:54px 54px;mask-image:linear-gradient(to bottom,transparent,#000 30%,#000 80%,transparent)}
+.hero-cinematic-inner{padding-top:48px;padding-bottom:52px}
+.hero-cinematic-grid{display:grid;grid-template-columns:minmax(0,1.02fr) minmax(0,1.18fr);align-items:center;gap:38px;min-height:580px}
+.hero-art-panel{position:relative;min-width:0;display:flex;align-items:center;justify-content:center;isolation:isolate}
+.hero-art-aura{position:absolute;width:78%;aspect-ratio:1;border-radius:50%;background:radial-gradient(circle,rgba(0,204,255,.25),rgba(0,110,180,.10) 48%,transparent 72%);filter:blur(22px);z-index:-1;animation:heroAuraPulse 5s ease-in-out infinite}
+.hero-hologram-art{display:block;width:100%;max-width:590px;aspect-ratio:1.06;object-fit:contain;mix-blend-mode:screen;filter:drop-shadow(0 0 24px rgba(0,192,255,.25));animation:heroHologramFloat 7s ease-in-out infinite}
+.hero-art-caption{position:absolute;bottom:7px;left:50%;transform:translateX(-50%);white-space:nowrap;color:#75cce4;font-size:9px;font-weight:800;letter-spacing:.24em;text-shadow:0 0 14px rgba(0,200,255,.6)}
+.hero-art-caption i,.hero-availability i{display:inline-block;width:8px;height:8px;margin-right:8px;border-radius:50%;background:#12e7bd;box-shadow:0 0 13px #12e7bd}
+.hero-cinematic-copy{position:relative;z-index:2;min-width:0;padding:10px 0}
+.hero-availability{display:inline-flex;align-items:center;padding:9px 17px;border:1px solid rgba(0,224,198,.42);border-radius:999px;background:rgba(0,190,174,.08);color:#e2ffff;font-size:14px;box-shadow:0 0 25px rgba(0,221,198,.09)}
+.hero-cinematic-name{margin:22px 0 4px;color:#f5fbff;font:800 clamp(44px,5.1vw,76px)/.98 'Space Grotesk',sans-serif;letter-spacing:-.065em}
+.hero-cinematic-name span{color:#14dbe7;text-shadow:0 0 28px rgba(0,214,230,.28)}
+.hero-cinematic-role{display:flex;align-items:center;gap:18px;margin:17px 0 15px;color:#d8f8ff;font:800 clamp(15px,1.7vw,24px)/1 'Space Grotesk',sans-serif;letter-spacing:.34em}
+.hero-cinematic-role i{height:2px;flex:1;max-width:60px;background:linear-gradient(90deg,#12e6ed,rgba(18,230,237,.12));box-shadow:0 0 10px rgba(18,230,237,.6)}
+.hero-cinematic-tagline{margin:0 0 26px;color:#e5f1fc;font-size:clamp(16px,1.5vw,21px);font-style:italic}
+.hero-cinematic-tagline strong{color:#16dce7}
+.hero-cinematic-stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));border:1px solid rgba(32,204,235,.48);border-radius:18px;background:linear-gradient(120deg,rgba(9,55,80,.82),rgba(5,26,48,.88));box-shadow:0 12px 38px rgba(0,0,0,.22),inset 0 1px rgba(255,255,255,.08);overflow:hidden}
+.hero-cinematic-stats div{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:7px;min-height:105px;padding:12px 8px;text-align:center}
+.hero-cinematic-stats div+div{border-left:1px solid rgba(40,213,232,.38)}
+.hero-cinematic-stats b{color:#12e5eb;font:800 25px/1 'Space Grotesk',sans-serif;text-shadow:0 0 16px rgba(0,215,232,.3)}
+.hero-cinematic-stats span{color:#e5f4ff;font-size:12px;line-height:1.35}
+.hero-cinematic-intro{margin:24px 0 22px;padding:4px 0 4px 16px;border-left:4px solid #12dce8;color:#e0edf7;font-size:15px;line-height:1.65}
+.hero-cinematic-intro span{color:#16dce7}
+.hero-cinematic-cta{justify-content:flex-start!important;gap:14px!important}
+.hero-cinematic-cta .resume-download-btn{box-shadow:0 0 0 1px rgba(0,227,239,.24),0 0 24px rgba(0,214,232,.16)}
+.hero-cinematic .hero-orbit{border-color:rgba(25,193,231,.14)!important}
+@keyframes heroHologramFloat{0%,100%{transform:translateY(0) scale(1)}50%{transform:translateY(-9px) scale(1.012)}}
+@keyframes heroAuraPulse{0%,100%{opacity:.65;transform:scale(.94)}50%{opacity:1;transform:scale(1.06)}}
+@media(max-width:1023px){html body .hero-cinematic{min-height:unset}.hero-cinematic-inner{padding-top:32px;padding-bottom:38px}.hero-cinematic-grid{grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:20px;min-height:unset}.hero-cinematic-name{font-size:clamp(40px,6vw,62px)}.hero-cinematic-stats div{min-height:88px;padding:8px 5px}.hero-cinematic-stats b{font-size:20px}.hero-cinematic-stats span{font-size:10px}.hero-hologram-art{max-width:480px}}
+@media(max-width:700px){.hero-cinematic-inner{padding-top:20px;padding-bottom:34px}.hero-cinematic-grid{grid-template-columns:1fr;gap:10px}.hero-art-panel{max-width:440px;margin:0 auto;width:100%}.hero-hologram-art{max-width:420px;max-height:350px}.hero-art-caption{bottom:0;font-size:7px}.hero-cinematic-copy{text-align:center;padding:8px 0}.hero-availability{font-size:12px}.hero-cinematic-name{font-size:clamp(42px,12vw,62px)}.hero-cinematic-role{justify-content:center;font-size:16px;letter-spacing:.25em}.hero-cinematic-role i{max-width:38px}.hero-cinematic-tagline{font-size:16px;margin-bottom:18px}.hero-cinematic-intro{max-width:480px;margin:18px auto;text-align:left;font-size:13px}.hero-cinematic-cta{justify-content:center!important}.hero-cinematic-stats div{min-height:78px}.hero-cinematic-stats b{font-size:18px}.hero-cinematic-stats span{font-size:9px}}
+@media(max-width:380px){.hero-cinematic-stats{grid-template-columns:repeat(2,minmax(0,1fr))}.hero-cinematic-stats div:nth-child(3){border-left:0;border-top:1px solid rgba(40,213,232,.38)}.hero-cinematic-stats div:nth-child(4){border-top:1px solid rgba(40,213,232,.38)}}
+@media(prefers-reduced-motion:reduce){.hero-hologram-art,.hero-art-aura{animation:none!important}}
