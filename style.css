@@ -3577,3 +3577,59 @@ html body #project-detail-modal .project-detail-actions a.project-detail-link:no
 
 /* Remove the diagonal energy belt crossing the LK letters */
 .hero-lk-core i{display:none!important}
+
+
+/* Hero refinement: one continuous cinematic canvas, no split-panel seam */
+html body .hero-cinematic{
+  background:
+    radial-gradient(ellipse at 34% 48%,rgba(0,153,205,.17),transparent 34%),
+    radial-gradient(ellipse at 76% 46%,rgba(0,196,207,.13),transparent 38%),
+    linear-gradient(112deg,#03101e 0%,#041526 48%,#03111f 100%) !important;
+}
+.hero-cinematic-grid{gap:clamp(24px,3.5vw,52px)}
+.hero-art-panel:after{
+  content:"";position:absolute;z-index:-1;right:-13%;top:12%;width:38%;height:76%;
+  background:radial-gradient(ellipse,rgba(0,194,218,.12),transparent 72%);
+  filter:blur(28px);pointer-events:none;
+}
+.hero-cinematic-copy{
+  padding:22px 0 22px 4px;
+  background:transparent!important;border:0!important;box-shadow:none!important;
+}
+.hero-availability{
+  border-color:rgba(27,224,202,.28);background:linear-gradient(90deg,rgba(0,196,177,.10),rgba(0,196,177,.025));
+  color:#bafcf3;font-size:11px;font-weight:800;letter-spacing:.16em;text-transform:uppercase;
+  box-shadow:0 0 28px rgba(0,221,198,.07),inset 0 1px rgba(255,255,255,.035);
+}
+.hero-cinematic-name{font-size:clamp(46px,5.4vw,78px);letter-spacing:-.075em;text-shadow:0 8px 32px rgba(0,0,0,.24)}
+.hero-cinematic-name span{background:linear-gradient(105deg,#8af7f0 0%,#1dd9e8 48%,#72bfff 100%);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;text-shadow:none}
+.hero-cinematic-role{display:flex;align-items:center;gap:13px;margin:14px 0 20px;letter-spacing:.20em;color:#c5f7ff}
+.hero-cinematic-role:before{content:"";width:28px;height:2px;background:#28e7e0;box-shadow:0 0 12px #28e7e0}
+.hero-cinematic-role small{font:700 10px 'Inter',sans-serif;letter-spacing:.16em;color:#77aabd;padding-left:13px;border-left:1px solid rgba(70,210,222,.28)}
+.hero-cinematic-tagline{font-size:clamp(18px,1.8vw,24px);line-height:1.5;margin-bottom:25px;color:#d9eaf7;font-style:normal;letter-spacing:-.025em}
+.hero-cinematic-tagline strong{color:#5ce9e3;text-shadow:0 0 20px rgba(40,220,220,.16)}
+.hero-cinematic-stats{
+  border:1px solid rgba(63,205,222,.20);border-radius:17px;
+  background:linear-gradient(115deg,rgba(7,39,58,.48),rgba(4,24,42,.38));
+  box-shadow:0 18px 45px rgba(0,0,0,.16),inset 0 1px rgba(255,255,255,.035);
+  backdrop-filter:blur(10px);
+}
+.hero-cinematic-stats div{min-height:96px}
+.hero-cinematic-stats div+div{border-left-color:rgba(70,202,218,.17)}
+.hero-cinematic-stats b{color:#69f1e8}
+.hero-cinematic-stats span{color:#c5dbe9;font-size:10px;letter-spacing:.015em}
+.hero-cinematic-intro{
+  border-left:2px solid rgba(55,222,220,.65);padding:3px 0 3px 13px;
+  color:#9bc2d3;font-size:10px;font-weight:800;letter-spacing:.10em;line-height:1.9;
+}
+.hero-cinematic-intro span{color:#42e5df;padding:0 3px}
+.hero-cinematic-intro small{font-size:12px;font-weight:500;letter-spacing:0;color:#a9c1d0}
+@media(max-width:700px){
+ .hero-cinematic-grid{gap:0}
+ .hero-art-panel:after{right:10%;top:65%;width:80%;height:30%}
+ .hero-cinematic-copy{padding:0 2px 8px}
+ .hero-cinematic-role{justify-content:center;flex-wrap:wrap;gap:9px}
+ .hero-cinematic-role:before{width:18px}
+ .hero-cinematic-role small{padding-left:9px;font-size:8px}
+ .hero-cinematic-intro{text-align:center;border-left:0;border-top:1px solid rgba(55,222,220,.25);padding:12px 0 0}
+}
