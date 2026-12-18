@@ -3520,3 +3520,38 @@ html body #project-detail-modal .project-detail-actions .project-detail-link:not
   background:rgba(24,171,178,.2)!important;
   border-color:rgba(90,225,225,.65)!important;
 }
+
+
+/* FINAL FIX: project popup action labels must be readable BEFORE hover */
+html body #project-detail-modal .project-detail-actions a.project-detail-link,
+html body #project-detail-modal .project-detail-actions a.project-detail-link:link,
+html body #project-detail-modal .project-detail-actions a.project-detail-link:visited,
+html body #project-detail-modal .project-detail-actions a.project-detail-link:hover,
+html body #project-detail-modal .project-detail-actions a.project-detail-link:focus,
+html body #project-detail-modal .project-detail-actions a.project-detail-link:focus-visible,
+html body #project-detail-modal .project-detail-actions a.project-detail-link:active{
+  display:inline-flex!important;align-items:center!important;justify-content:center!important;
+  opacity:1!important;visibility:visible!important;text-decoration:none!important;
+  text-shadow:none!important;filter:none!important;
+}
+html body #project-detail-modal .project-detail-actions a.project-detail-link.is-primary,
+html body #project-detail-modal .project-detail-actions a.project-detail-link.is-primary:link,
+html body #project-detail-modal .project-detail-actions a.project-detail-link.is-primary:visited,
+html body #project-detail-modal .project-detail-actions a.project-detail-link.is-primary:hover,
+html body #project-detail-modal .project-detail-actions a.project-detail-link.is-primary:focus,
+html body #project-detail-modal .project-detail-actions a.project-detail-link.is-primary:focus-visible,
+html body #project-detail-modal .project-detail-actions a.project-detail-link.is-primary:active{
+  color:#031522!important;-webkit-text-fill-color:#031522!important;
+  background:linear-gradient(100deg,#54e8df,#59c9ef)!important;
+  border:1px solid transparent!important;font-weight:900!important;
+}
+html body #project-detail-modal .project-detail-actions a.project-detail-link:not(.is-primary),
+html body #project-detail-modal .project-detail-actions a.project-detail-link:not(.is-primary):link,
+html body #project-detail-modal .project-detail-actions a.project-detail-link:not(.is-primary):visited{
+  color:#d9f7ff!important;-webkit-text-fill-color:#d9f7ff!important;
+  background:rgba(24,171,178,.12)!important;
+}
+html body #project-detail-modal .project-detail-actions a.project-detail-link:not(.is-primary):hover,
+html body #project-detail-modal .project-detail-actions a.project-detail-link:not(.is-primary):focus-visible{
+  color:#ffffff!important;-webkit-text-fill-color:#ffffff!important;
+}
