@@ -117,95 +117,110 @@
         </div>
     </header>
     <!-- Technical Skills Section -->
-    <section id="skills" class="max-w-6xl mx-auto px-6 py-20">
-        <div class="flex flex-col lg:flex-row lg:items-end justify-between mb-9 gap-6">
-            <div class="max-w-xl">
-                <span class="text-accentCyan text-xs font-bold uppercase tracking-[.24em]">Capabilities & Expertise</span>
-                <h2 class="font-display text-3xl md:text-4xl font-bold text-white mt-3">Technical & Analytical Toolkit</h2>
-                <div class="toolkit-heading-line mt-4"></div>
-                <p class="text-slate-400 text-sm mt-4 leading-7">A practical toolkit for transforming raw data into clear insights, reports and decisions.</p>
+    <section id="skills" class="max-w-6xl mx-auto px-6 py-20 skills-command-center">
+        <div class="skills-hero-head">
+            <div class="max-w-2xl">
+                <span class="skills-kicker"><span class="skills-kicker-dot"></span> THE ANALYST STACK · SKILLS & CAPABILITIES</span>
+                <h2 class="font-display text-3xl md:text-4xl font-bold text-white mt-3">Technical Skills <span class="skills-heading-accent">. Beyond the Basics.</span></h2>
+                <p class="text-slate-400 text-sm mt-4 leading-7">A structured toolkit across data preparation, querying, analysis and business intelligence — built to turn raw information into useful decisions.</p>
             </div>
-            <div class="flex flex-wrap gap-2" id="skill-filters" aria-label="Filter technical skills">
-                <button onclick="filterSkills('all', this)" class="filter-btn active">All Skills</button>
-                <button onclick="filterSkills('bi', this)" class="filter-btn">BI & Visualization</button>
-                <button onclick="filterSkills('prog', this)" class="filter-btn">Programming & SQL</button>
-                <button onclick="filterSkills('excel', this)" class="filter-btn">Excel & Analysis</button>
-            </div>
+            <div class="skills-head-stat"><strong>05</strong><span>CORE DOMAINS</span><i>DATA → INSIGHT</i></div>
         </div>
 
-        <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-5" id="skills-grid">
-            <article class="toolkit-card rounded-2xl p-6 skill-card" data-category="bi" style="--tool-accent:#f6c85f;--tool-glow:#f6c85f;--tool-icon-bg:rgba(246,200,95,.10);--tool-border:rgba(246,200,95,.28);--tool-shadow:rgba(246,200,95,.10)">
-                <div class="flex items-start justify-between gap-3 mb-6">
-                    <div class="toolkit-icon">BI</div>
-                    <span class="toolkit-count">01 / 03 &nbsp;·&nbsp; 06 TOOLS</span>
-                </div>
-                <h3 class="font-display text-lg font-bold text-white">Business Intelligence</h3>
-                <p class="toolkit-description mt-2 mb-5">Dashboards, reporting and visual data modelling.</p>
-                <div class="flex flex-wrap gap-2">
-                    <span class="skill-pill" style="--pill-accent:#f6c85f">Power BI <span class="text-amber-300 text-[9px] uppercase tracking-wider">Advanced</span></span>
-                    <span class="skill-pill" style="--pill-accent:#fb923c">DAX</span>
-                    <span class="skill-pill" style="--pill-accent:#22d3ee">Interactive Dashboards</span>
-                    <span class="skill-pill" style="--pill-accent:#a78bfa">Data Modelling</span>
-                    <span class="skill-pill" style="--pill-accent:#34d399">Relationships</span>
-                    <span class="skill-pill" style="--pill-accent:#60a5fa">Tableau</span>
-                </div>
-            </article>
-
-            <article class="toolkit-card rounded-2xl p-6 skill-card" data-category="prog" style="--tool-accent:#48d9d0;--tool-glow:#48d9d0;--tool-icon-bg:rgba(72,217,208,.10);--tool-border:rgba(72,217,208,.28);--tool-shadow:rgba(72,217,208,.10)">
-                <div class="flex items-start justify-between gap-3 mb-6">
-                    <div class="toolkit-icon">DEV</div>
-                    <span class="toolkit-count">02 / 03 &nbsp;·&nbsp; 06 TOOLS</span>
-                </div>
-                <h3 class="font-display text-lg font-bold text-white">Programming & Databases</h3>
-                <p class="toolkit-description mt-2 mb-5">Data preparation, analysis and database querying.</p>
-                <div class="flex flex-wrap gap-2">
-                    <span class="skill-pill" style="--pill-accent:#38bdf8">Python</span>
-                    <span class="skill-pill" style="--pill-accent:#fb7185">Pandas</span>
-                    <span class="skill-pill" style="--pill-accent:#facc15">NumPy</span>
-                    <span class="skill-pill" style="--pill-accent:#c084fc">SQL</span>
-                    <span class="skill-pill" style="--pill-accent:#38bdf8">MySQL</span>
-                    <span class="skill-pill" style="--pill-accent:#e879f9">GitHub</span>
-                </div>
-            </article>
-
-            <article class="toolkit-card rounded-2xl p-6 skill-card" data-category="excel" style="--tool-accent:#55d6a5;--tool-glow:#55d6a5;--tool-icon-bg:rgba(85,214,165,.10);--tool-border:rgba(85,214,165,.28);--tool-shadow:rgba(85,214,165,.10)">
-                <div class="flex items-start justify-between gap-3 mb-6">
-                    <div class="toolkit-icon">DATA</div>
-                    <span class="toolkit-count">03 / 03 &nbsp;·&nbsp; 06 TOOLS</span>
-                </div>
-                <h3 class="font-display text-lg font-bold text-white">Data Analysis & Excel</h3>
-                <p class="toolkit-description mt-2 mb-5">Spreadsheet techniques, data quality and statistics.</p>
-                <div class="flex flex-wrap gap-2">
-                    <span class="skill-pill" style="--pill-accent:#f472b6">MS Excel <span class="text-pink-300 text-[9px] uppercase tracking-wider">Advanced</span></span>
-                    <span class="skill-pill" style="--pill-accent:#60a5fa">XLOOKUP / VLOOKUP</span>
-                    <span class="skill-pill" style="--pill-accent:#c084fc">INDEX-MATCH</span>
-                    <span class="skill-pill" style="--pill-accent:#2dd4bf">Pivot Tables & Charts</span>
-                    <span class="skill-pill" style="--pill-accent:#34d399">Data Cleaning</span>
-                    <span class="skill-pill" style="--pill-accent:#fb7185">Statistics</span>
-                </div>
-            </article>
+        <div class="skills-proof-strip">
+            <div><span class="proof-symbol">▦</span><strong>Data Preparation</strong><small>Clean · Transform · Structure</small></div>
+            <div><span class="proof-symbol">⌘</span><strong>Data Analysis</strong><small>Explore · Calculate · Interpret</small></div>
+            <div><span class="proof-symbol">◫</span><strong>Business Intelligence</strong><small>Model · Visualise · Report</small></div>
         </div>
 
-        <div class="mt-7 toolkit-card rounded-2xl px-5 py-5" style="--tool-accent:#a78bfa;--tool-glow:#a78bfa;--tool-icon-bg:rgba(167,139,250,.10);--tool-border:rgba(167,139,250,.24);--tool-shadow:rgba(167,139,250,.08)">
-            <div class="flex flex-col md:flex-row md:items-center gap-4">
-                <div class="flex items-center gap-3 md:min-w-[170px]">
-                    <div class="toolkit-icon">CORE</div>
-                    <div>
-                        <span class="block text-white text-sm font-bold">Core Strengths</span>
-                        <span class="block text-slate-500 text-[10px] mt-1 uppercase tracking-wider">Professional skills</span>
-                    </div>
-                </div>
-                <div class="hidden md:block w-px h-10 bg-white/10"></div>
-                <div class="flex flex-wrap gap-2">
-                    <span class="skill-pill" style="--pill-accent:#a78bfa">Analytical Thinking</span>
-                    <span class="skill-pill" style="--pill-accent:#60a5fa">Problem-Solving</span>
-                    <span class="skill-pill" style="--pill-accent:#34d399">Teamwork</span>
-                    <span class="skill-pill" style="--pill-accent:#f6c85f">Time Management</span>
-                    <span class="skill-pill" style="--pill-accent:#22d3ee">Quick Learning</span>
-                    <span class="skill-pill" style="--pill-accent:#f472b6">Communication Skills</span>
-                </div>
+        <div class="skills-filter-row" id="skill-filters" aria-label="Filter technical skills">
+            <span class="skills-filter-label">EXPLORE TOOLKIT</span>
+            <div class="flex flex-wrap gap-2">
+                <button onclick="filterSkills('all', this)" class="filter-btn active" aria-pressed="true">All Domains</button>
+                <button onclick="filterSkills('excel', this)" class="filter-btn" aria-pressed="false">Excel</button>
+                <button onclick="filterSkills('python', this)" class="filter-btn" aria-pressed="false">Python</button>
+                <button onclick="filterSkills('sql', this)" class="filter-btn" aria-pressed="false">SQL & MySQL</button>
+                <button onclick="filterSkills('bi', this)" class="filter-btn" aria-pressed="false">Power BI & Tableau</button>
+                <button onclick="filterSkills('analytics', this)" class="filter-btn" aria-pressed="false">Analytics</button>
             </div>
         </div>
+
+        <div class="skills-domain-grid" id="skills-grid">
+            <article class="skills-domain-card skill-card" data-category="excel" style="--domain-accent:#31d49a;--domain-rgb:49,212,154">
+                <div class="domain-card-top"><div class="domain-icon">XL</div><div><span class="domain-index">01 / SPREADSHEETS</span><h3>Microsoft Excel</h3><p>Formula-driven analysis, reporting and spreadsheet automation foundations.</p></div><span class="domain-level">ADVANCED</span></div>
+                <div class="domain-divider"></div>
+                <div class="domain-group"><span class="domain-group-label">FORMULAS & FUNCTIONS</span><div class="domain-tags">
+                    <span>VLOOKUP</span><span>XLOOKUP</span><span>INDEX + MATCH</span><span>IF / IFS</span><span>IFERROR</span><span>SUMIF / SUMIFS</span><span>COUNTIF / COUNTIFS</span><span>LEFT · RIGHT · MID</span><span>TRIM</span><span>CONCAT</span><span>TEXT & DATE</span>
+                </div></div>
+                <div class="domain-group"><span class="domain-group-label">ANALYSIS & REPORTING TOOLS</span><div class="domain-tags">
+                    <span>Pivot Tables</span><span>Pivot Charts</span><span>Conditional Formatting</span><span>Data Validation</span><span>Sorting & Filtering</span><span>Remove Duplicates</span><span>Charts & Visual Reports</span><span>Power Query · Fundamentals</span>
+                </div></div>
+                <div class="domain-card-foot"><span>01</span> FORMULAS <b>+</b> PIVOTS <b>+</b> REPORTING</div>
+            </article>
+
+            <article class="skills-domain-card skill-card" data-category="python" style="--domain-accent:#56b9ff;--domain-rgb:86,185,255">
+                <div class="domain-card-top"><div class="domain-icon">PY</div><div><span class="domain-index">02 / PROGRAMMING</span><h3>Python for Data Analytics</h3><p>Working with datasets, cleaning records and performing exploratory analysis.</p></div><span class="domain-level">INTERMEDIATE</span></div>
+                <div class="domain-divider"></div>
+                <div class="domain-group"><span class="domain-group-label">CORE LIBRARIES</span><div class="domain-tags">
+                    <span>Python Fundamentals</span><span>Pandas</span><span>NumPy</span><span>Matplotlib · Basics</span>
+                </div></div>
+                <div class="domain-group"><span class="domain-group-label">PANDAS OPERATIONS</span><div class="domain-tags">
+                    <span>read_csv()</span><span>head() · tail()</span><span>info() · describe()</span><span>isnull()</span><span>dropna() · fillna()</span><span>drop_duplicates()</span><span>groupby()</span><span>merge() · concat()</span><span>sort_values()</span><span>loc[] · iloc[]</span>
+                </div></div>
+                <div class="domain-group"><span class="domain-group-label">NUMPY & VISUALISATION</span><div class="domain-tags">
+                    <span>Arrays</span><span>Mean · Median · Std</span><span>Data Aggregation</span><span>Bar Charts</span><span>Line Charts</span><span>Histograms</span>
+                </div></div>
+                <div class="domain-card-foot"><span>02</span> CLEANING <b>+</b> ANALYSIS <b>+</b> VISUALS</div>
+            </article>
+
+            <article class="skills-domain-card skill-card" data-category="sql" style="--domain-accent:#c19aff;--domain-rgb:193,154,255">
+                <div class="domain-card-top"><div class="domain-icon">SQL</div><div><span class="domain-index">03 / DATABASES</span><h3>SQL & MySQL</h3><p>Retrieving, filtering, combining and summarising relational data.</p></div><span class="domain-level">INTERMEDIATE</span></div>
+                <div class="domain-divider"></div>
+                <div class="domain-group"><span class="domain-group-label">QUERY FUNDAMENTALS</span><div class="domain-tags">
+                    <span>SELECT</span><span>WHERE</span><span>DISTINCT</span><span>ORDER BY</span><span>LIMIT</span><span>Aliases</span><span>CASE WHEN</span>
+                </div></div>
+                <div class="domain-group"><span class="domain-group-label">AGGREGATION & JOINS</span><div class="domain-tags">
+                    <span>COUNT · SUM · AVG</span><span>MIN · MAX</span><span>GROUP BY</span><span>HAVING</span><span>INNER JOIN</span><span>LEFT JOIN</span><span>RIGHT JOIN</span>
+                </div></div>
+                <div class="domain-group"><span class="domain-group-label">NEXT-LEVEL QUERY CONCEPTS</span><div class="domain-tags">
+                    <span>Subqueries</span><span>CTEs · Fundamentals</span><span>Window Functions · Introduction</span><span>Views</span><span>Primary & Foreign Keys</span><span>Database Relationships</span>
+                </div></div>
+                <div class="domain-card-foot"><span>03</span> QUERYING <b>+</b> JOINS <b>+</b> INSIGHTS</div>
+            </article>
+
+            <article class="skills-domain-card skill-card" data-category="bi" style="--domain-accent:#ffd166;--domain-rgb:255,209,102">
+                <div class="domain-card-top"><div class="domain-icon">BI</div><div><span class="domain-index">04 / BUSINESS INTELLIGENCE</span><h3>Power BI & Tableau</h3><p>Building interactive reports and communicating performance through visuals.</p></div><span class="domain-level">POWER BI · ADVANCED</span></div>
+                <div class="domain-divider"></div>
+                <div class="domain-group"><span class="domain-group-label">POWER BI · DATA PREPARATION</span><div class="domain-tags">
+                    <span>Power Query</span><span>ETL Workflow</span><span>Merge & Append</span><span>Data Types</span><span>Remove Duplicates</span><span>Unpivot Columns</span>
+                </div></div>
+                <div class="domain-group"><span class="domain-group-label">MODELLING & DAX</span><div class="domain-tags">
+                    <span>Data Modelling</span><span>Table Relationships</span><span>Star Schema · Basics</span><span>Calculated Columns</span><span>Measures</span><span>SUM</span><span>CALCULATE</span><span>COUNTROWS</span><span>DIVIDE</span><span>IF</span><span>RELATED</span>
+                </div></div>
+                <div class="domain-group"><span class="domain-group-label">REPORTING & VISUALS</span><div class="domain-tags">
+                    <span>Interactive Dashboards</span><span>KPI Cards</span><span>Slicers</span><span>Drill-through</span><span>Filters</span><span>Charts</span><span>Tableau</span>
+                </div></div>
+                <div class="domain-card-foot"><span>04</span> TRANSFORM <b>+</b> MODEL <b>+</b> VISUALISE</div>
+            </article>
+
+            <article class="skills-domain-card skill-card skills-domain-card-wide" data-category="analytics" style="--domain-accent:#ff8eaa;--domain-rgb:255,142,170">
+                <div class="domain-card-top"><div class="domain-icon">DA</div><div><span class="domain-index">05 / ANALYTICAL WORKFLOW</span><h3>Data Analysis & Business Thinking</h3><p>The process and thinking skills that connect technical tools with business questions.</p></div><span class="domain-level">CORE CAPABILITIES</span></div>
+                <div class="domain-divider"></div>
+                <div class="analytics-capability-grid">
+                    <div><b>01</b><strong>Data Quality</strong><span>Data Cleaning · Missing Values · Duplicate Handling · Consistency Checks</span></div>
+                    <div><b>02</b><strong>Exploratory Analysis</strong><span>EDA Fundamentals · Descriptive Statistics · Trend Analysis · Segmentation</span></div>
+                    <div><b>03</b><strong>Business Reporting</strong><span>KPI Tracking · Performance Reports · Dashboard Interpretation · Data Storytelling</span></div>
+                    <div><b>04</b><strong>Problem Solving</strong><span>Analytical Thinking · Insight Generation · Logical Reasoning · Attention to Detail</span></div>
+                </div>
+                <div class="domain-card-foot"><span>05</span> UNDERSTAND <b>+</b> ANALYSE <b>+</b> COMMUNICATE</div>
+            </article>
+        </div>
+
+        <div class="skills-support-panel">
+            <div><span class="support-eyebrow">WORKFLOW & COLLABORATION</span><strong>Tools that support the analyst workflow</strong></div>
+            <div class="support-tags"><span>Git & GitHub</span><span>MS Word</span><span>MS PowerPoint</span><span>Documentation</span><span>Presentation</span></div>
+        </div>
+        <div class="skills-note"><span>✦</span> Skills are presented by tool and workflow area. Advanced and intermediate labels reflect the current self-assessed proficiency stated in the portfolio.</div>
     </section>
 
     <!-- Experience Section -->
