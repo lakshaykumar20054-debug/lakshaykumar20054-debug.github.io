@@ -3111,11 +3111,11 @@ html body .hero-cinematic{min-height:690px;background:radial-gradient(ellipse at
   .hero-lk-skill-orbit .hero-lk-skill{width:46px;height:46px;font-size:12px}
 }
 
-/* Place the four rotating technology badges OUTSIDE the central LK logo */
-.hero-lk-skill-orbit{inset:9%!important}
+/* Raise the complete rotating badge orbit without overriding its rotation animation */
+.hero-lk-skill-orbit{inset:9%!important;translate:0 -7%!important}
 .hero-lk-skill-orbit .hero-lk-skill{width:58px;height:58px}
 @media(max-width:700px){
-  .hero-lk-skill-orbit{inset:10%!important}
+  .hero-lk-skill-orbit{inset:10%!important;translate:0 -6%!important}
   .hero-lk-skill-orbit .hero-lk-skill{width:46px;height:46px;font-size:12px}
 }
 
