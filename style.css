@@ -2965,3 +2965,66 @@ html body .hero-profile-monogram{
 .education-orbit-badge-bottom{bottom:-9px;left:50%;transform:translateX(-50%)}
 .education-orbit-badge-left{left:-24px;top:50%;transform:translateY(-50%)}
 @media(prefers-reduced-motion:reduce){.education-mark-ring{animation:none}}
+
+
+/* Cinematic holographic hero profile — orbiting analyst skill satellites */
+html body .hero-holo-scene{
+  width:min(100%,330px)!important;
+  min-height:350px!important;
+  height:350px!important;
+  position:relative!important;
+  isolation:isolate;
+  filter:drop-shadow(0 24px 34px rgba(0,0,0,.28));
+}
+html body .hero-holo-scene .hero-glass-profile{
+  z-index:3;
+  width: min(100%,270px);
+  min-height:292px;
+  border-color:rgba(65,220,239,.48);
+  background:linear-gradient(145deg,rgba(8,35,57,.96),rgba(3,15,31,.98) 62%,rgba(5,30,48,.96));
+  box-shadow:0 24px 70px rgba(0,0,0,.42),0 0 28px rgba(0,211,232,.18),inset 0 1px 0 rgba(255,255,255,.10);
+  animation:heroHoloFloat 6s ease-in-out infinite;
+}
+.hero-holo-ring{
+  position:absolute;
+  z-index:1;
+  left:50%;top:50%;
+  width:300px;height:190px;
+  border:1px solid rgba(40,220,239,.62);
+  border-radius:50%;
+  pointer-events:none;
+  box-shadow:0 0 14px rgba(25,208,237,.16),inset 0 0 14px rgba(25,208,237,.08);
+}
+.hero-holo-ring-a{transform:translate(-50%,-50%) rotate(-28deg);animation:heroHoloOrbitA 8s linear infinite}
+.hero-holo-ring-b{width:320px;height:220px;border-color:rgba(67,143,255,.48);transform:translate(-50%,-50%) rotate(54deg);animation:heroHoloOrbitB 11s linear infinite}
+.hero-holo-ring-c{width:250px;height:250px;border-style:dashed;border-color:rgba(50,224,220,.26);transform:translate(-50%,-50%);animation:heroHoloOrbitC 22s linear infinite}
+.hero-holo-badge{
+  position:absolute;z-index:4;display:grid;place-items:center;
+  min-width:62px;height:25px;padding:0 9px;
+  border:1px solid rgba(92,224,244,.65);border-radius:999px;
+  background:linear-gradient(135deg,rgba(5,39,62,.97),rgba(7,24,47,.96));
+  color:#baf7ff;font:800 8px/1 'Space Grotesk',sans-serif;letter-spacing:.12em;
+  box-shadow:0 0 18px rgba(27,207,234,.25),inset 0 1px rgba(255,255,255,.12);
+  animation:heroBadgeFloat 3.8s ease-in-out infinite;
+}
+.hero-holo-python{top:37px;left:4px;animation-delay:-.5s}
+.hero-holo-sql{top:45px;right:0;animation-delay:-1.4s}
+.hero-holo-excel{bottom:42px;left:0;animation-delay:-2.2s}
+.hero-holo-powerbi{bottom:35px;right:-2px;animation-delay:-.9s}
+@keyframes heroHoloOrbitA{from{transform:translate(-50%,-50%) rotate(-28deg)}to{transform:translate(-50%,-50%) rotate(332deg)}}
+@keyframes heroHoloOrbitB{from{transform:translate(-50%,-50%) rotate(54deg)}to{transform:translate(-50%,-50%) rotate(-306deg)}}
+@keyframes heroHoloOrbitC{to{transform:translate(-50%,-50%) rotate(360deg)}}
+@keyframes heroBadgeFloat{0%,100%{translate:0 0}50%{translate:0 -7px}}
+@keyframes heroHoloFloat{0%,100%{translate:0 0}50%{translate:0 -7px}}
+@media(max-width:640px){
+  html body .hero-holo-scene{width:300px!important;height:330px!important;min-height:330px!important}
+  html body .hero-holo-scene .hero-glass-profile{width:250px;min-height:280px;padding:17px 16px 14px}
+  .hero-holo-ring-a{width:270px;height:170px}
+  .hero-holo-ring-b{width:280px;height:195px}
+  .hero-holo-ring-c{width:220px;height:220px}
+  .hero-holo-badge{min-width:56px;height:23px;font-size:7px}
+  .hero-holo-python{left:0}.hero-holo-sql{right:0}
+}
+@media(prefers-reduced-motion:reduce){
+  .hero-holo-ring,.hero-holo-badge,html body .hero-holo-scene .hero-glass-profile{animation:none!important}
+}
