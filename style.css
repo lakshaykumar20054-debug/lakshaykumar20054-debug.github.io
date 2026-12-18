@@ -3709,3 +3709,18 @@ html body .hero-lk-emblem{
 @media(max-width:700px){
   html body .hero-lk-emblem{translate:0 -6%!important}
 }
+
+
+/* Keep the LK hologram centered; arrange all four badges around its sides */
+html body .hero-lk-emblem{translate:0 0!important}
+html body .hero-lk-skill-orbit{inset:0!important;translate:0 0!important}
+html body .hero-lk-skill-orbit .hero-lk-python{top:29%!important;left:17%!important;right:auto!important;bottom:auto!important;transform:translate(-50%,-50%)!important}
+html body .hero-lk-skill-orbit .hero-lk-sql{top:29%!important;right:17%!important;left:auto!important;bottom:auto!important;transform:translate(50%,-50%)!important}
+html body .hero-lk-skill-orbit .hero-lk-excel{top:71%!important;left:17%!important;right:auto!important;bottom:auto!important;transform:translate(-50%,-50%)!important}
+html body .hero-lk-skill-orbit .hero-lk-powerbi{top:71%!important;right:17%!important;left:auto!important;bottom:auto!important;transform:translate(50%,-50%)!important}
+@media(max-width:700px){
+  html body .hero-lk-skill-orbit .hero-lk-python{top:30%!important;left:16%!important}
+  html body .hero-lk-skill-orbit .hero-lk-sql{top:30%!important;right:16%!important}
+  html body .hero-lk-skill-orbit .hero-lk-excel{top:70%!important;left:16%!important}
+  html body .hero-lk-skill-orbit .hero-lk-powerbi{top:70%!important;right:16%!important}
+}
