@@ -3186,3 +3186,41 @@ header a.rounded-full:active,.hero-primary-btn:active,.resume-download-btn:activ
 button:disabled,a[aria-disabled="true"]{cursor:not-allowed;opacity:.55;transform:none!important;filter:none!important}
 @media(hover:none){header nav a:hover,.project-filter-btn:hover,.filter-btn:hover,.project-card a:hover,.contact-channel:hover{transform:none;box-shadow:none}}
 @media(prefers-reduced-motion:reduce){header nav a,header a.rounded-full,.hero-primary-btn,.resume-download-btn,.project-filter-btn,.filter-btn,.project-card a,.contact-primary-cta,.contact-channel{transition:none!important}header nav a:before,header a.rounded-full:before,.hero-primary-btn:before,.resume-download-btn:before,.contact-primary-cta:before{display:none}}
+
+/* === FINAL BUTTON OVERRIDE: explicit selectors beat legacy theme rules === */
+nav.sticky.top-0 a[href="#about"],nav.sticky.top-0 a[href="#about-details"],nav.sticky.top-0 a[href="#skills"],nav.sticky.top-0 a[href="#projects"],nav.sticky.top-0 a[href="#experience"],nav.sticky.top-0 a[href="#education"],nav.sticky.top-0 a[href="#contact"]{
+ position:relative!important;display:inline-flex!important;align-items:center!important;justify-content:center!important;padding:10px 13px!important;border-radius:11px!important;color:#b9d0e3!important;text-decoration:none!important;transition:color .28s ease,background .28s ease,transform .28s ease,box-shadow .28s ease!important
+}
+nav.sticky.top-0 a[href="#about"]:hover,nav.sticky.top-0 a[href="#about-details"]:hover,nav.sticky.top-0 a[href="#skills"]:hover,nav.sticky.top-0 a[href="#projects"]:hover,nav.sticky.top-0 a[href="#experience"]:hover,nav.sticky.top-0 a[href="#education"]:hover,nav.sticky.top-0 a[href="#contact"]:hover{
+ color:#f4ffff!important;background:linear-gradient(110deg,rgba(30,210,226,.16),rgba(69,230,205,.08))!important;transform:translateY(-3px)!important;box-shadow:0 7px 22px rgba(0,207,225,.12)!important
+}
+nav.sticky.top-0 a[href="#about"]:after,nav.sticky.top-0 a[href="#about-details"]:after,nav.sticky.top-0 a[href="#skills"]:after,nav.sticky.top-0 a[href="#projects"]:after,nav.sticky.top-0 a[href="#experience"]:after,nav.sticky.top-0 a[href="#education"]:after,nav.sticky.top-0 a[href="#contact"]:after{
+ content:"";position:absolute;left:14px;right:14px;bottom:4px;height:2px;border-radius:3px;background:linear-gradient(90deg,#39dff0,#61f0cf);transform:scaleX(0);transform-origin:left;transition:transform .28s ease;box-shadow:0 0 10px rgba(55,225,235,.65)
+}
+nav.sticky.top-0 a[href^="#"]:hover:after{transform:scaleX(1)}
+nav.sticky.top-0 a[href^="https://github.com/"],nav.sticky.top-0 a[href="#contact"]:last-child{
+ position:relative!important;overflow:hidden!important;isolation:isolate!important;border:1px solid rgba(83,225,235,.58)!important;border-radius:999px!important;background:linear-gradient(120deg,rgba(21,91,113,.72),rgba(10,38,59,.95))!important;color:#e2fbff!important;padding:12px 21px!important;box-shadow:0 5px 20px rgba(0,197,218,.12),inset 0 1px rgba(255,255,255,.13)!important;transition:transform .28s ease,box-shadow .28s ease,border-color .28s ease!important
+}
+nav.sticky.top-0 a[href^="https://github.com/"]:hover,nav.sticky.top-0 a[href="#contact"]:last-child:hover{transform:translateY(-3px)!important;border-color:#73f5f2!important;box-shadow:0 12px 30px rgba(0,210,225,.24),inset 0 1px rgba(255,255,255,.2)!important}
+html body .hero-stage .resume-download-btn,html body .hero-stage a.hero-primary-btn{
+ position:relative!important;display:inline-flex!important;align-items:center!important;justify-content:center!important;gap:12px!important;min-height:58px!important;padding:16px 25px!important;border-radius:17px!important;overflow:hidden!important;isolation:isolate!important;text-decoration:none!important;font-weight:800!important;transition:transform .32s cubic-bezier(.2,.8,.2,1),box-shadow .32s ease,filter .32s ease!important
+}
+html body .hero-stage .resume-download-btn{background:linear-gradient(112deg,#54d9f5 0%,#55e8d1 100%)!important;color:#031624!important;border:1px solid rgba(176,255,250,.72)!important;box-shadow:0 8px 25px rgba(32,211,224,.22),inset 0 1px rgba(255,255,255,.55)!important}
+html body .hero-stage a.hero-primary-btn{background:linear-gradient(120deg,rgba(15,48,73,.98),rgba(10,30,52,.98))!important;color:#e9faff!important;border:1px solid rgba(83,213,236,.55)!important;box-shadow:0 8px 24px rgba(0,0,0,.22),inset 0 1px rgba(255,255,255,.08)!important}
+html body .hero-stage .resume-download-btn:before,html body .hero-stage a.hero-primary-btn:before{content:""!important;position:absolute!important;inset:0!important;z-index:-1!important;background:linear-gradient(105deg,transparent 25%,rgba(255,255,255,.45) 50%,transparent 75%)!important;transform:translateX(-130%)!important;transition:transform .7s ease!important;pointer-events:none!important}
+html body .hero-stage .resume-download-btn:hover:before,html body .hero-stage a.hero-primary-btn:hover:before{transform:translateX(130%)!important}
+html body .hero-stage .resume-download-btn:hover,html body .hero-stage a.hero-primary-btn:hover{transform:translateY(-4px)!important;filter:brightness(1.07)!important;box-shadow:0 15px 36px rgba(24,203,224,.27),inset 0 1px rgba(255,255,255,.25)!important}
+html body .hero-stage .resume-download-btn:active,html body .hero-stage a.hero-primary-btn:active{transform:translateY(-1px) scale(.98)!important}
+html body #projects .project-filter-btn,html body #skills .filter-btn{
+ position:relative!important;overflow:hidden!important;border:1px solid rgba(88,187,211,.32)!important;border-radius:999px!important;background:linear-gradient(135deg,rgba(13,37,58,.94),rgba(6,22,39,.96))!important;color:#c4dce9!important;padding:11px 18px!important;font-weight:700!important;transition:transform .25s ease,border-color .25s ease,background .25s ease,box-shadow .25s ease,color .25s ease!important
+}
+html body #projects .project-filter-btn:hover,html body #skills .filter-btn:hover{transform:translateY(-3px)!important;border-color:rgba(75,229,239,.8)!important;background:linear-gradient(120deg,rgba(19,92,111,.8),rgba(11,49,68,.95))!important;color:#f2ffff!important;box-shadow:0 8px 22px rgba(0,204,224,.16)!important}
+html body #projects .project-filter-btn[aria-pressed="true"],html body #skills .filter-btn.active{background:linear-gradient(110deg,#53dff0,#5ce8cb)!important;color:#031722!important;border-color:rgba(153,255,246,.9)!important;box-shadow:0 6px 22px rgba(53,222,220,.24),inset 0 1px rgba(255,255,255,.5)!important}
+html body .project-card a{position:relative!important;overflow:hidden!important;border-radius:12px!important;transition:transform .26s ease,box-shadow .26s ease,filter .26s ease,border-color .26s ease!important}
+html body .project-card a:hover{transform:translateY(-3px)!important;filter:brightness(1.12)!important;box-shadow:0 9px 24px rgba(35,210,218,.19)!important}
+html body #contact .contact-primary-cta{position:relative!important;overflow:hidden!important;border:1px solid rgba(106,239,239,.68)!important;border-radius:15px!important;background:linear-gradient(110deg,#4ddcf0,#62e9ce)!important;color:#031722!important;box-shadow:0 9px 26px rgba(38,206,218,.2)!important;transition:transform .3s ease,box-shadow .3s ease!important}
+html body #contact .contact-primary-cta:hover{transform:translateY(-4px)!important;box-shadow:0 15px 34px rgba(38,206,218,.3)!important}
+html body #contact .contact-channel{transition:transform .28s ease,border-color .28s ease,background .28s ease,box-shadow .28s ease!important}
+html body #contact .contact-channel:hover{transform:translateX(6px)!important;border-color:rgba(80,225,236,.65)!important;background:rgba(20,105,124,.2)!important;box-shadow:0 8px 24px rgba(0,190,210,.12)!important}
+@media(max-width:700px){nav.sticky.top-0 a[href^="#"]{padding:8px 9px!important}html body .hero-stage .resume-download-btn,html body .hero-stage a.hero-primary-btn{min-height:54px!important;padding:14px 18px!important}}
+@media(prefers-reduced-motion:reduce){nav.sticky.top-0 a,html body .hero-stage .resume-download-btn,html body .hero-stage a.hero-primary-btn,html body #projects .project-filter-btn,html body #skills .filter-btn,html body .project-card a,html body #contact .contact-primary-cta,html body #contact .contact-channel{transition:none!important}}
