@@ -3689,3 +3689,14 @@ html body .hero-cinematic{
 @media(max-width:700px){
   .hero-lk-skill-orbit{inset:5% 10% 15%!important}
 }
+
+
+/* Advanced 3D metallic LK navbar emblem — preserve original 2s 360 spin */
+html body .nav-logo-stage{width:48px!important;height:48px!important;flex-basis:48px!important;perspective:700px!important;filter:drop-shadow(0 0 9px rgba(0,210,255,.28)) drop-shadow(0 5px 8px rgba(0,0,0,.4))}
+html body .nav-logo-stage:before{content:"";position:absolute;inset:-5px;border-radius:16px;background:conic-gradient(from 20deg,#21e6e1,#1676d5,#8af7ff,#14518d,#21e6e1);opacity:.8;filter:blur(5px);animation:navLogoAura 4s linear infinite}
+html body .nav-logo-stage:after{content:"";position:absolute;inset:-2px;border:1px solid rgba(91,235,255,.48);border-radius:14px;box-shadow:0 0 12px rgba(0,207,255,.26),inset 0 0 10px rgba(0,207,255,.12);pointer-events:none}
+html body .nav-logo-3d{width:48px!important;height:48px!important;animation-duration:2s!important;-webkit-animation-duration:2s!important}
+html body .nav-logo-face{border:1px solid rgba(144,245,255,.95)!important;border-radius:12px!important;background:linear-gradient(145deg,#38d8e9 0%,#12618f 18%,#082844 56%,#020d1b 100%)!important;color:#f0feff!important;font-size:17px!important;font-weight:900!important;letter-spacing:-.09em!important;text-shadow:0 1px 0 #7defff,0 3px 0 #075071,0 5px 9px rgba(0,0,0,.8),0 0 14px rgba(65,232,255,.85)!important;box-shadow:inset 0 2px 2px rgba(255,255,255,.48),inset 0 -5px 10px rgba(0,0,0,.5),0 0 0 2px rgba(4,24,43,.9),0 0 17px rgba(0,209,255,.46)!important}
+html body .nav-logo-back{background:linear-gradient(145deg,#7cecf4 0%,#155b9c 22%,#061a32 72%,#020914 100%)!important;border-color:rgba(113,222,255,.98)!important}
+@keyframes navLogoAura{to{transform:rotate(360deg)}}
+@media(max-width:640px){html body .nav-logo-stage{width:43px!important;height:43px!important;flex-basis:43px!important}html body .nav-logo-3d{width:43px!important;height:43px!important}}
