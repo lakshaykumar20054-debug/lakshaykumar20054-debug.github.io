@@ -3479,3 +3479,18 @@ html body #projects .project-card .mt-auto{padding-top:17px!important}
 .project-detail-actions{display:flex;flex-wrap:wrap;gap:10px;margin-top:28px}.project-detail-link{display:inline-flex;align-items:center;justify-content:center;min-height:43px;padding:11px 15px;border:1px solid rgba(90,225,225,.32);border-radius:11px;color:#c8fffb;background:rgba(24,171,178,.1);font-size:11px;font-weight:800;text-decoration:none}.project-detail-link.is-primary{border-color:transparent;background:linear-gradient(100deg,#54e8df,#59c9ef);color:#031522}
 @media(max-width:700px){.project-detail-modal{padding:12px}.project-detail-dialog{grid-template-columns:1fr;max-height:90vh;border-radius:20px}.project-detail-visual,.project-detail-visual img{min-height:210px;max-height:260px}.project-detail-content{padding:24px}.project-detail-content h2{font-size:27px}.project-detail-close{right:10px;top:10px;width:36px;height:36px}}
 @media(prefers-reduced-motion:reduce){html body #projects .project-card,html body #projects .project-card *, .project-detail-modal,.project-detail-dialog,.project-open-btn{transition:none!important}}
+
+/* REFINED PROJECT CARDS — ONE CLEAR ACTION PER CARD */
+html body #projects .project-card .mt-auto{display:none!important}
+html body #projects .project-card{min-height:470px!important}
+html body #projects .project-open-btn{margin:24px 0 0!important;min-height:50px!important;padding:15px 18px!important;border-radius:14px!important;background:linear-gradient(105deg,#42e8dc 0%,#38c6e9 58%,#48a9f5 100%)!important;color:#041522!important;border:0!important;box-shadow:0 10px 28px rgba(0,205,210,.16),inset 0 1px rgba(255,255,255,.48)!important;font-size:11px!important;font-weight:900!important;letter-spacing:.07em!important;text-transform:uppercase!important}
+html body #projects .project-open-btn span:last-child{color:#052333!important;font-size:19px!important}
+html body #projects .project-open-btn:hover{transform:translateY(-3px)!important;filter:brightness(1.08)!important;box-shadow:0 15px 34px rgba(0,205,210,.25)!important}
+html body #projects .project-card>div:first-child{border-bottom:1px solid rgba(69,222,226,.22)!important}
+html body #projects .project-card>div:first-child:after{content:'';position:absolute;inset:0;pointer-events:none;background:linear-gradient(180deg,rgba(2,12,24,.04),transparent 58%,rgba(2,12,24,.28))}
+html body #projects .project-card>div:first-child img{filter:saturate(1.08)}
+html body #projects .project-card:hover>div:first-child img{transform:scale(1.055)!important}
+html body #projects .project-card>div:nth-child(2){padding:25px 27px 27px!important}
+html body #projects .project-card h3{font-size:clamp(19px,1.6vw,23px)!important}
+html body #projects .project-card .mt-4{margin-top:18px!important}
+@media(max-width:640px){html body #projects .project-card{min-height:0!important}html body #projects .project-card>div:nth-child(2){padding:21px!important}}
