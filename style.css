@@ -3118,3 +3118,39 @@ html body .hero-cinematic{min-height:690px;background:radial-gradient(ellipse at
   .hero-lk-skill-orbit{inset:10%!important}
   .hero-lk-skill-orbit .hero-lk-skill{width:46px;height:46px;font-size:12px}
 }
+
+/* === Recruiter-focused experience timeline === */
+.experience-section{position:relative;isolation:isolate}
+.experience-section:before{content:"";position:absolute;z-index:-1;inset:4% -8vw 2%;background:radial-gradient(ellipse at 5% 22%,rgba(0,190,220,.09),transparent 38%),radial-gradient(ellipse at 95% 72%,rgba(126,85,255,.08),transparent 36%);pointer-events:none}
+.experience-heading{display:flex;align-items:flex-end;justify-content:space-between;gap:28px;margin-bottom:36px}
+.experience-eyebrow{display:inline-flex;align-items:center;gap:9px;color:#6fe7ef;font-size:10px;font-weight:900;letter-spacing:.24em}
+.experience-eyebrow-dot{width:8px;height:8px;border-radius:50%;background:#20e2cb;box-shadow:0 0 13px #20e2cb}
+.experience-title{max-width:780px;margin:13px 0 10px;color:#f5f9ff;font:800 clamp(32px,4.4vw,54px)/1.06 'Space Grotesk',sans-serif;letter-spacing:-.045em}
+.experience-title span{color:#40dce8;text-shadow:0 0 26px rgba(32,210,230,.18)}
+.experience-lead{max-width:700px;margin:0;color:#a9bbcf;font-size:15px;line-height:1.8}
+.experience-heading-mark{display:flex;flex-direction:column;align-items:center;justify-content:center;min-width:112px;padding:15px 18px;border:1px solid rgba(69,215,235,.25);border-radius:18px;background:linear-gradient(145deg,rgba(13,57,79,.62),rgba(5,19,36,.75));box-shadow:inset 0 1px rgba(255,255,255,.06)}
+.experience-heading-mark span{color:#6e9db4;font-size:8px;font-weight:800;letter-spacing:.2em}
+.experience-heading-mark strong{color:#50e2ec;font:800 38px/1.2 'Space Grotesk',sans-serif}
+.experience-track-label{display:flex;align-items:center;gap:14px;margin:0 0 17px;color:#6c8da5;font-size:9px;font-weight:900;letter-spacing:.23em}
+.experience-track-label span{height:1px;flex:1;background:linear-gradient(90deg,rgba(44,210,231,.3),transparent)}
+.experience-track-label span:last-child{background:linear-gradient(90deg,transparent,rgba(44,210,231,.3))}
+.experience-card{position:relative;overflow:hidden;border:1px solid rgba(105,157,192,.22)!important;border-left:3px solid #32d9e7!important;border-radius:22px!important;background:linear-gradient(135deg,rgba(11,33,55,.96),rgba(5,17,32,.96))!important;box-shadow:0 18px 55px rgba(0,0,0,.22),inset 0 1px rgba(255,255,255,.055);transition:transform .3s ease,border-color .3s ease,box-shadow .3s ease}
+.experience-card:before{content:"";position:absolute;top:0;right:0;width:230px;height:170px;background:radial-gradient(ellipse,rgba(22,196,221,.11),transparent 70%);pointer-events:none}
+.experience-card:hover{transform:translateY(-5px);border-color:rgba(61,221,232,.48)!important;box-shadow:0 24px 65px rgba(0,0,0,.3),0 0 28px rgba(0,191,218,.08)}
+.experience-card-secondary{border-left-color:#9c85ff!important}
+.experience-card-secondary:before{background:radial-gradient(ellipse,rgba(151,120,255,.11),transparent 70%)}
+.experience-role{font-size:clamp(20px,2.2vw,25px)!important;letter-spacing:-.025em}
+.experience-company{display:flex;align-items:center;gap:10px;margin-top:9px}
+.experience-company-mark{display:inline-grid;place-items:center;width:30px;height:30px;border:1px solid rgba(59,216,230,.35);border-radius:9px;background:rgba(15,183,204,.11);color:#a9f8ff;font-size:10px;font-weight:900}
+.experience-card-secondary .experience-company-mark{border-color:rgba(170,143,255,.35);background:rgba(147,112,255,.1);color:#d5c8ff}
+.experience-card .inline-flex.items-center.gap-2.px-3.py-1{border:1px solid rgba(80,215,231,.2);background:rgba(25,174,197,.09)!important;color:#a9edf4!important;border-radius:999px;padding:8px 12px}
+.experience-card .experience-subhead{color:#70dfe9!important;font-size:9px!important;letter-spacing:.19em}
+.experience-card ul{margin-top:12px}
+.experience-card ul li{padding:12px 13px;border:1px solid rgba(136,174,205,.11);border-radius:12px;background:rgba(255,255,255,.025);line-height:1.6;transition:background .2s ease,border-color .2s ease}
+.experience-card ul li:hover{background:rgba(19,177,201,.07);border-color:rgba(54,206,224,.25)}
+.experience-card ul li>span:first-child{font-size:17px;font-weight:900}
+.experience-card .mt-5.pt-4,.experience-card .mt-6.pt-4{border-color:rgba(129,175,205,.16)!important}
+.experience-card .rounded-full,.experience-card .rounded-md{transition:transform .2s ease,border-color .2s ease}
+.experience-card .rounded-full:hover,.experience-card .rounded-md:hover{transform:translateY(-2px);border-color:rgba(64,220,232,.55)}
+@media(max-width:700px){.experience-section{padding-top:52px!important;padding-bottom:52px!important}.experience-heading{align-items:flex-start;margin-bottom:25px}.experience-heading-mark{min-width:78px;padding:10px}.experience-heading-mark strong{font-size:29px}.experience-heading-mark span{font-size:6px}.experience-lead{font-size:13px}.experience-card{padding:20px!important;border-radius:17px!important}.experience-card ul{grid-template-columns:1fr}.experience-card .inline-flex.items-center.gap-2.px-3.py-1{white-space:normal;line-height:1.5}}
+@media(prefers-reduced-motion:reduce){.experience-card,.experience-card ul li{transition:none!important}}
