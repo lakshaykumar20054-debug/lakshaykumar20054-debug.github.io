@@ -705,6 +705,16 @@
 </div>
     </section>
 
+    <div id="project-detail-modal" class="project-detail-modal" aria-hidden="true">
+      <div class="project-detail-backdrop" data-project-close></div>
+      <section class="project-detail-dialog" role="dialog" aria-modal="true" aria-labelledby="project-detail-title">
+        <button type="button" class="project-detail-close" aria-label="Close project details" data-project-close>×</button>
+        <div class="project-detail-visual" id="project-detail-visual"></div>
+        <div class="project-detail-content"><p class="project-detail-kicker">PROJECT DEEP DIVE <span>/</span> PORTFOLIO SHOWCASE</p>
+          <h2 id="project-detail-title"></h2><p id="project-detail-description" class="project-detail-description"></p>
+          <div class="project-detail-section"><span class="project-detail-label">TOOLS &amp; FOCUS AREAS</span><div id="project-detail-tags" class="project-detail-tags"></div></div>
+          <div class="project-detail-actions" id="project-detail-actions"></div></div>
+      </section></div>
     <!-- Education, Certifications & Achievements -->
     <section id="education" class="education-showcase max-w-6xl mx-auto px-6 py-20">
         <div class="education-heading">
@@ -1055,5 +1065,21 @@ document.addEventListener('DOMContentLoaded', function () {
 
 
 
+<script>
+document.addEventListener("DOMContentLoaded",function(){
+ const grid=document.getElementById("project-cards-grid"),modal=document.getElementById("project-detail-modal");if(!grid||!modal)return;
+ const title=document.getElementById("project-detail-title"),desc=document.getElementById("project-detail-description"),visual=document.getElementById("project-detail-visual"),tags=document.getElementById("project-detail-tags"),actions=document.getElementById("project-detail-actions");let trigger=null;
+ grid.querySelectorAll(".project-card").forEach(function(card){const footer=card.querySelector(".mt-auto");if(!footer||card.querySelector(".project-open-btn"))return;
+  const btn=document.createElement("button");btn.type="button";btn.className="project-open-btn";btn.innerHTML="<span>Explore project</span><span aria-hidden=true>↗</span>";
+  btn.addEventListener("click",function(){trigger=btn;title.textContent=card.querySelector("h3")?.textContent.trim()||"Portfolio Project";desc.textContent=card.querySelector("p.text-sm")?.textContent.trim()||"A hands-on project from my portfolio.";visual.replaceChildren();
+   const img=card.querySelector("img");if(img){const preview=document.createElement("img");preview.src=img.currentSrc||img.src;preview.alt=img.alt||title.textContent+" preview";visual.appendChild(preview);}else{visual.textContent="PROJECT PREVIEW";}
+   tags.replaceChildren();Array.from(card.querySelectorAll(".mt-4 span")).forEach(function(el){const chip=document.createElement("span");chip.textContent=el.textContent.trim();tags.appendChild(chip);});
+   actions.replaceChildren();Array.from(card.querySelectorAll("a[href]")).forEach(function(link,index){const a=document.createElement("a");a.href=link.href;a.target="_blank";a.rel="noopener noreferrer";a.className="project-detail-link"+(index===0?" is-primary":"");a.textContent=link.textContent.trim();actions.appendChild(a);});
+   modal.classList.add("is-open");modal.setAttribute("aria-hidden","false");document.body.classList.add("project-modal-open");modal.querySelector(".project-detail-close").focus();
+  });footer.parentNode.insertBefore(btn,footer);});
+ function closeModal(){modal.classList.remove("is-open");modal.setAttribute("aria-hidden","true");document.body.classList.remove("project-modal-open");if(trigger)trigger.focus();}
+ modal.querySelectorAll("[data-project-close]").forEach(function(el){el.addEventListener("click",closeModal);});document.addEventListener("keydown",function(e){if(e.key==="Escape"&&modal.classList.contains("is-open"))closeModal();});
+});
+</script>
 </body>
 </html>
