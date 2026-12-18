@@ -3700,3 +3700,12 @@ html body .nav-logo-face{border:1px solid rgba(144,245,255,.95)!important;border
 html body .nav-logo-back{background:linear-gradient(145deg,#7cecf4 0%,#155b9c 22%,#061a32 72%,#020914 100%)!important;border-color:rgba(113,222,255,.98)!important}
 @keyframes navLogoAura{to{transform:rotate(360deg)}}
 @media(max-width:640px){html body .nav-logo-stage{width:43px!important;height:43px!important;flex-basis:43px!important}html body .nav-logo-3d{width:43px!important;height:43px!important}}
+
+
+/* Move the complete LK hologram assembly upward together — core, rings, globe and platform */
+html body .hero-lk-emblem{
+  translate:0 -7%!important;
+}
+@media(max-width:700px){
+  html body .hero-lk-emblem{translate:0 -6%!important}
+}
