@@ -849,25 +849,23 @@
 <!-- Interactive Filter Script -->
     <script>
         function filterSkills(category, btnEl) {
-            const cards = document.querySelectorAll('.skill-card');
-            const buttons = document.querySelectorAll('.filter-btn');
+            const cards = document.querySelectorAll('#skills-grid .skill-card');
+            const buttons = document.querySelectorAll('#skill-filters .filter-btn');
 
             buttons.forEach(btn => {
-                btn.classList.remove('bg-accentCyan', 'text-darkbg');
-                btn.classList.add('bg-white/5', 'text-slate-300');
+                btn.classList.remove('active', 'bg-accentCyan', 'text-darkbg');
+                btn.setAttribute('aria-pressed', 'false');
             });
 
             if (btnEl) {
-                btnEl.classList.remove('bg-white/5', 'text-slate-300');
-                btnEl.classList.add('bg-accentCyan', 'text-darkbg');
+                btnEl.classList.add('active');
+                btnEl.setAttribute('aria-pressed', 'true');
             }
 
             cards.forEach(card => {
-                if (category === 'all' || card.dataset.category === category) {
-                    card.style.display = 'block';
-                } else {
-                    card.style.display = 'none';
-                }
+                const matches = category === 'all' || card.dataset.category === category;
+                card.hidden = !matches;
+                card.style.display = matches ? '' : 'none';
             });
         }
     </script>
