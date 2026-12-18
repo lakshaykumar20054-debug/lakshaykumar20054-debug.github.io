@@ -3322,3 +3322,25 @@ nav .nav-pill:hover{
  transform:translateY(-2px)!important;box-shadow:0 8px 22px rgba(34,211,238,.2)!important
 }
 nav .nav-pill:active{transform:translateY(0) scale(.98)!important}
+
+
+/* === FINAL FIX v28: identical Contact-style pills for EVERY navbar action === */
+nav.sticky.top-0 div[class~="lg:flex"] a.nav-pill,
+nav.sticky.top-0 a.nav-pill[href^="https://github.com/"],
+nav.sticky.top-0 a.nav-pill[href="#contact"]:last-child{
+ display:inline-flex!important;align-items:center!important;justify-content:center!important;
+ min-height:0!important;padding:8px 16px!important;margin:0!important;
+ border:1px solid rgba(103,232,249,.5)!important;border-radius:9999px!important;
+ background:rgba(103,232,249,.10)!important;color:#a5f3fc!important;
+ font-size:12px!important;font-weight:700!important;letter-spacing:normal!important;
+ line-height:1.5!important;text-decoration:none!important;
+ box-shadow:none!important;transform:none!important;filter:none!important;
+ transition:background .25s ease,color .25s ease,border-color .25s ease,transform .25s ease,box-shadow .25s ease!important
+}
+nav.sticky.top-0 div[class~="lg:flex"] a.nav-pill:hover,
+nav.sticky.top-0 a.nav-pill[href^="https://github.com/"]:hover,
+nav.sticky.top-0 a.nav-pill[href="#contact"]:last-child:hover{
+ background:#67e8f9!important;color:#03111f!important;border-color:#a5f3fc!important;
+ transform:translateY(-2px)!important;box-shadow:0 8px 22px rgba(34,211,238,.2)!important
+}
+nav.sticky.top-0 a.nav-pill:active{transform:translateY(0) scale(.98)!important}
