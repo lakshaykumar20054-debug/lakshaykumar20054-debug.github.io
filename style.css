@@ -3307,3 +3307,18 @@ nav .nav-pill:hover{
 nav .nav-pill:active{transform:translateY(-1px) scale(.97)!important}
 @media(max-width:1100px) and (min-width:1024px){nav .nav-pill{padding:9px 10px!important;font-size:11px!important}}
 @media(prefers-reduced-motion:reduce){nav .nav-pill{transition:none!important}}
+
+/* Match every nav item to the existing Let's Connect pill exactly */
+nav .nav-pill{
+ min-height:0!important;padding:8px 16px!important;margin:0!important;
+ border:1px solid rgba(103,232,249,.5)!important;border-radius:9999px!important;
+ background:rgba(103,232,249,.10)!important;color:#a5f3fc!important;
+ font-size:12px!important;font-weight:700!important;letter-spacing:normal!important;
+ box-shadow:none!important;transform:none!important;
+ transition:background .25s ease,color .25s ease,border-color .25s ease,transform .25s ease,box-shadow .25s ease!important
+}
+nav .nav-pill:hover{
+ background:#67e8f9!important;color:#03111f!important;border-color:#a5f3fc!important;
+ transform:translateY(-2px)!important;box-shadow:0 8px 22px rgba(34,211,238,.2)!important
+}
+nav .nav-pill:active{transform:translateY(0) scale(.98)!important}
