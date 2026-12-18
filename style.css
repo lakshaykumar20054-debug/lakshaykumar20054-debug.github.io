@@ -3573,3 +3573,7 @@ html body #project-detail-modal .project-detail-actions a.project-detail-link:no
 .hero-lk-platform{border-color:rgba(125,255,250,.95);background:radial-gradient(ellipse,rgba(0,241,255,.34),rgba(0,88,143,.46) 52%,transparent 74%);box-shadow:0 0 18px rgba(0,226,255,.85),0 0 48px rgba(0,154,255,.28),inset 0 0 22px rgba(0,231,255,.35)}
 @keyframes heroLkReactorScan{0%,100%{translate:0 -85%;opacity:0}18%{opacity:.8}55%{translate:0 280%;opacity:.3}72%{opacity:0}}
 @media(prefers-reduced-motion:reduce){.hero-lk-core:after{animation:none!important}}
+
+
+/* Remove the diagonal energy belt crossing the LK letters */
+.hero-lk-core i{display:none!important}
