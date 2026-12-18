@@ -3094,3 +3094,11 @@ html body .hero-cinematic{min-height:690px;background:radial-gradient(ellipse at
 .hero-lk-skill-orbit:hover,.hero-lk-skill-orbit:hover .hero-lk-skill{animation-play-state:paused}
 @media(max-width:700px){.hero-lk-skill-orbit{inset:8%}.hero-lk-skill-orbit .hero-lk-skill{width:52px;height:52px;font-size:14px}}
 @media(prefers-reduced-motion:reduce){.hero-lk-skill-orbit,.hero-lk-skill-orbit .hero-lk-skill{animation:none!important}}
+
+/* Keep rotating skill badges comfortably inside the hologram artwork */
+.hero-lk-skill-orbit{inset:15%}
+.hero-lk-python{top:0;left:50%;transform:translate(-50%,-50%)}
+.hero-lk-sql{top:50%;right:0;transform:translate(50%,-50%)}
+.hero-lk-excel{top:50%;left:0;transform:translate(-50%,-50%)}
+.hero-lk-powerbi{top:100%;left:50%;transform:translate(-50%,-50%)}
+@media(max-width:700px){.hero-lk-skill-orbit{inset:16%}.hero-lk-skill-orbit .hero-lk-skill{width:48px;height:48px;font-size:13px}}
