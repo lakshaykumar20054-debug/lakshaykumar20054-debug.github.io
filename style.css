@@ -3860,3 +3860,13 @@ html body .hero-cinematic{
 html body .hero-cinematic-inner{
   padding-top:0!important;
 }
+
+
+/* FINAL HERO TOP-EDGE FIX — override the older #about spacing rule */
+html body #about.hero-cinematic{
+  margin-top:0!important;
+  padding-top:0!important;
+}
+html body #about.hero-cinematic .hero-cinematic-inner{
+  padding-top:0!important;
+}
