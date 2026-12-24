@@ -3870,3 +3870,142 @@ html body #about.hero-cinematic{
 html body #about.hero-cinematic .hero-cinematic-inner{
   padding-top:0!important;
 }
+
+
+/* CONTACT — PREMIUM RECRUITER CONNECTION EXPERIENCE */
+html body #contact.contact-zone{
+  position:relative!important;
+  overflow:hidden!important;
+  padding:clamp(76px,8vw,112px) clamp(18px,4vw,34px) 28px!important;
+  background:
+    radial-gradient(ellipse at 8% 18%,rgba(20,190,180,.13),transparent 34%),
+    radial-gradient(ellipse at 92% 72%,rgba(38,120,205,.16),transparent 38%),
+    linear-gradient(145deg,#061321 0%,#081a2b 48%,#050f1c 100%)!important;
+  border-top:1px solid rgba(92,220,224,.16);
+}
+html body #contact.contact-zone:before{
+  content:"";position:absolute;inset:0;z-index:-1;pointer-events:none;opacity:.20;
+  background-image:linear-gradient(rgba(105,190,210,.055) 1px,transparent 1px),linear-gradient(90deg,rgba(105,190,210,.055) 1px,transparent 1px);
+  background-size:54px 54px;mask-image:linear-gradient(180deg,#000,transparent 88%);
+}
+html body #contact .contact-shell{max-width:1200px!important}
+html body #contact .contact-topline{
+  display:flex;align-items:center;justify-content:space-between;gap:16px;
+  padding-bottom:19px!important;border-bottom:1px solid rgba(117,205,220,.18)!important;
+}
+html body #contact .contact-kicker{font-size:10px!important;letter-spacing:.24em!important;color:#78eee2!important}
+html body #contact .contact-index{font-size:9px!important;letter-spacing:.17em!important}
+html body #contact .contact-grid{
+  grid-template-columns:minmax(0,1.08fr) minmax(340px,.88fr)!important;
+  gap:clamp(38px,6vw,88px)!important;align-items:center!important;
+  padding:clamp(42px,5.2vw,68px) 0!important;
+}
+html body #contact .contact-message{padding:18px 0 18px 2px!important}
+html body #contact .contact-eyebrow{
+  padding:9px 13px!important;border-color:rgba(91,235,208,.3)!important;
+  background:linear-gradient(100deg,rgba(37,192,174,.12),rgba(40,130,177,.07))!important;
+  box-shadow:0 0 28px rgba(38,208,194,.06);
+}
+html body #contact .contact-message h2{
+  max-width:650px!important;margin:25px 0 18px!important;
+  font-size:clamp(43px,5.4vw,72px)!important;line-height:1.01!important;
+  letter-spacing:-.065em!important;text-wrap:balance;
+}
+html body #contact .contact-message h2 em{
+  background:linear-gradient(100deg,#6cece0 5%,#64c9f5 92%);
+  -webkit-background-clip:text;background-clip:text;color:transparent!important;
+  text-shadow:none!important;
+}
+html body #contact .contact-description{
+  max-width:550px!important;color:#a9bdcd!important;
+  font-size:14px!important;line-height:1.9!important;
+}
+html body #contact .contact-action-group{gap:17px!important;margin-top:30px!important}
+html body #contact .contact-primary-cta{
+  min-height:56px!important;padding:0 20px!important;border-radius:13px!important;
+  background:linear-gradient(110deg,#58e8dc,#70c9f4)!important;
+  box-shadow:0 12px 34px rgba(48,205,205,.19),inset 0 1px rgba(255,255,255,.6)!important;
+  transition:transform .28s ease,box-shadow .28s ease,filter .28s ease!important;
+}
+html body #contact .contact-primary-cta:hover{
+  transform:translateY(-4px)!important;filter:brightness(1.06);
+  box-shadow:0 18px 42px rgba(48,205,205,.28)!important;
+}
+html body #contact .contact-resume-link{font-size:12px!important}
+html body #contact .contact-resume-link span{
+  width:30px!important;height:30px!important;border-radius:9px!important;
+  background:rgba(75,211,213,.07);
+}
+html body #contact .contact-signal{
+  margin-top:28px!important;padding-top:17px!important;
+  border-top:1px solid rgba(119,190,207,.13);
+  color:#9ab4c4!important;font-size:9px!important;letter-spacing:.13em!important;
+}
+html body #contact .contact-console{
+  padding:clamp(19px,2.2vw,27px)!important;
+  border:1px solid rgba(100,220,220,.28)!important;border-radius:23px!important;
+  background:linear-gradient(150deg,rgba(15,45,65,.94),rgba(5,19,34,.97))!important;
+  box-shadow:0 28px 78px rgba(0,0,0,.34),0 0 45px rgba(31,194,199,.07),inset 0 1px rgba(255,255,255,.07)!important;
+  backdrop-filter:blur(16px);
+}
+html body #contact .contact-console:after{
+  content:"";position:absolute;inset:-1px;pointer-events:none;border-radius:inherit;
+  background:linear-gradient(135deg,rgba(109,244,229,.10),transparent 28%,transparent 70%,rgba(89,170,245,.08));
+}
+html body #contact .contact-console-head{
+  position:relative;z-index:1;padding-bottom:18px!important;
+  font-size:9px!important;letter-spacing:.16em!important;
+}
+html body #contact .contact-console-intro{position:relative;z-index:1;padding:22px 2px 15px!important}
+html body #contact .contact-console-intro>span{font-size:9px!important;letter-spacing:.2em!important}
+html body #contact .contact-console-intro p{font-size:13px!important;color:#b2c6d4!important}
+html body #contact .contact-channel{
+  position:relative;z-index:1;min-height:79px!important;margin-top:11px!important;
+  padding:14px!important;border-radius:15px!important;
+  border-color:rgba(130,190,211,.17)!important;
+  background:linear-gradient(110deg,rgba(255,255,255,.045),rgba(255,255,255,.018))!important;
+}
+html body #contact .contact-channel:hover{
+  transform:translateY(-3px)!important;border-color:rgba(91,232,222,.52)!important;
+  background:linear-gradient(110deg,rgba(42,190,182,.12),rgba(34,116,172,.08))!important;
+  box-shadow:0 13px 28px rgba(0,0,0,.18),0 0 20px rgba(53,212,207,.06)!important;
+}
+html body #contact .channel-icon{
+  flex-basis:44px!important;width:44px!important;height:44px!important;
+  border-radius:13px!important;font-size:18px!important;
+  background:linear-gradient(145deg,rgba(64,218,208,.15),rgba(49,129,183,.10))!important;
+}
+html body #contact .channel-copy small{font-size:8px!important;letter-spacing:.15em!important}
+html body #contact .channel-copy strong{font-size:13px!important;color:#ecf8ff!important}
+html body #contact .contact-console-bottom{
+  position:relative;z-index:1;margin-top:20px!important;padding-top:17px!important;
+  font-size:9px!important;letter-spacing:.12em!important;
+}
+html body #contact .contact-footer-line{
+  display:flex;align-items:center;justify-content:space-between;gap:15px;
+  padding-top:19px!important;border-top-color:rgba(119,190,207,.17)!important;
+  font-size:9px!important;letter-spacing:.08em;
+}
+html body #contact .contact-footer-line a{font-weight:900;letter-spacing:.13em}
+@media(max-width:800px){
+  html body #contact .contact-grid{grid-template-columns:minmax(0,1fr)!important;gap:28px!important;padding:38px 0 42px!important}
+  html body #contact .contact-message{max-width:680px!important;margin:0 auto!important}
+  html body #contact .contact-console{max-width:680px!important;width:100%!important;margin:0 auto!important}
+}
+@media(max-width:560px){
+  html body #contact.contact-zone{padding:58px 16px 22px!important}
+  html body #contact .contact-topline{align-items:flex-start!important;flex-direction:column!important;gap:8px!important}
+  html body #contact .contact-message h2{font-size:clamp(40px,11vw,54px)!important}
+  html body #contact .contact-description{font-size:13px!important}
+  html body #contact .contact-action-group{align-items:stretch!important;flex-direction:column!important}
+  html body #contact .contact-primary-cta{width:100%!important}
+  html body #contact .contact-resume-link{align-self:flex-start!important}
+  html body #contact .contact-console{padding:15px!important}
+  html body #contact .channel-copy strong{font-size:11px!important}
+  html body #contact .contact-console-bottom{font-size:7px!important}
+  html body #contact .contact-footer-line{align-items:flex-start!important;flex-direction:column!important}
+}
+@media(prefers-reduced-motion:reduce){
+  html body #contact .contact-primary-cta,
+  html body #contact .contact-channel{transition:none!important}
+}
