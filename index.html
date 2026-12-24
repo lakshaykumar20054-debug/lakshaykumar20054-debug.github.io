@@ -99,15 +99,19 @@
                 <div id="about-details" class="hero-cinematic-copy">
                     <div class="hero-availability"><i></i> AVAILABLE FOR DATA ANALYST OPPORTUNITIES</div>
                     <h1 class="hero-cinematic-name">LAKSHAY <span>KUMAR</span></h1>
-                    <div class="hero-cinematic-role"><span>DATA ANALYST</span></div>
+                    <div class="hero-cinematic-role" aria-label="Professional focus"><span id="hero-role-text">DATA ANALYST</span><span class="hero-role-cursor" aria-hidden="true"></span></div>
                     <p class="hero-cinematic-tagline">Transforming Data into <strong>Decisions.</strong><br>Turning Insights into <strong>Impact.</strong></p>
-                    <div class="hero-cinematic-stats">
-                        <div><b>14+</b><span>Projects &amp;<br>Practical Work</span></div>
-                        <div><b>◈</b><span>Data Analytics<br>Excel · Python · SQL</span></div>
-                        <div><b>▥</b><span>Business<br>Intelligence</span></div>
-                        <div><b>▦</b><span>Interactive<br>Dashboards</span></div>
+                    <div class="hero-cinematic-stats" aria-label="Portfolio highlights">
+                        <div><b>14+</b><span>Portfolio<br>Projects</span></div>
+                        <div><b>08</b><span>Completed<br>Projects</span></div>
+                        <div><b>04</b><span>Core Analytics<br>Tools</span></div>
+                        <div><b>02</b><span>Internship<br>Experiences</span></div>
                     </div>
-                    <p class="hero-cinematic-intro">MBA STUDENT <span>·</span> B.COM (HONS) <span>·</span> ASPIRING DATA ANALYST<br><small>Focused on data analysis, business insights and intelligent reporting.</small></p>
+                    <p class="hero-cinematic-intro">MBA STUDENT <span>·</span> B.COM (HONS) <span>·</span> ASPIRING DATA ANALYST<br><small>Focused on data analysis, business insights and clear, decision-ready reporting.</small></p>
+                    <div class="hero-toolkit-strip" aria-label="Core analytics toolkit">
+                        <span class="hero-toolkit-label">WORKING TOOLKIT</span>
+                        <span>EXCEL</span><span>SQL</span><span>PYTHON</span><span>POWER BI</span>
+                    </div>
                     <div class="hero-cta-group hero-cinematic-cta">
                         <a href="Lakshay%20Kumar-Data%20Analyst%20PDF.pdf" class="resume-download-btn" download="Lakshay-Kumar-Data-Analyst-Resume.pdf" aria-label="Download Lakshay Kumar Data Analyst resume"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v11m0 0 4-4m-4 4-4-4M5 17v3h14v-3"/></svg><span>Download Resume</span><b>PDF</b></a>
                         <a href="#projects" class="hero-primary-btn">Explore My Work <span>→</span></a>
@@ -116,6 +120,22 @@
             </div>
         </div>
     </header>
+    <script>
+      (() => {
+        const role = document.getElementById('hero-role-text');
+        if (!role || window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+        const roles = ['DATA ANALYST', 'SQL & MYSQL', 'POWER BI DEVELOPER', 'PYTHON ANALYST'];
+        let index = 0;
+        window.setInterval(() => {
+          role.classList.add('is-changing');
+          window.setTimeout(() => {
+            index = (index + 1) % roles.length;
+            role.textContent = roles[index];
+            role.classList.remove('is-changing');
+          }, 220);
+        }, 2600);
+      })();
+    </script>
     <!-- Technical Skills Section -->
     <section id="skills" class="max-w-6xl mx-auto px-6 py-20 skills-command-center">
         <div class="skills-hero-head">
