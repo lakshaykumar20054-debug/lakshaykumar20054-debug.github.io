@@ -3850,3 +3850,13 @@ html body .hero-lk-skill-orbit .hero-lk-skill{
   html body .hero-lk-skill-orbit,
   html body .hero-lk-skill-orbit .hero-lk-skill{animation:none!important}
 }
+
+
+/* REMOVE THE EMPTY GAP ABOVE THE HERO */
+html body .hero-cinematic{
+  margin-top:0!important;
+  padding-top:0!important;
+}
+html body .hero-cinematic-inner{
+  padding-top:0!important;
+}
