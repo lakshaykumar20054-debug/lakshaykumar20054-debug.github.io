@@ -4102,3 +4102,23 @@ html body #contact .contact-footer-line a{font-weight:900;letter-spacing:.13em}
 .education-overview-divider{width:1px;justify-self:center}
 @media(max-width:760px){.education-overview{grid-template-columns:minmax(0,1fr) 1px minmax(0,1fr) 1px minmax(0,1fr)}}
 @media(max-width:440px){.education-overview{grid-template-columns:minmax(0,1fr) 1px minmax(0,1fr) 1px minmax(0,1fr)}}
+
+
+/* Contact CTA text contrast and readability fix */
+html body #contact .contact-primary-cta,
+html body #contact .contact-primary-cta span{
+  color:#061b2b!important;
+  font-size:14px!important;
+  font-weight:900!important;
+  line-height:1.4!important;
+  letter-spacing:.01em!important;
+  text-shadow:none!important;
+  opacity:1!important;
+}
+html body #contact .contact-primary-cta b{
+  color:#061b2b!important;
+  flex:0 0 27px;
+}
+html body #contact .contact-primary-cta:visited{
+  color:#061b2b!important;
+}
