@@ -4048,3 +4048,49 @@ html body #contact .contact-footer-line a{font-weight:900;letter-spacing:.13em}
 .experience-v2-note{display:flex;align-items:center;gap:10px;margin:22px 0 0 65px;color:#819bb5;font-size:11px;line-height:1.6}
 .experience-v2-note span{color:#75baff}
 @media(max-width:700px){.experience-v2-heading{align-items:flex-start;flex-direction:column;margin-bottom:28px}.experience-v2-summary{padding:11px 14px}.experience-v2-card{grid-template-columns:34px minmax(0,1fr);gap:10px}.experience-v2-rail span{width:32px;height:32px;border-radius:10px}.experience-v2-content{padding:19px 16px;border-radius:16px}.experience-v2-top{flex-direction:column}.experience-v2-date{align-items:flex-start;margin-left:62px}.experience-v2-company h3{font-size:17px}.experience-v2-detail-grid{grid-template-columns:1fr;gap:19px}.experience-v2-note{margin-left:44px}}
+
+/* EDUCATION — refined recruiter-friendly presentation */
+.education-showcase{padding-top:clamp(54px,7vw,82px)!important;padding-bottom:clamp(54px,7vw,82px)!important}
+.education-showcase:before{background:radial-gradient(circle,rgba(16,185,129,.10),transparent 68%)}
+.education-showcase:after{background:radial-gradient(circle,rgba(56,189,248,.07),transparent 70%)}
+.education-eyebrow,.education-kicker{color:#70dfc0}
+.education-eyebrow-line{background:linear-gradient(90deg,#34d399,#6ee7b7);box-shadow:0 0 8px rgba(52,211,153,.45)}
+.education-main-title span{background:linear-gradient(100deg,#6ee7b7,#34d399 60%,#a7f3d0);-webkit-background-clip:text;background-clip:text}
+.education-heading-mark{border-color:rgba(52,211,153,.22);background:radial-gradient(circle,rgba(16,185,129,.13),rgba(7,21,40,.12) 66%,transparent 68%)}
+.education-mark-ring{border-color:rgba(52,211,153,.32)}
+.education-mark-ring:before{background:#6ee7b7;box-shadow:0 0 10px #34d399}
+.education-mark-core{border-color:rgba(52,211,153,.42);background:linear-gradient(145deg,#124b42,#071b2b);box-shadow:0 0 24px rgba(16,185,129,.13),inset 0 1px rgba(255,255,255,.12)}
+.education-overview{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0;padding:0;overflow:hidden;border-color:rgba(52,211,153,.17);background:linear-gradient(105deg,rgba(10,35,48,.88),rgba(7,22,38,.82))}
+.education-overview-item{min-height:76px;padding:17px 22px;gap:13px}
+.education-overview-item strong{color:#6ee7b7;font-size:25px}
+.education-overview-item span{max-width:140px;font-size:10px}
+.education-overview-divider{height:34px;background:rgba(110,231,183,.16)}
+.education-layout{grid-template-columns:minmax(0,1.08fr) minmax(0,.92fr);gap:22px}
+.education-section-heading{margin-bottom:16px}
+.education-section-heading h3{font-size:23px}
+.education-section-symbol{border-color:rgba(52,211,153,.22);background:rgba(16,185,129,.07);color:#6ee7b7}
+.education-timeline:before{background:linear-gradient(180deg,rgba(52,211,153,.72),rgba(52,211,153,.18) 78%,transparent)}
+.education-timeline-node{border-color:rgba(110,231,183,.6);box-shadow:0 0 0 4px rgba(16,185,129,.06)}
+.education-timeline-node span{background:#6ee7b7}
+.education-entry-current .education-timeline-node{border-color:#34d399;box-shadow:0 0 0 5px rgba(52,211,153,.09),0 0 15px rgba(52,211,153,.22)}
+.education-entry-current .education-timeline-node span{background:#34d399;box-shadow:0 0 7px #34d399}
+.education-entry-card{border-color:rgba(120,166,190,.17);border-radius:13px;background:linear-gradient(130deg,rgba(13,37,55,.9),rgba(7,22,39,.96));box-shadow:0 10px 24px rgba(0,0,0,.11),inset 0 1px rgba(255,255,255,.025)}
+.education-entry-card:before{background:linear-gradient(180deg,#34d399,#0e7490)}
+.education-entry-card:hover{transform:translateY(-2px);border-color:rgba(52,211,153,.38);box-shadow:0 14px 28px rgba(0,0,0,.17),0 0 18px rgba(16,185,129,.06)}
+.education-entry-current .education-entry-card{border-color:rgba(52,211,153,.3);background:linear-gradient(120deg,rgba(12,52,53,.82),rgba(7,24,42,.97) 78%);box-shadow:0 12px 28px rgba(0,0,0,.16),inset 0 1px rgba(255,255,255,.045)}
+.education-status{border-color:rgba(52,211,153,.22);background:rgba(16,185,129,.08);color:#6ee7b7}
+.education-status i{background:#6ee7b7;box-shadow:0 0 7px #34d399}
+.education-year{color:#6ee7b7}
+.education-result{border-color:rgba(52,211,153,.2);background:rgba(16,185,129,.07);color:#8bcdb9}
+.education-result strong{color:#b8f5df}
+.education-entry-arrow,.education-provider-link{color:#6ee7b7}
+.education-provider-link{border-color:rgba(110,231,183,.3)}
+.education-provider-link:hover{color:#c7f9e8;border-color:#c7f9e8}
+.education-credentials-panel,.education-highlights-panel{border-color:rgba(120,166,190,.16);border-radius:15px;background:linear-gradient(145deg,rgba(11,34,50,.88),rgba(6,20,36,.96));box-shadow:0 12px 28px rgba(0,0,0,.13),inset 0 1px rgba(255,255,255,.025)}
+.education-cert-item{border-color:rgba(120,166,190,.12);background:rgba(12,39,53,.48)}
+.education-cert-item:hover{border-color:rgba(52,211,153,.3);background:rgba(14,55,57,.48)}
+.education-cert-icon{border-color:rgba(52,211,153,.22);background:linear-gradient(145deg,rgba(16,120,91,.25),rgba(12,37,49,.55));color:#9cebd0}
+.education-cert-year{color:#6ee7b7}
+.education-highlight-icon{border-color:rgba(52,211,153,.22);color:#6ee7b7}
+@media(max-width:760px){.education-overview{grid-template-columns:repeat(3,minmax(0,1fr))}.education-overview-item{padding:14px 11px;min-height:70px}.education-overview-item strong{font-size:20px}.education-overview-item span{font-size:8px}}
+@media(max-width:440px){.education-overview{gap:0}.education-overview-item{padding:12px 8px}.education-overview-item strong{font-size:18px}.education-overview-item span{font-size:7px}}
