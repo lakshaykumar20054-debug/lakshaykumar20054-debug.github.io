@@ -4094,3 +4094,11 @@ html body #contact .contact-footer-line a{font-weight:900;letter-spacing:.13em}
 .education-highlight-icon{border-color:rgba(52,211,153,.22);color:#6ee7b7}
 @media(max-width:760px){.education-overview{grid-template-columns:repeat(3,minmax(0,1fr))}.education-overview-item{padding:14px 11px;min-height:70px}.education-overview-item strong{font-size:20px}.education-overview-item span{font-size:8px}}
 @media(max-width:440px){.education-overview{gap:0}.education-overview-item{padding:12px 8px}.education-overview-item strong{font-size:18px}.education-overview-item span{font-size:7px}}
+
+
+/* Education overview: align all three stats evenly, including divider columns. */
+.education-overview{grid-template-columns:minmax(0,1fr) 1px minmax(0,1fr) 1px minmax(0,1fr)}
+.education-overview-item{align-items:center;min-width:0}
+.education-overview-divider{width:1px;justify-self:center}
+@media(max-width:760px){.education-overview{grid-template-columns:minmax(0,1fr) 1px minmax(0,1fr) 1px minmax(0,1fr)}}
+@media(max-width:440px){.education-overview{grid-template-columns:minmax(0,1fr) 1px minmax(0,1fr) 1px minmax(0,1fr)}}
