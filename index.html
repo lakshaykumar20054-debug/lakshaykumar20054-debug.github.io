@@ -1018,7 +1018,7 @@ document.addEventListener("DOMContentLoaded",function(){
  const grid=document.getElementById("project-cards-grid"),modal=document.getElementById("project-detail-modal");if(!grid||!modal)return;
  const title=document.getElementById("project-detail-title"),desc=document.getElementById("project-detail-description"),visual=document.getElementById("project-detail-visual"),tags=document.getElementById("project-detail-tags"),actions=document.getElementById("project-detail-actions");let trigger=null;
  grid.querySelectorAll(".project-card").forEach(function(card){const footer=card.querySelector(".mt-auto");if(!footer||card.querySelector(".project-open-btn"))return;
-  const btn=document.createElement("button");btn.type="button";btn.className="project-open-btn";btn.innerHTML="<span>Explore project</span><span aria-hidden=true>↗</span>";
+  const btn=document.createElement("button");btn.type="button";btn.className="project-open-btn";btn.innerHTML="<span>Explore Projects</span><span aria-hidden=true>↗</span>";
   btn.addEventListener("click",function(){trigger=btn;title.textContent=card.querySelector("h3")?.textContent.trim()||"Portfolio Project";desc.textContent=card.querySelector("p.text-sm")?.textContent.trim()||"A hands-on project from my portfolio.";visual.replaceChildren();
    const img=card.querySelector("img");if(img){const preview=document.createElement("img");preview.src=img.currentSrc||img.src;preview.alt=img.alt||title.textContent+" preview";visual.appendChild(preview);}else{visual.textContent="PROJECT PREVIEW";}
    tags.replaceChildren();Array.from(card.querySelectorAll(".mt-4 span")).forEach(function(el){const chip=document.createElement("span");chip.textContent=el.textContent.trim();tags.appendChild(chip);});
