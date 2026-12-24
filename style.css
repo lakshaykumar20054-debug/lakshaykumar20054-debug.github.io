@@ -4145,3 +4145,116 @@ html body #contact a.contact-primary-cta{
   -webkit-text-fill-color:#041b2d!important;
   background:#65dfd9!important;
 }
+
+
+/* PROJECT GALLERY — three-column editorial cards inspired by the supplied reference */
+html body #projects #project-cards-grid{
+  display:grid!important;
+  grid-template-columns:repeat(3,minmax(0,1fr))!important;
+  align-items:stretch!important;
+  gap:22px!important;
+}
+html body #projects .project-card{
+  min-width:0!important;
+  min-height:0!important;
+  border-radius:19px!important;
+  border:1px solid rgba(91,151,190,.22)!important;
+  background:linear-gradient(160deg,#0b1931 0%,#0a142a 100%)!important;
+  box-shadow:0 18px 42px rgba(0,0,0,.24),inset 0 1px rgba(255,255,255,.035)!important;
+}
+html body #projects .project-card:before{
+  height:1px!important;
+  opacity:.5!important;
+  background:linear-gradient(90deg,transparent,#4bb9e8,transparent)!important;
+}
+html body #projects .project-card:hover{
+  transform:translateY(-5px)!important;
+  border-color:rgba(76,184,226,.48)!important;
+  box-shadow:0 24px 52px rgba(0,0,0,.34),0 0 24px rgba(42,153,204,.07)!important;
+}
+html body #projects .project-card>div:first-child{
+  height:145px!important;
+  min-height:145px!important;
+  aspect-ratio:auto!important;
+  flex:none!important;
+  border-bottom:1px solid rgba(92,155,197,.2)!important;
+  background:#0a1a30!important;
+}
+html body #projects .project-card>div:first-child img{
+  width:100%!important;
+  height:100%!important;
+  object-fit:cover!important;
+  object-position:center!important;
+}
+html body #projects .project-card>div:nth-child(2){
+  padding:18px 19px 19px!important;
+}
+html body #projects .project-card>div:nth-child(2)>div:first-child{
+  align-items:center!important;
+  justify-content:flex-start!important;
+  gap:8px!important;
+  flex-wrap:wrap!important;
+  margin-bottom:11px!important;
+}
+html body #projects .project-card h3{
+  min-height:0!important;
+  margin:0 0 9px!important;
+  color:#f3f7ff!important;
+  font-size:17px!important;
+  line-height:1.35!important;
+  letter-spacing:-.02em!important;
+}
+html body #projects .project-card p.text-sm{
+  min-height:0!important;
+  color:#aebed2!important;
+  font-size:11.5px!important;
+  line-height:1.65!important;
+}
+html body #projects .project-card .mt-4{
+  margin-top:13px!important;
+  gap:6px!important;
+}
+html body #projects .project-card .mt-4 span{
+  padding:5px 8px!important;
+  border-radius:999px!important;
+  background:rgba(48,144,193,.12)!important;
+  border:1px solid rgba(74,164,210,.2)!important;
+  color:#79c8ed!important;
+  font-size:9px!important;
+  letter-spacing:.045em!important;
+}
+html body #projects .project-card .project-open-btn{
+  margin:17px 0 0!important;
+  min-height:39px!important;
+  padding:10px 13px!important;
+  border-radius:9px!important;
+  background:rgba(165,105,177,.12)!important;
+  border:1px solid rgba(199,130,203,.34)!important;
+  box-shadow:none!important;
+  color:#e8b8e9!important;
+  font-size:10px!important;
+  letter-spacing:.045em!important;
+}
+html body #projects .project-card .project-open-btn span:last-child{
+  color:#e8b8e9!important;
+  font-size:15px!important;
+}
+html body #projects .project-card .project-open-btn:hover{
+  transform:translateY(-2px)!important;
+  background:rgba(165,105,177,.2)!important;
+  border-color:rgba(221,157,224,.62)!important;
+  box-shadow:0 8px 20px rgba(160,95,180,.12)!important;
+}
+html body #projects .project-category-panel{
+  border-radius:17px!important;
+  background:linear-gradient(130deg,#0b1b32,#0a1529)!important;
+}
+@media(max-width:1050px){
+  html body #projects #project-cards-grid{grid-template-columns:repeat(2,minmax(0,1fr))!important}
+}
+@media(max-width:640px){
+  html body #projects #project-cards-grid{grid-template-columns:1fr!important;gap:17px!important}
+  html body #projects .project-card>div:first-child{height:190px!important;min-height:190px!important}
+  html body #projects .project-card>div:nth-child(2){padding:19px!important}
+  html body #projects .project-card h3{font-size:18px!important}
+}
