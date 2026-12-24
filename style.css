@@ -4258,3 +4258,54 @@ html body #projects .project-category-panel{
   html body #projects .project-card>div:nth-child(2){padding:19px!important}
   html body #projects .project-card h3{font-size:18px!important}
 }
+
+
+/* PROJECT CARD ALIGNMENT — keep all Explore Projects buttons on one baseline */
+html body #projects #project-cards-grid{
+  align-items:stretch!important;
+}
+html body #projects #project-cards-grid>.project-card{
+  display:flex!important;
+  flex-direction:column!important;
+  height:100%!important;
+}
+html body #projects #project-cards-grid>.project-card>div:nth-child(2){
+  display:flex!important;
+  flex:1 1 auto!important;
+  flex-direction:column!important;
+  align-items:stretch!important;
+  min-height:330px!important;
+}
+html body #projects #project-cards-grid>.project-card>div:nth-child(2)>h3{
+  min-height:2.7em!important;
+  display:flex!important;
+  align-items:flex-start!important;
+}
+html body #projects #project-cards-grid>.project-card>div:nth-child(2)>p.text-sm{
+  min-height:6.6em!important;
+  max-height:6.6em!important;
+  overflow:hidden!important;
+}
+html body #projects #project-cards-grid>.project-card>div:nth-child(2)>.mt-4{
+  min-height:54px!important;
+  align-content:flex-start!important;
+}
+html body #projects #project-cards-grid>.project-card .project-open-btn{
+  display:flex!important;
+  align-items:center!important;
+  justify-content:center!important;
+  width:100%!important;
+  min-height:44px!important;
+  height:44px!important;
+  margin: auto 0 0!important;
+  flex:0 0 44px!important;
+  box-sizing:border-box!important;
+  line-height:1!important;
+}
+@media(max-width:640px){
+  html body #projects #project-cards-grid>.project-card>div:nth-child(2){min-height:0!important}
+  html body #projects #project-cards-grid>.project-card>div:nth-child(2)>h3{min-height:0!important}
+  html body #projects #project-cards-grid>.project-card>div:nth-child(2)>p.text-sm{min-height:0!important;max-height:none!important}
+  html body #projects #project-cards-grid>.project-card>div:nth-child(2)>.mt-4{min-height:0!important}
+  html body #projects #project-cards-grid>.project-card .project-open-btn{margin-top:20px!important}
+}
