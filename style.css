@@ -4122,3 +4122,26 @@ html body #contact .contact-primary-cta b{
 html body #contact .contact-primary-cta:visited{
   color:#061b2b!important;
 }
+
+
+/* Force the email CTA label to render clearly above all button effects */
+html body #contact a.contact-primary-cta strong.contact-cta-label{
+  display:inline-block!important;
+  position:relative!important;
+  z-index:5!important;
+  visibility:visible!important;
+  opacity:1!important;
+  color:#041b2d!important;
+  -webkit-text-fill-color:#041b2d!important;
+  font:900 15px/1.35 Arial,sans-serif!important;
+  letter-spacing:0!important;
+  text-shadow:none!important;
+  transform:none!important;
+  clip:auto!important;
+  white-space:normal!important;
+}
+html body #contact a.contact-primary-cta{
+  color:#041b2d!important;
+  -webkit-text-fill-color:#041b2d!important;
+  background:#65dfd9!important;
+}
