@@ -3811,3 +3811,42 @@ html body .hero-cinematic-cta>a:hover{transform:translateY(-3px)}
  html body .hero-lk-skill{animation:none!important;opacity:1!important;translate:none!important}
  html body .hero-cinematic-cta>a{transition:none!important}
 }
+
+
+/* HERO ALIGNMENT FIX — center the full LK hologram and keep the badges in one orbit */
+@media (min-width:901px){
+  html body .hero-cinematic-inner{
+    padding-top:clamp(22px,3vh,38px)!important;
+    padding-bottom:clamp(22px,3vh,38px)!important;
+  }
+  html body .hero-cinematic-grid{align-items:center!important}
+  html body .hero-art-panel{
+    min-height:clamp(380px,37vw,500px)!important;
+    height:100%;align-self:center!important;
+  }
+  html body .hero-lk-emblem{
+    width:min(100%,490px)!important;max-width:490px!important;
+    margin:0 auto!important;translate:0 0!important;
+  }
+}
+@media (min-width:701px) and (max-width:900px){
+  html body .hero-art-panel{min-height:clamp(330px,43vw,410px)!important}
+  html body .hero-lk-emblem{width:min(100%,410px)!important;margin:0 auto!important}
+}
+@media (max-width:700px){
+  html body .hero-art-panel{min-height:280px!important}
+  html body .hero-lk-emblem{width:min(100%,300px)!important;margin:0 auto!important}
+}
+/* Rotate all four badges around the centered LK emblem while keeping labels upright */
+html body .hero-lk-skill-orbit{
+  animation:heroSkillOrbit 16s linear infinite!important;
+  transform-origin:50% 50%!important;
+}
+html body .hero-lk-skill-orbit .hero-lk-skill{
+  animation:heroSkillCounterOrbit 16s linear infinite!important;
+  transform-origin:50% 50%!important;
+}
+@media(prefers-reduced-motion:reduce){
+  html body .hero-lk-skill-orbit,
+  html body .hero-lk-skill-orbit .hero-lk-skill{animation:none!important}
+}
